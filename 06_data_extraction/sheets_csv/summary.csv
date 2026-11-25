@@ -1,0 +1,47 @@
+﻿Data extraction summary — ML on unstructured EHR for neurodegenerative disease,,,,
+All counts are live formulas over the 'Master extraction' sheet; change a verdict or level there and they update.,,,,
+,,,,
+Verdict,Studies,Share,,
+Include,40,0.425531914893617,,
+Borderline,0,0,,
+Exclude,52,0.553191489361702,,
+Secondary report,2,0.0212765957446809,,
+Total,94,1,,
+,,,,
+Readiness level,All studies,Include,Borderline,
+R1,14,3,0,
+R2,72,33,0,
+R3,6,3,0,
+R4,0,0,0,
+R5,2,1,0,
+,,,,
+,,,,
+Intervention (status starts with 'Used'),All studies,Include,Borderline,
+Classic ML,69,24,0,
+Deep learning,46,22,0,
+LLMs,16,14,0,
+Multimodal learning,17,6,0,
+GNNs,2,0,0,
+NLP,47,40,0,
+Federated learning,2,0,0,
+,,,,
+,,,,
+Research question,High,Medium,Low,
+RQ1 Algorithmic spectrum,16,38,33,4
+RQ2 Harmonisation,10,34,29,19
+RQ3 Multimodal and federated,3,11,55,25
+"RQ4 Validation, fairness, translation",4,21,62,5
+,,,,
+,,,,
+Outcome,Reported 'Yes',Partial,Not reported,"Other (e.g., No / N/A)"
+Validation techniques,92,1,1,0
+Reported model performance,92,0,1,1
+Clinical workflow readiness,93,0,0,1
+Algorithmic bias,1,11,27,55
+XAI mechanisms,36,39,10,9
+Privacy principles and safeguards,25,56,6,7
+,,,,
+,,,,
+Reviewer decisions needed (borderline studies),,,,
+Study ID — paper title,Study,Issue to decide,,
+None outstanding: S053 and S055 merged as secondary reports of S054 and S081 (17 Nov 2026).,,,,

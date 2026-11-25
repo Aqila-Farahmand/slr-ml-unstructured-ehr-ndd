@@ -1,0 +1,7 @@
+﻿Study ID,Off-the-shelf model,Off-the-shelf score,Adapted model,Adapted score,Metric
+S090,ChatGPT-3.5 zero-shot,0.525,BioBIT fine-tuned (encoder),0.847,F1
+S054,LLaMA 2 chain-of-thought,0.647,LLaMA 2 LoRA fine-tuned,0.894,mean weighted F1
+S035,Llama 3.1-8B zero-shot,0.655,few-shot + LoRA PEFT,0.9,F1
+S083,"Llama 3.1-8B, no retrieval",0.702,dense + rerank RAG,0.946,answer F1
+S006,GPT-4 prompted,0.803,GatorTron fine-tuned (encoder),0.929,F1
+S008,GPT-4 alone,0.803,GPT-4 + DNN + XGBoost vote,0.921,F1

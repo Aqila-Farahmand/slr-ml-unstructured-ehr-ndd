@@ -1,0 +1,58 @@
+﻿NDD coverage — which neurodegenerative diseases the screened studies address,,,,,,,,
+Live counts over 'Master extraction' column CG. 'Studied as a target' = the disease is a named outcome or analysed on its own; 'Pooled only' = the subtype appears only inside an ADRD aggregate. Core = D1 + D2 (studies using clinical free text); D3 structured real-world studies are excluded (structured EHR only; 17 Nov 2026) and shown in their own column as comparators. One study can address several diseases.,,,,,,,,
+,,,,,,,,
+NDD type,Definition,Studied as a target — all studies,Target — text-based included (D1+D2),Target — structured included (D3),Target — D4/D5 excluded sources,Pooled only (inside ADRD),Any mention,Share of core studies (target)
+Alzheimer's disease,AD as a named target (incl. MCI→AD progression),39,15,17,7,4,43,0
+All-cause dementia / ADRD (aggregate),Dementia or ADRD without subtype-specific modelling,39,21,16,2,0,39,0
+MCI / pre-MCI cognitive decline,"MCI, subjective or early cognitive decline",27,15,6,6,0,27,0
+Parkinson's disease,"PD diagnosis, prodromal PD or PD subtypes",11,2,8,1,0,11,0
+Parkinson's disease dementia,PDD as a distinct target,1,0,0,1,0,1,0
+Dementia with Lewy bodies,DLB / Lewy body dementia as a distinct target,4,2,1,1,4,8,0
+Frontotemporal dementia,FTD spectrum,1,1,0,0,4,5,0
+Vascular dementia,Vascular / mixed vascular dementia,2,1,1,0,5,7,0
+Progressive supranuclear palsy,PSP and other atypical parkinsonism,2,0,2,0,0,2,0
+Multiple system atrophy,MSA,0,0,0,0,0,0,0
+Corticobasal degeneration,CBD / corticobasal syndrome,0,0,0,0,0,0,0
+Huntington's disease,HD,0,0,0,0,0,0,0
+Amyotrophic lateral sclerosis / MND,"ALS, motor neurone disease",2,1,1,0,0,2,0
+Spinocerebellar ataxia,Hereditary ataxias,0,0,0,0,0,0,0
+Prion disease / CJD,Creutzfeldt-Jakob and other prion diseases,0,0,0,0,0,0,0
+,,,,,,,,
+Studies coded,,94,,,,,,
+Core studies (D1 + D2),,43,,,,,,
+"Core studies on AD, ADRD or MCI only (no other NDD as a target)",,39,,,,,,
+Share of core studies limited to AD/ADRD/MCI,,0.906976744186047,,,,,,
+,,,,,,,,
+Evidence gaps (for the Discussion),,,,,,,,
+Gap,Core studies (target),Observation,,,,,,
+"Lewy body dementias (DLB, PDD)",2,"Two core text studies target DLB: S069 (Cheng 2025, BioBERT symptom extraction from MGH memory-clinic notes; DLB as one of 6 diagnosis classes, n = 143) and S072 (Heybe 2025, CRIS NLP for DLB core features; 18.7% of AD patients have 2+ features). PDD is never separated (S021, MIMIC-IV, excluded). Among real-world structured EHR studies, S079 (Sharma & Liu 2024, N3C, 9 sites) classifies DLB vs AD/vascular from comorbidity codes but reaches only F1 0.14 for DLB. DLB appears elsewhere only pooled within ADRD (S039, S040, S057). DLB vs PDD differentiation from routine notes remains untested.",,,,,,
+Parkinson's disease,2,"Two core studies: S050 (unsupervised subtyping with codes + notes) and S069 (PD as one of 6 ADRD diagnosis classes from memory-clinic notes, n = 53). PD prediction work in the set is structured-only (S032, S043, S056) or public/forms data (S010, S020).",,,,,,
+Frontotemporal and vascular dementia,2,"One core text study: S069 (Cheng 2025) treats FTD (n = 195), PPA (n = 89) and vascular cognitive impairment (n = 115) as separate diagnosis classes. Otherwise FTD and vascular dementia appear only pooled inside ADRD case definitions (S039, S040, S047, S057).",,,,,,
+"Atypical parkinsonism (PSP, MSA, CBD)",0,"Two structured studies (excluded as structured-only comparators), both PSP: S046 (German GP data) and S071 (Fu 2025, UC Health ICD-10 trajectory clustering). No text-based study of PSP, MSA or CBD.",,,,,,
+"Huntington's disease, ALS/MND, spinocerebellar ataxia, prion disease/CJD",1,"One core text study, on ALS only: S068 (Segura 2023, NLP symptom timeline from Spanish SESCAM notes; descriptive, no prediction model). ALS also appears in S059 (structured Cleveland Clinic EMR). Huntington's, ataxias and prion disease are absent at every level, although all are named in the Covidence population criteria.",,,,,,
+Concentration on AD/ADRD/MCI,0.906976744186047,"Most core studies address AD, all-cause dementia/ADRD or MCI only; subtype-level phenotyping from text is the main open area.",,,,,,
+,,,,,,,,
+Studies addressing NDDs other than AD / ADRD / MCI,,,,,,,,
+Study ID,Study,Verdict,Data-source level,NDD types (coded),Clinical phenotype,,,
+S010,Nerrise et al. 2025,Exclude,D4 Public / benchmark research datasets,[PD],"Parkinson's disease motor subtypes: gait impairment (MDS-UPDRS 3.10), postural instability and gait difficulty (PIGD) score",,,
+S020,Gundler et al. 2025,Exclude,D3 Structured real-world routine data only,[PD],"Parkinson's disease (diagnostic assessment documentation: summary form, MDS-UPDRS Part I, MoCA)",,,
+S021,Yang & Idnay 2026,Exclude,D4 Public / benchmark research datasets,[DLB]; [PDD],Dementia with Lewy bodies (ICD-9/10) vs Parkinson's disease dementia (PD + dementia codes) — differential diagnosis,,,
+S032,Lian et al. 2026,Exclude,D3 Structured real-world routine data only,[AD]; [PD],Incident Alzheimer's disease (validated code lists) and Parkinson's disease (ICD-10 G20) from primary or secondary care codes,,,
+S039,Chen et al. 2023,Include,D1 Unstructured clinical text only,[ADRD]; [MCI]; [AD-pooled]; [VaD-pooled]; [DLB-pooled]; [FTD-pooled],"AD/ADRD by ICD-9/10: MCI, AD, vascular dementia, Lewy body dementia, FTD",,,
+S040,Wei et al. 2025,Include,D2 Hybrid: clinical text + structured routine data,[MCI]; [ADRD]; [AD-pooled]; [VaD-pooled]; [DLB-pooled]; [FTD-pooled],"MCI or ADRD (AD, vascular, Lewy body, frontotemporal, unspecified dementia), neurologist-confirmed",,,
+S043,Amini et al. 2024,Exclude,D3 Structured real-world routine data only,[PD],Parkinson's disease from ICD-9/ICD-10 diagnoses (ICD-10 mapped to ICD-9 via 2018 CMS GEMs),,,
+S046,Kwasny et al. 2021,Exclude,D3 Structured real-world routine data only,[PSP],"Progressive supranuclear palsy (ICD-10 G23.1, GP diagnosis confirmed by neurologist)",,,
+S047,Richter-Laskowska et al. 2025,Exclude,D3 Structured real-world routine data only,[MCI]; [ADRD]; [AD-pooled]; [VaD-pooled],"MCI (amnestic) and dementia (27 AD, 6 vascular, 2 mixed, 3 unspecified) from diagnoses and MMSE/MoCA/CDT profiles",,,
+S050,Landi et al. 2020,Include,D2 Hybrid: clinical text + structured routine data,[AD]; [PD],Alzheimer's disease and Parkinson's disease (subtyping),,,
+S056,Soman et al. 2023,Exclude,D3 Structured real-world routine data only,[PD],Prodromal Parkinson's disease,,,
+S057,Li Q et al. 2023,Exclude,D3 Structured real-world routine data only,[ADRD]; [AD-pooled]; [VaD-pooled]; [DLB-pooled]; [FTD-pooled],AD and related dementias (all-cause ADRD),,,
+S059,Felix et al. 2024,Exclude,D3 Structured real-world routine data only,[AD]; [PD]; [ALS],"Alzheimer's disease, amyotrophic lateral sclerosis, Parkinson's disease (and multiple sclerosis, non-NDD)",,,
+S067,Noshin et al. 2025,Exclude,D3 Structured real-world routine data only,[AD]; [PD]; [ADRD],"AD, PD and other (unspecified) dementias",,,
+S068,Segura et al. 2023,Include,D2 Hybrid: clinical text + structured routine data,[ALS],Amyotrophic lateral sclerosis (all El Escorial certainty levels),,,
+S069,Cheng et al. 2025,Include,D1 Unstructured clinical text only,[AD]; [DLB]; [FTD]; [PD]; [VaD],"ADRD symptom phenotypes in 7 domains (memory, executive, motor, language, visuospatial, neuropsychiatric, sleep)",,,
+S071,Fu et al. 2025,Exclude,D3 Structured real-world routine data only,[PSP],Progressive supranuclear palsy (ICD-10 G23.1),,,
+S072,Heybe et al. 2025,Include,D1 Unstructured clinical text only,[DLB]; [AD],Dementia with Lewy bodies core features (McKeith criteria),,,
+S076,Langnickel et al. 2021,Include,D1 Unstructured clinical text only,[AD]; [MCI]; [DLB-pooled]; [FTD-pooled]; [VaD-pooled],AD-specific cognitive deficits and onset; 11 dementia-related diagnoses; MMSE; CERAD scores,,,
+S079,Sharma & Liu et al. 2024,Exclude,D3 Structured real-world routine data only,[AD]; [VaD]; [DLB],"Dementia subtypes (AD, vascular, DLB) from EHR diagnoses",,,
+S088,Piri 2020,Exclude,D3 Structured real-world routine data only,[PD],Parkinson's disease,,,
+S093,Ye X et al. 2026,Exclude,D3 Structured real-world routine data only,[PD],Parkinson's disease (abnormal DaT-SPECT; some atypical parkinsonism),,,

@@ -1,0 +1,29 @@
+﻿Study ID,F1,Low,High,Interval,Note
+S006,0.929,,,,
+S008,0.921,0.868,0.964,ci,
+S011,0.857,,,,
+S014,0.56,0.53,0.56,range,
+S035,0.9,,,,
+S036,0.44,0.269,0.68,range,"2 sites, 4 windows"
+S039,0.906,,,,micro
+S040,0.9,,,,
+S041,0.889,,,,
+S042,0.65,0.26,0.65,range,-1 d to -10 y
+S049,0.46,,,,
+S051,0.89,,,,
+S052,0.702,,,,
+S054,0.966,0.91,1.0,range,mean of 7 concepts
+S060,,0.65,1.0,range,10 phenotypes
+S068,0.89,,,,
+S069,,0.89,0.98,range,symptom stages I-II
+S070,0.63,,,,
+S072,,0.873,0.942,range,derived from P/R
+S076,0.969,0.449,0.99,range,
+S078,0.814,,,,
+S083,0.946,,,,
+S084,,0.24,0.31,range,handwritten Italian
+S087,0.772,,,,
+S089,0.534,,,,4-class MMSE band
+S090,0.847,,,,
+S094,0.925,0.92,0.93,range,
+S095,,0.46,1.0,range,7 SDoH domains

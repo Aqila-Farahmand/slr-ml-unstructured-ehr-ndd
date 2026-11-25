@@ -1,0 +1,38 @@
+﻿Study ID,Metric,Family,Model,Value,Low,High
+S054,"weighted F1, 7 sleep concepts",Rule / lexicon NLP,nlp4sleep rules,0.966,0.91,1.0
+S054,"weighted F1, 7 sleep concepts",Generative LLM,LLaMA 2 LoRA,0.894,0.78,1.0
+S054,"weighted F1, 7 sleep concepts",Classic ML,decision tree,0.789,0.58,0.98
+S054,"weighted F1, 7 sleep concepts",Generative LLM,LLaMA 2 CoT prompt,0.647,0.39,0.83
+S095,"F1, 7 SDoH domains",Rule / lexicon NLP,n-gram rules,,0.46,1.0
+S095,"F1, 7 SDoH domains",Deep learning,feed-forward NN,,0.0,0.16
+S095,"F1, 7 SDoH domains",Classic ML,lasso LR,,0.0,0.05
+S094,"weighted F1, physical activity",Encoder transformer,UMLS BERT,0.92,,
+S094,"weighted F1, physical activity",Classic ML,LR / SVM,0.89,,
+S094,"weighted F1, physical activity",Rule / lexicon NLP,keyword + negation,0.62,,
+S094,"weighted F1, excessive diet",Encoder transformer,Bio-clinical BERT,0.93,,
+S094,"weighted F1, excessive diet",Rule / lexicon NLP,keyword + negation,0.87,,
+S094,"weighted F1, excessive diet",Classic ML,random forest,0.86,,
+S090,"F1, Italian eCRF QA",Encoder transformer,BioBIT fine-tuned,0.847,,
+S090,"F1, Italian eCRF QA",Generative LLM,ChatGPT-3.5 zero-shot,0.525,,
+S078,"F1, dementia vs normal",Encoder transformer,ClinicalBioBERT,0.814,,
+S078,"F1, dementia vs normal",Rule / lexicon NLP,245-concept keywords,0.475,,
+S006,"F1, cognitive decline",Encoder transformer,GatorTron fine-tuned,0.929,,
+S006,"F1, cognitive decline",Generative LLM,GPT-4 prompted,0.803,,
+S008,"F1, cognitive decline",Ensemble,GPT-4 + DNN + XGBoost vote,0.921,0.868,0.964
+S008,"F1, cognitive decline",Generative LLM,GPT-4 alone,0.803,,
+S011,"AUROC, ADRD phenotype",Generative LLM,Me-LLaMA 13B zero-shot,0.953,0.915,0.984
+S011,"AUROC, ADRD phenotype",Deep learning,CNN,0.924,,
+S011,"AUROC, ADRD phenotype",Coded-data algorithm,ICD-10 CCW codes,0.848,,
+S069,"AUROC, 6-way NDD diagnosis",Encoder transformer,BioBERT symptom counts,0.83,0.77,0.89
+S069,"AUROC, 6-way NDD diagnosis",Rule / lexicon NLP,regex symptom counts,0.59,,
+S037,"weighted kappa, CU / MCI / dementia",Generative LLM,GPT-4o pipeline,0.95,,
+S037,"weighted kappa, CU / MCI / dementia",Ensemble,GPT-4o summary + BERT + XGBoost,0.9,,
+S037,"weighted kappa, CU / MCI / dementia",Encoder transformer,DementiaBERT + XGBoost,0.85,,
+S037,"weighted kappa, CU / MCI / dementia",Encoder transformer,USE + XGBoost,0.82,,
+S074,"AUROC, ADRD phenotype",Deep learning,"HVAT transformer, fine-tuned",0.832,,
+S074,"AUROC, ADRD phenotype",Classic ML,linear SVM,0.745,,
+S049,"AUROC, incident MCI",Deep learning,LSTM,0.75,,
+S049,"AUROC, incident MCI",Classic ML,random forest,0.73,,
+S042,"accuracy, AD 10 y before dx",Generative LLM,CARE-AD multi-agent,0.53,,
+S042,"accuracy, AD 10 y before dx",Generative LLM,single-LLM prompting,,0.26,0.45
+S042,"accuracy, AD 10 y before dx",Classic ML,RF on structured data,0.4,,

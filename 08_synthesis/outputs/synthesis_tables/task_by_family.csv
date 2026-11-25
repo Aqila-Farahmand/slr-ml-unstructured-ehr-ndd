@@ -1,0 +1,6 @@
+﻿Task type,Rule / lexicon NLP,Classic ML,Deep learning,Encoder transformer,Generative LLM
+Information extraction,10,0,1,3,2
+Case detection / phenotyping,0,4,2,3,2
+Severity staging / score estimation,0,1,0,0,2
+Risk prediction / prognosis,0,3,1,2,2
+Representation learning / subtyping,0,1,1,0,0

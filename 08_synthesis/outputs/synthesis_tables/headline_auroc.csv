@@ -1,0 +1,16 @@
+﻿Study ID,AUROC,Low,High,Interval,Note
+S006,0.999,,,,section level
+S011,0.953,0.915,0.984,ci,
+S012,0.79,0.78,0.8,ci,"zero-shot, 2 sites"
+S014,0.58,0.45,0.58,range,4 CDR pairs
+S027,0.94,0.58,0.94,range,0-8 y horizon
+S030,0.67,0.638,0.702,ci,
+S033,0.997,0.994,0.999,ci,section level
+S036,0.849,0.644,0.883,range,"2 sites, 4 windows"
+S040,0.97,0.95,0.98,range,cross-site
+S041,0.902,,,,+speech; n = 47
+S049,0.75,,,,
+S052,0.784,,,,balanced test
+S069,0.83,0.77,0.89,ci,6-way dx
+S070,0.76,,,,4-y horizon
+S074,0.832,,,,

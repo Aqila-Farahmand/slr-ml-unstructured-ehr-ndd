@@ -1,0 +1,11 @@
+# Normalise line endings for text; treat binaries as binary
+* text=auto
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.xlsx binary
+*.pdf binary
+*.png binary
+# Optional: track large binaries with Git LFS (run `git lfs install` first, then uncomment)
+# *.xlsx filter=lfs diff=lfs merge=lfs -text
+# *.pdf  filter=lfs diff=lfs merge=lfs -text

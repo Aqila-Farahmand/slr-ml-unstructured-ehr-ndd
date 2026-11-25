@@ -1,0 +1,10 @@
+﻿Comparison,Structured only,Notes alone,With notes,Metric
+S040 Wei 2025: MCI/ADRD phenotype,0.56,0.94,0.97,AUROC (best single coded source)
+S011 Knox 2025: ADRD phenotype,0.848,,0.953,AUROC (ICD codes vs note LLM)
+S042 Li 2025: AD 10 y before dx,0.4,,0.53,accuracy (RF codes vs note LLM)
+"S027 Hane 2020: onset, year 0",0.84,,0.94,AUROC
+S081 Ben Miled 2020: dementia in 1 y,0.704,0.741,0.774,accuracy (best single coded source)
+S030 Penfold 2022: MCI,0.598,,0.67,AUROC (demographics only)
+"S027 Hane 2020: onset, year 3",0.67,,0.7,AUROC
+S070 Zolnoori 2023: ADRD in 1 y,0.73,,0.75,AUROC
+"S027 Hane 2020: onset, year 8",0.59,,0.58,AUROC

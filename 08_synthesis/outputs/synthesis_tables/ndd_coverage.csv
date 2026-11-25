@@ -1,0 +1,21 @@
+﻿Group,NDD,Level,Named target (studies),Only pooled in ADRD (studies),Named target IDs,Pooled IDs,Status if none
+Dementia and cognitive continuum,"Dementia / ADRD, subtype not modelled",type,19,0,S011; S012; S016; S027; S035; S037; S039; S040; S051; S052; S065; S070; S074; S078; S081; S083; S087; S090; S095,,
+Dementia and cognitive continuum,Alzheimer's disease,type,14,2,S003; S014; S036; S038; S042; S050; S054; S060; S069; S072; S076; S084; S089; S094,S039; S040,
+Dementia and cognitive continuum,Mild cognitive impairment,type,13,0,S006; S008; S027; S030; S033; S036; S037; S039; S040; S041; S049; S076; S089,,
+Dementia and cognitive continuum,Subjective / early cognitive decline (pre-MCI),subtype,4,0,S006; S008; S033; S041,,
+Dementia and cognitive continuum,Amnestic MCI,subtype,1,0,S089,,
+Dementia and cognitive continuum,MCI-to-AD progression,subtype,1,0,S036,,
+Dementia subtypes,Vascular dementia / VCI,type,1,3,S069,S039; S040; S076,
+Dementia subtypes,Dementia with Lewy bodies,type,2,3,S069; S072,S039; S040; S076,
+Dementia subtypes,Frontotemporal dementia,type,1,3,S069,S039; S040; S076,
+Dementia subtypes,Primary progressive aphasia,subtype,1,1,S069,S076,
+Dementia subtypes,Mixed dementia,type,0,0,,,mentioned only as an exclusion (S069)
+Dementia subtypes,Parkinson's disease dementia,type,0,0,,,not mentioned in any study
+Parkinsonian disorders,Parkinson's disease,type,2,0,S050; S069,,
+Parkinsonian disorders,Progressive supranuclear palsy,type,0,0,,,mentioned only as future work (S069)
+Parkinsonian disorders,Corticobasal degeneration / syndrome,type,0,0,,,mentioned only as an exclusion (S069)
+Parkinsonian disorders,Multiple system atrophy,type,0,0,,,not mentioned in any study
+Motor neuron disease,ALS / MND,type,1,0,S068,,
+Other rare NDDs,Huntington's disease,type,0,0,,,not mentioned in any study
+Other rare NDDs,Spinocerebellar ataxia,type,0,0,,,not mentioned in any study
+Other rare NDDs,Prion disease / CJD,type,0,0,,,not mentioned in any study

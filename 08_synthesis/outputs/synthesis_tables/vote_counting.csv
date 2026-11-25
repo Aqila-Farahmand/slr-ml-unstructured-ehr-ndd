@@ -1,0 +1,5 @@
+﻿Comparison,Studies favouring,Studies compared,Sign test p (two-sided)
+Clinical notes improve on structured / coded data,7,7,0.015625
+Adapted model beats off-the-shelf prompted LLM,6,6,0.03125
+Transformer beats rule / keyword baseline (contextual classification),3,3,0.25
+Rule-based beats best learned model (narrow concept extraction),2,2,0.5
