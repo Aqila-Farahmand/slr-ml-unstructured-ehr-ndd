@@ -1,7 +1,6 @@
 # Eligibility criteria (PECOS)
 
-Transcribed from the Covidence review set-up (`eligibility_criteria_covidence_PECOS.pdf`, captured 23 Oct 2026,
-Covidence review 832962). Keep this file and the PDF in sync; record any change in `docs/CHANGELOG.md`.
+
 
 | Element | Include | Exclude |
 | --- | --- | --- |

@@ -1,0 +1,94 @@
+﻿#,Field,Filled (all records),Filled (included studies),Cells with line breaks
+1,Study ID,94,40,0
+2,Study,94,40,0
+3,Paper title,94,40,0
+4,Verdict,94,40,0
+5,Verdict rationale,94,40,0
+6,Suggested handling,94,40,0
+7,Covidence doc link,94,40,0
+8,Citation,94,40,0
+9,Publication year,94,40,0
+10,Journal/Conference,94,40,0
+11,Article type,94,40,0
+12,Open access,94,40,0
+13,Sponsorship source,93,40,0
+14,Country,94,40,0
+15,Setting,94,40,0
+16,Comments,94,40,0
+17,Contact name,94,40,0
+18,Institution,94,40,0
+19,Email,94,40,0
+20,Address,94,40,0
+21,Start date,94,40,0
+22,End date,94,40,0
+23,Study design,94,40,0
+24,Group,94,40,0
+25,Clinical phenotype,94,40,0
+26,Unstructured EHR text,94,40,0
+27,Method and model architecture,94,40,0
+28,Data harmonisation and interoperability,84,37,0
+29,Semantic fidelity evaluation,94,40,0
+30,Inclusion criteria,94,40,0
+31,Exclusion criteria,94,40,0
+32,Group differences,94,40,0
+33,Total sample size,94,40,0
+34,Number of withdrawals,94,40,0
+35,Mean age ± SD,94,40,0
+36,NDD types,94,40,0
+37,Child,94,40,0
+38,Classic ML — status,94,40,0
+39,Classic ML — detail,94,40,0
+40,Deep learning — status,94,40,0
+41,Deep learning — detail,94,40,0
+42,LLMs — status,94,40,0
+43,LLMs — detail,94,40,0
+44,Multimodal learning — status,94,40,0
+45,Multimodal learning — detail,94,40,0
+46,GNNs — status,94,40,0
+47,GNNs — detail,94,40,0
+48,NLP — status,94,40,0
+49,NLP — detail,94,40,0
+50,Federated learning — status,94,40,0
+51,Federated learning — detail,94,40,0
+52,Performance metrics (scale),94,40,0
+53,Validation techniques — reported,94,40,0
+54,Validation techniques — data value,94,40,0
+55,Validation techniques — notes,94,40,0
+56,Reported model performance — reported,94,40,0
+57,Reported model performance — data value,94,40,0
+58,Reported model performance — notes,94,40,0
+59,Clinical workflow readiness — reported,94,40,0
+60,Clinical workflow readiness — data value,94,40,0
+61,Clinical workflow readiness — notes,94,40,0
+62,Algorithmic bias — reported,94,40,0
+63,Algorithmic bias — data value,94,40,0
+64,Algorithmic bias — notes,94,40,0
+65,XAI mechanisms — reported,94,40,0
+66,XAI mechanisms — data value,94,40,0
+67,XAI mechanisms — notes,94,40,0
+68,Privacy principles and safeguards — reported,94,40,0
+69,Privacy principles and safeguards — data value,94,40,0
+70,Privacy principles and safeguards — notes,94,40,0
+71,Readiness level,94,40,0
+72,PECOS: Population,94,40,0
+73,PECOS: Exposure,94,40,0
+74,PECOS: Exposure exclusions,94,40,0
+75,PECOS: Outcome,94,40,0
+76,PECOS: Data source,94,40,0
+77,RQ1 Algorithmic spectrum — level,90,40,0
+78,RQ2 Harmonisation — level,75,35,0
+79,RQ3 Multimodal and federated — level,69,28,0
+80,"RQ4 Validation, fairness, translation — level",89,40,0
+81,Extractor flags,94,40,86
+82,Source PDF,94,40,0
+83,Data-source level,94,40,0
+84,Structured EHR comparator (cite in Discussion),94,40,0
+85,NDD types (coded),94,40,0
+86,EHR taxonomy class,94,40,0
+87,Real-world routine data,94,40,0
+88,Care setting type,94,40,0
+89,Unstructured text types,49,40,0
+90,Structured data elements,65,13,0
+91,Structured data used for labels / validation only,94,40,0
+92,Coding systems / CDM,94,40,0
+93,Text language,94,40,0

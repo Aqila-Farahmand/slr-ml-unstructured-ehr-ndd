@@ -1,0 +1,1566 @@
+TY  - CONF
+TI  - Multi-Layer Insight into Neurodegenerative Diseases: Big Data and AI Perspectives
+AU  - Falih, R.K.
+AU  - Shoushtarian, B.M.
+AU  - Kareem, Z.H.
+AU  - Jassim, H.I.
+AU  - Al-Farouni, M.
+AU  - Safi, H.
+AU  - Hashem, A.
+T2  - 2nd IEEE International Conference on IoT, Communication and Automation Technology, ICICAT 2024
+AB  - The study of neurodegenerative diseases has thus given artificial intelligence an opportunity to solve traditional problems within the context of the big data era. Most neurodegenerative disorders are associated with complex genetic fingerprints that are currently the center of intense contemporary study. Multiomic data, when combined with neuroimaging and electronic health record data, might become important in making the most detailed patient profile workable. Deep learning will make it feasible to generate intractable profiles for early pathologic diagnosis, better treatment personalization, and valuable insights into neurodegenerative diseases for drug development and repurposing. In this sense, this paper delves into how relevant research has sought to demonstrate with the available data sources in biomedicine that deep learning may play a pivotal role in getting a more precise understanding of the mechanisms behind neurodegenerative diseases such as Alzheimer's and Parkinson's. Diseases that are associated with a neurodegenerative course, like Alzheimer's, Parkinson's, and amyotrophic lateral sclerosis (ALS), create complex challenges because of their multifactorial etiologies and heterogeneous pathologies. The birth of big data and artificial intelligence (AI) has inexorably shifted the landscape of research on neurodegenerative disorders through innovative insights and opportunities for the understanding of these conditions. This abstract investigates the multi-layered approach to neurodegenerative diseases facilitated by big data and AI. AI uses vast datasets from genomics, proteomics, neuroimaging, and clinical records to develop machine learning and deep learning skills to recognize patterns and relationships, predict disease progression, and find new biomarkers and therapeutic targets. Major findings include considerably improved diagnostic accuracy, personalized therapeutic approaches, and identification of disease mechanisms that are now known to be driven by artificial intelligence analyses. © 2024 IEEE.
+C3  - IEEE Int. Conf. IoT, Commun. Autom. Technol., ICICAT
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ICICAT62666.2024.10922869
+SP  - 662
+EP  - 668
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835036810-9 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105001924691?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 19 August 2026; Cited By: 2; Conference name: 2nd IEEE International Conference on IoT, Communication and Automation Technology, ICICAT 2024; Conference date: 23 November 2024 through 24 November 2024; Conference code: 207732</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Conference name: 2nd IEEE International Conference on IoT, Communication and Automation Technology, ICICAT 2024; Conference date: 23 November 2024 through 24 November 2024; Conference code: 207732</p>
+KW  - Alzheimer's disease
+KW  - Deep Learning
+KW  - Artificial Intelligence
+KW  - Artificial intelligence
+KW  - Deep learning
+KW  - Biomarkers
+KW  - Electronic health record
+KW  - Electronic medical records
+KW  - Genomics
+KW  - Neuroimaging
+KW  - Alzheimer
+KW  - Personalized medicine
+KW  - Personalized Medicine
+KW  - Personalized medicines
+KW  - Neurodegenerative disorders
+KW  - Neurodegenerative Diseases
+KW  - Neurodegenerative
+KW  - Big Data
+KW  - Bioinformatics
+KW  - 'omics'
+KW  - Mult omic
+KW  - Mult omics
+KW  - Multi-layers
+KW  - Therapeutic targets
+KW  - Therapeutic Targets
+KW  - Testing
+ER  - 
+
+TY  - CONF
+TI  - Multimodal Data Fusion and Machine Learning for Comprehensive Management of Parkinson's Disease in Healthcare
+AU  - Ganesh, D.
+AU  - Gautam, A.K.
+AU  - Bhambu, P.
+T2  - 3rd IEEE International Conference on ICT in Business Industry and Government, ICTBIG 2023
+AB  - Parkinson's disease is a neurological ailment that affects millions of individuals throughout the world. Successful treatment will greatly enhance the quality of life for those who have it. To effectively treat Parkinson's disease, this study investigates how multimodal data and machine learning technology might be combined. To improve illness diagnosis, symptom severity prediction, and medication efficacy evaluation, the suggested technique draws from a broad variety of data sources such as clinical records, medical imaging, and sensor data. In this study, novel data fusion and analytic techniques are used to generate a comprehensive picture of the patient's health. Classification and prediction can be accomplished using either the Random Forest, Convolutional Neural Network, or Long Short-Term Memory Network machine learning techniques. Data fusion and feature extraction, the first steps in building reliable models, are graphically shown by a set of mathematical equations. Data presented in the tables of comparison show how much of an improvement the proposed remedy represents over the status quo. This strategy has the potential to significantly alter the way doctors treat Parkinson's disease, leading to better outcomes for patients and setting a new standard for healthcare in general.  © 2023 IEEE.
+C3  - IEEE Int. Conf. ICT Bus. Ind. Gov., ICTBIG
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/ICTBIG59752.2023.10456100
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835034327-4 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85189244658?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 19 August 2026; Cited By: 2; Conference name: 3rd IEEE International Conference on ICT in Business Industry and Government, ICTBIG 2023; Conference date: 8 December 2023 through 9 December 2023; Conference code: 198203</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Conference name: 3rd IEEE International Conference on ICT in Business Industry and Government, ICTBIG 2023; Conference date: 8 December 2023 through 9 December 2023; Conference code: 198203</p>
+KW  - Machine Learning
+KW  - Machine learning
+KW  - Parkinson's disease
+KW  - Neurodegenerative diseases
+KW  - Diagnosis
+KW  - Electronic health record
+KW  - Medical imaging
+KW  - Medical Imaging
+KW  - Learning systems
+KW  - Electronic health
+KW  - Health records
+KW  - Machine-learning
+KW  - Feature extraction
+KW  - Parkinson's Disease
+KW  - Convolutional neural networks
+KW  - Health care
+KW  - Data integration
+KW  - E-learning
+KW  - Detection
+KW  - Medical services
+KW  - Electronic Health Record
+KW  - Multimodal Data
+KW  - Abnormal
+KW  - Algorithm
+KW  - Behavior
+KW  - Data
+KW  - Multi-modal data
+KW  - Soft sensors
+KW  - Mathematical models
+KW  - Transforms
+ER  - 
+
+TY  - CONF
+TI  - Design of a clinical decision support system powered by mhealth for the management of Parkinson's disease
+AU  - Gatsios, D.
+AU  - Rigas, G.
+AU  - Konitsiotis, S.
+T2  - 6th South-East Europe Design Automation, Computer Engineering, Computer Networks and Social Media Conference, SEEDA-CECNSM 2021
+AB  - In this work we present the design of an EHR-agnostic, clinical decision support system (CDSS) enabling personalized medicine in the management of Parkinson's disease (PD) that complements symptomatic treatment by adopting passive (with IoT devices) and active (with mobile apps) patient monitoring and evaluation. The design is largely based on the current literature on CDSS, the findings of recent studies evaluating mhealth for PD and the analysis of user needs that well-defined shared decision making, flexibility addressing variations among clinicians and integration of data and information from various sources as the main design principles. The CDSS functional and dashboard requirements are presented as well as the overview of the platform components. © 2021 IEEE
+C3  - South-East Europe Des. Autom., Comput. Eng., Comput. Networks Soc. Media Conf., SEEDA-CECNSM
+DA  - 2021///
+PY  - 2021
+DO  - 10.1109/SEEDA-CECNSM53056.2021.9566260
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 978-166542742-5 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85126572449?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 19 August 2026; Cited By: 3; Conference name: 6th South-East Europe Design Automation, Computer Engineering, Computer Networks and Social Media Conference, SEEDA-CECNSM 2021; Conference date: 24 September 2021 through 26 September 2021; Conference code: 176987</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 3; Conference name: 6th South-East Europe Design Automation, Computer Engineering, Computer Networks and Social Media Conference, SEEDA-CECNSM 2021; Conference date: 24 September 2021 through 26 September 2021; Conference code: 176987</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 3; Conference name: 6th South-East Europe Design Automation, Computer Engineering, Computer Networks and Social Media Conference, SEEDA-CECNSM 2021; Conference date: 24 September 2021 through 26 September 2021; Conference code: 176987</p>
+KW  - Artificial intelligence
+KW  - Parkinson's disease
+KW  - Neurodegenerative diseases
+KW  - Decision making
+KW  - Patient treatment
+KW  - Personalized medicines
+KW  - clinical decision support system
+KW  - mHealth
+KW  - Decision support systems
+KW  - Patient monitoring
+KW  - Mobile app
+KW  - Clinical decision support systems
+KW  - 'current
+KW  - Social networking (online)
+KW  - Data and information
+KW  - Design Principles
+KW  - mhealth
+KW  - Monitoring and evaluations
+KW  - Shared decision makings
+KW  - User need
+KW  - Design automation
+KW  - Handheld computers
+ER  - 
+
+TY  - CONF
+TI  - Structured Extraction of Real World Medical Knowledge using LLMs for Summarization and Search
+AU  - Kim, E.
+AU  - Shrestha, M.
+AU  - Foty, R.
+AU  - Delay, T.
+AU  - Seyfert-Margolis, V.
+T2  - Proceedings - 2024 IEEE International Conference on Big Data, BigData 2024
+AB  - Creation and curation of knowledge graphs at scale can be used to exponentially accelerate the discovery, matching, and analysis of diseases in real-world data. While disease ontologies are useful for annotation, integration, and analysis of biological data, codified disease and procedure categories e.g. SNOMED-CT, ICD10, CPT, etc. rarely capture all of the nuances in a patient condition or, in the case of rare disease, may not even exist. Furthermore, there are multiple disease definitions used in data sources and publications, each having its own structure and hierarchy. Mapping between ontologies, finding disease clusters, and building a representation of the chosen disease area are resource-intensive, often requiring significant human capital. We propose the creation and curation of a patient knowledge graph utilizing large language model extraction techniques. In order to expand in volume and scale, knowledge graphs with generalized language capability allow for data to be extracted using natural language rather than being constrained by the exact terminology or hierarchy of existing ontologies. We develop a method of mapping back to existing ontologies such as MeSH, SNOMED-CT, RxNORM, HPO, etc. to ground the extracted entities to known entities in the medical community.We have access to one of the largest ambulatory care EHR databases in the country. To demonstrate the effectiveness of our method, we benchmark our extraction in a test set with over 33.6M unique patients, in the area of patient search. In this case study, we perform a patient search for a rare disease: Dravet syndrome. Dravet syndrome was codified as an ICD10 recognizable disease in October 2020. In the following research, we describe our method of the construction of patient-specific knowledge graphs and subsequent searches for patients who exhibit symptoms of a particular disease. Using patients with confirmed ICD10 codes for Dravet syndrome as our ground truth, we utilize our LLM-based entity extraction techniques and formalize an algorithmic way of characterizing patients in a grounded ontology to assist in mapping patients to specific diseases. Finally, we present the results of a real-world discovery method on Beta-propeller protein-associated neurodegeneration (BPAN), identifying patients with a rare disease, where no ground truth currently exists. © 2024 IEEE.
+C3  - Proc. - IEEE Int. Conf. Big Data, BigData
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/BigData62323.2024.10825160
+SP  - 3421
+EP  - 3430
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 26391589 (ISSN); 979-835036248-0 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85218046365?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 19 August 2026; Cited By: 3; Correspondence Address: E. Kim; RespondHealth, Washington, United States; email: ek826@drexel.edu; Conference name: 2024 IEEE International Conference on Big Data, BigData 2024; Conference date: 15 December 2024 through 18 December 2024; Conference code: 206131</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 4; Correspondence Address: E. Kim; RespondHealth, Washington, United States; email: ek826@drexel.edu; Conference name: 2024 IEEE International Conference on Big Data, BigData 2024; Conference date: 15 December 2024 through 18 December 2024; Conference code: 206131</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 4; Correspondence Address: E. Kim; RespondHealth, Washington, United States; email: ek826@drexel.edu; Conference name: 2024 IEEE International Conference on Big Data, BigData 2024; Conference date: 15 December 2024 through 18 December 2024; Conference code: 206131</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 4; Correspondence Address: E. Kim; RespondHealth, Washington, United States; email: ek826@drexel.edu; Conference name: 2024 IEEE International Conference on Big Data, BigData 2024; Conference date: 15 December 2024 through 18 December 2024; Conference code: 206131</p>
+KW  - Large language models
+KW  - Large language model
+KW  - Large Language Models
+KW  - Neurodegenerative diseases
+KW  - Data curation
+KW  - Knowledge graph
+KW  - Neurodegeneration
+KW  - Data mining
+KW  - Language model
+KW  - Benchmarking
+KW  - Diseases
+KW  - Decision trees
+KW  - Disease control
+KW  - Ontology
+KW  - Real-world
+KW  - Knowledge graphs
+KW  - Fracture fixation
+KW  - Flow visualization
+KW  - Arthroplasty
+KW  - Ontology's
+KW  - Knowledge Graphs
+KW  - Beta-propeller protein-associated neurodegeneration
+KW  - Beta-propeller protein-associated neurodegeneration (BPAN)
+KW  - Dravet syndrome
+KW  - Dravet Syndrome
+KW  - Ontology mapping
+KW  - Ontology Mapping
+KW  - Photomapping
+KW  - Propellers
+KW  - Steganography
+KW  - Structured extraction
+KW  - Structured Extraction
+KW  - Ontologies
+KW  - Annotations
+KW  - Benchmark testing
+KW  - Proteins
+KW  - Terminology
+KW  - Translation
+ER  - 
+
+TY  - CONF
+TI  - Improved causal models of Alzheimer's disease
+AU  - Hu, H.
+AU  - Kerschberg, L.
+T2  - Proceedings - 2021 IEEE 45th Annual Computers, Software, and Applications Conference, COMPSAC 2021
+A2  - Chan W.K.
+A2  - Claycomb B.
+A2  - Takakura H.
+A2  - Yang J.-J.
+A2  - Teranishi Y.
+A2  - Towey D.
+A2  - Segura S.
+A2  - Shahriar H.
+A2  - Reisman S.
+A2  - Ahamed S.I.
+AB  - A Causal Bayesian Network (CBN) is a popular analytical framework for causal inference. Currently, there are many methods and algorithms available for analyzing and learning causal networks from various datasets. However, the accuracy and fit of the causal network learned from data relies on the accuracy of the algorithm and the completeness of the data. These models do not consider prior expertise from clinicians or other authoritative sources. Biomedical ontologies represent the collective knowledge of the experts who created them. By codifying and standardizing symptom variables, diagnostic information and other clinical information, the biomedical ontologies are sources of prior causal knowledge. This expert knowledge can be used to orient arcs in a CBN, thereby improving their accuracy. This paper proposes a novel method of collecting prior causal knowledge from International Classification of Diseases Version 10 Clinical Modification (ICD-10-CM), which will be used to orient the arcs of a CBN learned from diagnosed patient data from the National Alzheimer’s Coordinating Center’s (NACC) Uniform Data Set (UDS). To demonstrate the effectiveness of our method, we will first generate a baseline CBN model from the data using the unmodified Max-Min Hill-Climbing (MMHC) algorithm. Then, we will obtain prior knowledge in the form of ordered variable pairs from ICD-10-CM and use these ordered variable pairs to inform the MMHC algorithm. The resulting modified CBN will then be compared to the baseline, and both models will then be analyzed in the context of existing scientific and epidemiological research of Alzheimer’s Disease to show the significant impact of prior ontological knowledge in improving CBNs learned from data. © 2021 IEEE.
+C3  - Proc. - IEEE Annu. Comput., Softw., Appl. Conf., COMPSAC
+DA  - 2021///
+PY  - 2021
+DO  - 10.1109/COMPSAC51774.2021.00046
+SP  - 274
+EP  - 283
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 978-166542463-9 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85115850601?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 24 August 2026; Cited By: 3; Conference name: 45th Annual IEEE Computers, Software, and Applications Conference, COMPSAC 2021; Conference date: 12 July 2021 through 16 July 2021; Conference code: 171654</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 3; Conference name: 45th Annual IEEE Computers, Software, and Applications Conference, COMPSAC 2021; Conference date: 12 July 2021 through 16 July 2021; Conference code: 171654</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 3; Conference name: 45th Annual IEEE Computers, Software, and Applications Conference, COMPSAC 2021; Conference date: 12 July 2021 through 16 July 2021; Conference code: 171654</p>
+KW  - Alzheimer’s disease
+KW  - Neurodegenerative diseases
+KW  - Diagnosis
+KW  - Electronic health record
+KW  - Uncertainty
+KW  - Alzheimer's Disease
+KW  - data mining
+KW  - Data mining
+KW  - Alzheimer
+KW  - Medical computing
+KW  - Electronic health
+KW  - Health records
+KW  - eHealth
+KW  - Causal inference
+KW  - Causal inferences
+KW  - Classification (of information)
+KW  - Ontology
+KW  - ontology
+KW  - Hospital data processing
+KW  - Patient data
+KW  - Biological system modeling
+KW  - Ontology's
+KW  - Bayesian networks
+KW  - Bayesia n networks
+KW  - causal inference
+KW  - Ontologies
+KW  - Data models
+KW  - Analytical models
+KW  - Statistical analysis
+KW  - Knowledge engineering
+KW  - causal networks
+KW  - healthcare information technology
+KW  - Causal network
+KW  - Causal networks
+KW  - Healthcare information technology
+KW  - patient data
+ER  - 
+
+TY  - JOUR
+TI  - Utilizing AI-Driven 6G Medical Informatics and Consumer Electronics for Early Injury Classification and Response With a Self-Learning Healthcare Digital Twin
+AU  - Ning, Y.
+AU  - Wu, Z.
+AU  - Ye, Q.
+T2  - IEEE Transactions on Consumer Electronics
+AB  - In the realm of proactive medical care, digital twin technology is rising to the forefront as a paradigm shift due to the combination of customised healthcare, 6G connectivity, and artificial intelligence (AI). This study investigates AI-driven, 6G-powered healthcare digital twin technology, focusing on patient-centric monitoring and predictive analytics. It must clearly outline the research objectives, such as real-time health data integration, adaptive decision-making, and improved treatment personalization. The proposed methodology should describe the use of 6G-enabled ultra-reliable low-latency communication, AI models for digital twin construction, and secure data management frameworks. Improved diagnostic accuracy, fast response time to clinical emergencies, and improved resource allocation in healthcare systems were main outcomes that are presented in this abstract. The technical contributions of this work with the integration of AI, 6G, and digital twin technologies are highlighted in the end of this study, and this may support the next-generation intelligent healthcare solutions. For self-learning healthcare digital twin, a model that leverages 6G-enabled medical informatics, real-time data streams, and artificial intelligence (AI) analytics is presented in this study. This presented model may support in clinical diagnosis, and classifying damages earlier. A real-time updated digital copy of the patient was created by the suggested method by integrating multimodal data from various sources including imaging, vital signs, consumer electronic devices such as smartwatches, wearable sensor metrics, and electronic health records (EHRs). The patient physiological patterns and previous injury profiles are constantly learnt by the integration of digital twin and deep learning (DL) algorithms. This integration is effective in predicting the occurrence, kind, and severity of injuries and internal trauma, falls, cardiovascular events, and neurodegenerative insults. The digital twin and healthcare providers are connected seamlessly with 6G communication infrastructure, guaranteeing ultra-low latency and great dependability. This allows for pre-hospital and critical care settings to implement instantaneous feedback loops, as well as for remote diagnostics and adaptive clinical decision-making. From home health monitoring solutions to smartphones and wearables, consumer electronics are ubiquitous and serve as common data collectors, greatly increase access and enabling the instant collection of accurate data using a digital twin. To keep data private while training AI models on dispersed healthcare data, the architecture offers federated learning. Based on severity level, the injury types are classified by a multi-layered decision engine, and this may promote a customized, context-aware responses like alerting emergency teams, modifying treatment regimens, or demanding robotic surgical support. The AI-driven, 6G-powered healthcare digital twin revolutionizes the diagnosis of injury, and it establish a path for a precise, preventive, and predictive medicine. Furthermore, scaling efficiencies were reduced by 95.81%, while reaction times decreased to 96.88%, resulting in significant gains. This technology is particularly helpful for populations who are elderly, at risk, or located far away, as it decreases reaction time, reduces diagnostic error, and provides scalable, continuous care.  © 2025 IEEE.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1109/TCE.2025.3632401
+VL  - 72
+IS  - 1
+SP  - 2197
+EP  - 2211
+J2  - IEEE Trans Consum Electron
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 00983063 (ISSN)
+UR  - https://www.scopus.com/pages/publications/105021996562?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 19 August 2026; Cited By: 0; Correspondence Address: Z. Wu; Air Force Medical University, First Affiliated Hospital, Xi'an, Shaanxi, 710032, China; email: wuzixiangxj@126.com; CODEN: ITCED</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 0; Correspondence Address: Z. Wu; Air Force Medical University, First Affiliated Hospital, Xi'an, Shaanxi, 710032, China; email: wuzixiangxj@126.com; CODEN: ITCED</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 0; Correspondence Address: Z. Wu; Air Force Medical University, First Affiliated Hospital, Xi'an, Shaanxi, 710032, China; email: wuzixiangxj@126.com; CODEN: ITCED</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 0; Correspondence Address: Z. Wu; Air Force Medical University, First Affiliated Hospital, Xi'an, Shaanxi, 710032, China; email: wuzixiangxj@126.com; CODEN: ITCED</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 0; Correspondence Address: Z. Wu; Air Force Medical University, First Affiliated Hospital, Xi'an, Shaanxi, 710032, China; email: wuzixiangxj@126.com; CODEN: ITCED</p>
+KW  - artificial intelligence
+KW  - Early detection
+KW  - Artificial intelligence
+KW  - Neurodegenerative diseases
+KW  - Deep learning
+KW  - Diagnosis
+KW  - Electronic health record
+KW  - Predictive analytics
+KW  - Hospitals
+KW  - Decision making
+KW  - Medical computing
+KW  - Personalized medicine
+KW  - Personalized medicines
+KW  - Behavioral research
+KW  - mHealth
+KW  - Wearable sensors
+KW  - Wearable computers
+KW  - Data integration
+KW  - Home health care
+KW  - Patient monitoring
+KW  - telemedicine
+KW  - early detection
+KW  - Real- time
+KW  - Medical informatics
+KW  - 6g medical informatic
+KW  - 6G medical informatics
+KW  - Digital devices
+KW  - Digital twin
+KW  - healthcare
+KW  - Healthcare
+KW  - injury categorization
+KW  - Injury categorization
+KW  - Integration
+KW  - Intelligence models
+KW  - Paradigm shifts
+KW  - Physiological models
+KW  - Self-learning
+KW  - Medical diagnostic imaging
+KW  - Medical services
+KW  - Monitoring
+KW  - Digital twins
+KW  - Real-time systems
+KW  - 6G mobile communication
+KW  - Biomedical monitoring
+KW  - Consumer electronics
+KW  - Injuries
+ER  - 
+
+TY  - CONF
+TI  - Comprehensive Review of Multimodal Techniques for Neurodegenerative Disease Diagnosis
+AU  - Alouani, Z.
+AU  - Beriich, M.
+AU  - Saleh, S.
+AU  - Ouhmida, A.
+AU  - Cherradi, B.
+AU  - Bouattane, O.
+T2  - 2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology, IRASET 2025
+A2  - Benhala B.
+A2  - Raihani A.
+A2  - Qbadou M.
+A2  - Boukili B.
+AB  - neurodegenerative diseases, such as Alzheimer's and Parkinson's, represent a significant global health burden due to their progressive nature and lack of curative treatments. Early and accurate diagnosis is critical but remains a challenge due to the limitations of single-modality diagnostic tools. Recent advances in neuroimaging, genetic, and clinical data on these multimodal approaches have provided promising solutions by leveraging the complementary information from diverse biomarkers. This review revisits the state-of-the-art neurodegenerative disease-detection multimodal methods with regards to novel data fusion techniques, deep learning frameworks, and explainable AI applications. Key case studies and datasets are discussed that illustrate the impact of such methods in early diagnosis, cognitive monitoring, and the prediction of response to therapeutic intervention. Emerging trends to receive attention in this review include the incorporation of real-world data, and temporal biomarker analysis. Current challenges are addressed and future directions explored to further precision medicine in neurodegenerative disease diagnosis and management. © 2025 IEEE.
+C3  - Int. Conf. Innov. Res. Appl. Sci., Eng. Technol., IRASET
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/IRASET64571.2025.11008353
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-833153297-0 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105007782028?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 19 August 2026; Cited By: 2; Correspondence Address: Z. Alouani; Hassan Ii University of Casablanca, Eeis Laboratory, Enset of Mohammedia, Mohammedia, Morocco; email: zakaria.alouani-etu@etu.univh2c.ma; Conference name: 5th International Conference on Innovative Research in Applied Science, Engineering and Technology, IRASET 2025; Conference date: 15 May 2025 through 16 May 2025; Conference code: 209154</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Correspondence Address: Z. Alouani; Hassan Ii University of Casablanca, Eeis Laboratory, Enset of Mohammedia, Mohammedia, Morocco; email: zakaria.alouani-etu@etu.univh2c.ma; Conference name: 5th International Conference on Innovative Research in Applied Science, Engineering and Technology, IRASET 2025; Conference date: 15 May 2025 through 16 May 2025; Conference code: 209154</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Correspondence Address: Z. Alouani; Hassan Ii University of Casablanca, Eeis Laboratory, Enset of Mohammedia, Mohammedia, Morocco; email: zakaria.alouani-etu@etu.univh2c.ma; Conference name: 5th International Conference on Innovative Research in Applied Science, Engineering and Technology, IRASET 2025; Conference date: 15 May 2025 through 16 May 2025; Conference code: 209154</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Correspondence Address: Z. Alouani; Hassan Ii University of Casablanca, Eeis Laboratory, Enset of Mohammedia, Mohammedia, Morocco; email: zakaria.alouani-etu@etu.univh2c.ma; Conference name: 5th International Conference on Innovative Research in Applied Science, Engineering and Technology, IRASET 2025; Conference date: 15 May 2025 through 16 May 2025; Conference code: 209154</p>
+KW  - Alzheimer's disease
+KW  - Alzheimer’s disease
+KW  - Parkinson's disease
+KW  - Neurodegenerative diseases
+KW  - Parkinson’s disease
+KW  - Biomarkers
+KW  - Neuroimaging
+KW  - Precision medicine
+KW  - Alzheimer
+KW  - Alzheimers disease
+KW  - Biopsy
+KW  - Data fusion
+KW  - Diagnostics tools
+KW  - Disease diagnosis
+KW  - Global health
+KW  - Multi-modal techniques
+KW  - Multimodal detection
+KW  - Neurodegenerative
+KW  - Neuroimaging genetics
+KW  - Diseases
+KW  - Data integration
+KW  - Medical diagnosis
+KW  - Data models
+KW  - Reviews
+KW  - Genetics
+ER  - 
+
+TY  - JOUR
+TI  - Unstructured Electronic Health Records of Dysphagic Patients Analyzed by Large Language Models
+AU  - L. Neubig
+AU  - D. Larsen
+AU  - M. Kunduk
+AU  - A. M. Kist
+T2  - IEEE Journal of Translational Engineering in Health and Medicine
+AB  - Objective: Dysphagia is a common and complex disorder that complicates both diagnoses and treatment. Consequently, the associated electronic health records (EHR) are often unstructured and complex, posing challenges for systematic data analysis.Methods and procedures: In this study, we employ natural language processing (NLP) techniques and large language models (LLMs) to automatically analyze clinical narratives and extract diagnostic information from a diverse set of EHRs. Our dataset includes medical records from 486 patients, representing a group with diverse dysphagic conditions. We analyze diagnoses provided in unstructured free text that do not follow a standardized structure. We utilize clustering algorithms on the extracted diagnostic features to identify distinct groups of patients who share similar pathophysiological swallowing dysfunctions.Results: We found that basic NLP techniques often provide limited insights due to the high variability of the data. In contrast, LLMs help to bridge the gap in understanding the nuanced medical information about dysphagia and related conditions. Although applying these advanced LLM models is not straightforward, our results demonstrate that leveraging closed-source models can effectively cluster different categories of dysphagia.Conclusion: Our study provides therefore evidence that LLMs are highly promising in future dysphagia research.Clinical impact: Dysphagia is a symptom associated with various diseases, though its underlying relationships remain unclear. This study demonstrates how analyzing large volumes of electronic health records can help clarify the causes of dysphagia and identify contributing factors. By applying natural language processing, we aim to enhance both understanding and treatment, supporting clinical staff in improving individualized care by identifying relevant patient cohorts. Clinical and Translational Impact Statement: This study uses LLMs to efficiently preprocess unstructured EHRs, improving dysphagia diagnosis and patient clustering. It aligns with Clinical Research, enhancing diagnostic speed and enabling personalized treatment.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/JTEHM.2025.3571255
+VL  - 13
+SP  - 237
+EP  - 245
+J2  - IEEE Journal of Translational Engineering in Health and Medicine
+SN  - 2168-2372
+KW  - Large language models
+KW  - natural language processing
+KW  - EHR
+KW  - Natural language processing
+KW  - Electronic medical records
+KW  - Semantics
+KW  - Medical diagnostic imaging
+KW  - Medical services
+KW  - Pathology
+KW  - Bidirectional control
+KW  - clustering analysis
+KW  - Clustering methods
+KW  - Dysphagia
+KW  - Encoding
+ER  - 
+
+TY  - CONF
+TI  - Implications for Improving Alzheimer's Disease Diagnosis Using Multiple Modalities
+AU  - T. Das
+AU  - P. Pattnayak
+T2  - 2024 OITS International Conference on Information Technology (OCIT)
+AB  - This study provides a comprehensive method for staging and analysing Alzheimer's disease (AD) by combining multiple data modalities. Patients are categorized as Cognitive Normal (CN), Mild Cognitive Impairment (MCI), or AD using deep learning (DL), which analyses imaging, genetic, and clinical data. 3D-CNNs with stacked denoising autoencoders extract important features. This study showed that deep learning (DL) models outperform shallow models using the Alzheimer's Disease Neuroimaging Dataset (ADNI). Precision, memory, F1-scores, and accuracy were all enhanced by multi-modality data integration, which also highlighted RAVLT, amygdala, and hippocampal aspects.
+C3  - 2024 OITS International Conference on Information Technology (OCIT)
+DA  - 2024/12/12/14
+PY  - 2024
+DO  - 10.1109/OCIT65031.2024.00054
+SP  - 267
+EP  - 272
+KW  - Alzheimer's disease
+KW  - deep learning
+KW  - mild cognitive impairment
+KW  - Deep learning
+KW  - Neuroimaging
+KW  - ADNI
+KW  - convolutional neural network
+KW  - Feature extraction
+KW  - Predictive models
+KW  - Convolutional neural networks
+KW  - Accuracy
+KW  - alzheimer's disease
+KW  - Three-dimensional displays
+KW  - Noise reduction
+KW  - Perturbation methods
+ER  - 
+
+TY  - JOUR
+TI  - Clinical big data and deep learning: Applications, challenges, and future outlooks
+AU  - Y. Yu
+AU  - M. Li
+AU  - L. Liu
+AU  - Y. Li
+AU  - J. Wang
+T2  - Big Data Mining and Analytics
+AB  - The explosion of digital healthcare data has led to a surge of data-driven medical research based on machine learning. In recent years, as a powerful technique for big data, deep learning has gained a central position in machine learning circles for its great advantages in feature representation and pattern recognition. This article presents a comprehensive overview of studies that employ deep learning methods to deal with clinical data. Firstly, based on the analysis of the characteristics of clinical data, various types of clinical data (e.g., medical images, clinical notes, lab results, vital signs, and demographic informatics) are discussed and details provided of some public clinical datasets. Secondly, a brief review of common deep learning models and their characteristics is conducted. Then, considering the wide range of clinical research and the diversity of data types, several deep learning applications for clinical data are illustrated: auxiliary diagnosis, prognosis, early warning, and other tasks. Although there are challenges involved in applying deep learning techniques to clinical data, it is still worthwhile to look forward to a promising future for deep learning applications in clinical big data in the direction of precision medicine.
+DA  - 2019/12//
+PY  - 2019
+DO  - 10.26599/BDMA.2019.9020007
+VL  - 2
+IS  - 4
+SP  - 288
+EP  - 305
+J2  - Big Data Mining and Analytics
+SN  - 2097-406X
+KW  - deep learning
+KW  - Deep learning
+KW  - clinical note
+KW  - Diseases
+KW  - Big Data
+KW  - clinical data
+KW  - Medical diagnostic imaging
+KW  - Data models
+KW  - Electronic Health Record (EHR)
+KW  - medical image
+ER  - 
+
+TY  - CONF
+TI  - Alzheimer's Disease Integrated Ontology (ADIO)
+AU  - N. Shoaip
+AU  - S. Barakat
+AU  - M. Elmogy
+T2  - 2019 14th International Conference on Computer Engineering and Systems (ICCES)
+AB  - In the near future, the elderly will occupy nearly a quarter of the world's population. Such a percentage poses a significant challenge to face diseases related to this age, including Alzheimer's disease (AD), which is responsible for the destruction of brain cells and memory. This paper is our first step toward comprehensive research in the Alzheimer management system. It related to AD knowledge structures and semantic reasoning by using ontology. There is a necessary need to coordinate strategies that reuse existing ontology to support and enhance knowledge resources around the world. So we aim to reuse existing ontology and ensure comprehensive integration between them to improve the accuracy of reasoning. We propose Alzheimer's Disease Integrated Ontology (ADIO) that is intended to integrate two important biomedical ontologies for AD researches (i) Alzheimer's disease ontology (ADO) and (ii) AD Map Ontology (ADMO). ADO was described in OWL format and related to clinical, preclinical, experimental, and molecular mechanisms. ADMO represents the complexity of AD pathophysiology and more specific for the description of biological systems. So ADO and ADMO are relevant complements with each other, and their integration can increase the satisfaction of AD knowledge resources. As a result, HermiT 1.4.3.456 reasoner in Protégé provides checking of AD I 0 consistency, and the results of DLQuery show that ADIO is reliable and effective.
+C3  - 2019 14th International Conference on Computer Engineering and Systems (ICCES)
+DA  - 2019/12/17/17
+PY  - 2019
+DO  - 10.1109/ICCES48960.2019.9068176
+SP  - 374
+EP  - 379
+KW  - Dementia
+KW  - SNOMED CT
+KW  - Cognition
+KW  - Alzheimer's Disease
+KW  - Semantics
+KW  - Interoperability
+KW  - Ontologies
+KW  - Tools
+KW  - ADIO
+KW  - ADMO
+KW  - ADO
+KW  - AlzPathway
+KW  - Ontology Alignment
+KW  - Ontology integration
+ER  - 
+
+TY  - CONF
+TI  - iASiS: Towards Heterogeneous Big Data Analysis for Personalized Medicine
+AU  - A. Krithara
+AU  - F. Aisopos
+AU  - V. Rentoumi
+AU  - A. Nentidis
+AU  - K. Bougatiotis
+AU  - M. -E. Vidal
+AU  - E. Menasalvas
+AU  - A. Rodriguez-Gonzalez
+AU  - E. Samaras
+AU  - P. Garrard
+AU  - M. Torrente
+AU  - M. Provencio Pulla
+AU  - N. Dimakopoulos
+AU  - R. Mauricio
+AU  - J. Rambla De Argila
+AU  - G. Gaetano Tartaglia
+AU  - G. Paliouras
+T2  - 2019 IEEE 32nd International Symposium on Computer-Based Medical Systems (CBMS)
+AB  - The vision of IASIS project is to turn the wave of big biomedical data heading our way into actionable knowledge for decision makers. This is achieved by integrating data from disparate sources, including genomics, electronic health records and bibliography, and applying advanced analytics methods to discover useful patterns. The goal is to turn large amounts of available data into actionable information to authorities for planning public health activities and policies. The integration and analysis of these heterogeneous sources of information will enable the best decisions to be made, allowing for diagnosis and treatment to be personalised to each individual. The project offers a common representation schema for the heterogeneous data sources. The iASiS infrastructure is able to convert clinical notes into usable data, combine them with genomic data, related bibliography, image data and more, and create a global knowledge base. This facilitates the use of intelligent methods in order to discover useful patterns across different resources. Using semantic integration of data gives the opportunity to generate information that is rich, auditable and reliable. This information can be used to provide better care, reduce errors and create more confidence in sharing data, thus providing more insights and opportunities. Data resources for two different disease categories are explored within the iASiS use cases, dementia and lung cancer.
+C3  - 2019 IEEE 32nd International Symposium on Computer-Based Medical Systems (CBMS)
+DA  - 2019/06/05/7
+PY  - 2019
+DO  - 10.1109/CBMS.2019.00032
+SP  - 106
+EP  - 111
+SN  - 2372-9198
+N1  - <p>Export Date: 24 August 2026; Cited By: 13; Conference name: 32nd IEEE International Symposium on Computer-Based Medical Systems, CBMS 2019; Conference date: 5 June 2019 through 7 June 2019; Conference code: 150482</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 13; Conference name: 32nd IEEE International Symposium on Computer-Based Medical Systems, CBMS 2019; Conference date: 5 June 2019 through 7 June 2019; Conference code: 150482</p>
+KW  - Dementia
+KW  - Electronic health records
+KW  - Neurodegenerative diseases
+KW  - Diagnosis
+KW  - Electronic health record
+KW  - Genomics
+KW  - Decision making
+KW  - Personalized medicine
+KW  - Personalized medicines
+KW  - Semantics
+KW  - Big data
+KW  - Data integration
+KW  - Records management
+KW  - Bioinformatics
+KW  - Lung cancer
+KW  - Cancer
+KW  - Lung
+KW  - personalized medicine, genomics, electronic health records, big data analysis, dementia, lung cancer
+KW  - Advanced Analytics
+KW  - Bibliographies
+KW  - Big data analysis
+KW  - Biological organs
+KW  - Knowledge based systems
+KW  - Lung Cancer
+ER  - 
+
+TY  - CONF
+TI  - Hybrid Smart Home based on AI and IoT with Complex Interwoven Activities for Cognitive Health Assessment and Monitoring
+AU  - K. Sundaramoorthy
+AU  - G. Senthilkumar
+AU  - P. V
+AU  - V. Shanmugasundaram
+AU  - T. Karthikeyan
+AU  - S. Pundir
+T2  - 2022 5th International Conference on Contemporary Computing and Informatics (IC3I)
+AB  - Rapid population ageing in Europe and North America is altering regional demographics and placing strain on healthcare systems, which could ultimately lower service standards. When it comes to providing care at the patient’s point of perception, telemedicine can be a viable option because it allows, remote monitoring to the target for real time. Moreover, it also allows two-way communication with medical professionals. The majority of time for many people, regardless of age, health, or ability, is spent in their own homes. Therefore, sickness can be predicted and prevented before the patient notices any signs by transforming smart homes into diagnostic environments for real-time, continuous health monitoring. The World Health Organization states that it is impossible to assess health, well-being, or quality of life without tracking multiple, interrelated factors. The home can be transformed into a diagnostic place with the help of the sensing devices and technology we discuss in this work. We think about how to combine sensing devices across all four WHO categories in terms of raw and processed data, synchronization and transmission. To achieve hierarchical multi-layer data fusion, we use a bus-based scalable intelligent system to build a hybrid topology. This allows for both short-term monitoring (event detection and alerting) and long-term monitoring (prediction and prevention).
+C3  - 2022 5th International Conference on Contemporary Computing and Informatics (IC3I)
+DA  - 2022/12/14/16
+PY  - 2022
+DO  - 10.1109/IC3I56241.2022.10072505
+SP  - 2044
+EP  - 2048
+KW  - AI
+KW  - Internet of things
+KW  - Data integration
+KW  - Telemedicine
+KW  - Healthcare
+KW  - Smart homes
+KW  - Real-time systems
+KW  - Synchronization
+KW  - Cognitive health assessment
+KW  - Event detection
+KW  - Interwoven activities
+KW  - Remorse monitoring
+KW  - smart home
+KW  - Topology
+ER  - 
+
+TY  - CONF
+TI  - STDFN: A Taxi Flow Prediction Model Based on Spatial-Temporal Data Fusion
+AU  - H. Qu
+AU  - Z. Lv
+AU  - J. Li
+T2  - 2024 Twelfth International Conference on Advanced Cloud and Big Data (CBD)
+AB  - The prediction of taxi flow has significant research value for the optimization of overall traffic management, enhancing urban transportation efficiency, effectively reducing carbon emission, as well as improving the convenience for both passengers and drivers. It is manifest that the complexity of taxi flow data is not merely due to its inherent spatial-temporal correlation, but also impacted by various external multi-source spatial-temporal data. Despite numerous existing research efforts attempting to capture the spatial-temporal characteristics of taxi flow prediction, there are scarce results in feature integration harvested from multi-source spatial-temporal data. Hence, this research mainly explores the relationship between different multi-source spatial -temporal data and taxi flow, aiming to convert these data into external spatial-temporal correlation impact factors. Subsequently, a specially designed spatial-temporal data fusion model, Spatial-Temporal Data Fusion Network (STDFN), is employed, which categorizes these various external spatial-temporal impact factors into spatial and temporal impact factors according to their specific characteristics. Spatial and temporal influence factors are respectively processed through graph convolution and temporal convolution for feature extraction and fusion. By comparing the experimental results on real-world data with the baseline model established in this study, rigorous testing on multiple TaxiBJ datasets demonstrated an average improvement of 13.340/0 across several evaluation metrics. Furthermore, the proposed method excelled in long-term prediction tasks, showcasing higher accuracy and robustness.
+C3  - 2024 Twelfth International Conference on Advanced Cloud and Big Data (CBD)
+DA  - 2024/12/28/Nov.-2
+PY  - 2024
+DO  - 10.1109/CBD65573.2024.00051
+SP  - 240
+EP  - 245
+SN  - 2573-301X
+KW  - Feature extraction
+KW  - Predictive models
+KW  - Convolution
+KW  - Data integration
+KW  - Testing
+KW  - Data models
+KW  - Measurement
+KW  - Correlation
+KW  - Graph Convolution
+KW  - Multi-source Spatial-Temporal Data
+KW  - Public transportation
+KW  - Spatia1- Temporal Model
+KW  - Taxi Flow
+KW  - Temperature
+ER  - 
+
+TY  - CONF
+TI  - Feasibility of an mHealth Closed-Loop System for the Optimization of Parkinson's Disease Treatment
+AU  - D. Gatsios
+AU  - G. Rigas
+AU  - G. Bourazanis
+AU  - S. Konitsiotis
+T2  - 2023 8th South-East Europe Design Automation, Computer Engineering, Computer Networks and Social Media Conference (SEEDA-CECNSM)
+AB  - In this work we present the design of a treatment management system for Parkinson's disease (PD). The system is based on patient and device reported outcomes that combined with patient's health record data provide recommendations to treating physicians. The recommendations are based on a two-level system. In the first level patient data are incorporated in a clinical decision support system (CDSS) which provides a number of treatment alternatives based on expert rules and evidence-based guidelines. The second level is based on Pharmacokinetic and Pharmacodynamic (PK/PD) models enabling the evaluation of the expected benefit of each recommendation. The main components and requirements of the specific system are discussed and a real life example supporting its potential is presented.
+C3  - 2023 8th South-East Europe Design Automation, Computer Engineering, Computer Networks and Social Media Conference (SEEDA-CECNSM)
+DA  - 2023/11/10/12
+PY  - 2023
+DO  - 10.1109/SEEDA-CECNSM61561.2023.10470929
+SP  - 1
+EP  - 4
+KW  - Parkinson's disease
+KW  - Europe
+KW  - Sensors
+KW  - clinical decision support system
+KW  - mHealth
+KW  - Medical services
+KW  - Social networking (online)
+KW  - Sensor systems
+KW  - Pharmacodynamics
+ER  - 
+
+TY  - JOUR
+TI  - Integrating Multi-Omics Data With EHR for Precision Medicine Using Advanced Artificial Intelligence
+AU  - L. Tong
+AU  - W. Shi
+AU  - M. Isgut
+AU  - Y. Zhong
+AU  - P. Lais
+AU  - L. Gloster
+AU  - J. Sun
+AU  - A. Swain
+AU  - F. Giuste
+AU  - M. D. Wang
+T2  - IEEE Reviews in Biomedical Engineering
+AB  - With the recent advancement of novel biomedical technologies such as high-throughput sequencing and wearable devices, multi-modal biomedical data ranging from multi-omics molecular data to real-time continuous bio-signals are generated at an unprecedented speed and scale every day. For the first time, these multi-modal biomedical data are able to make precision medicine close to a reality. However, due to data volume and the complexity, making good use of these multi-modal biomedical data requires major effort. Researchers and clinicians are actively developing artificial intelligence (AI) approaches for data-driven knowledge discovery and causal inference using a variety of biomedical data modalities. These AI-based approaches have demonstrated promising results in various biomedical and healthcare applications. In this review paper, we summarize the state-of-the-art AI models for integrating multi-omics data and electronic health records (EHRs) for precision medicine. We discuss the challenges and opportunities in integrating multi-omics data with EHRs and future directions. We hope this review can inspire future research and developing in integrating multi-omics data with EHRs for precision medicine.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/RBME.2023.3324264
+VL  - 17
+SP  - 80
+EP  - 97
+J2  - IEEE Reviews in Biomedical Engineering
+SN  - 1941-1189
+KW  - electronic health records
+KW  - artificial intelligence
+KW  - precision
+KW  - Precision medicine
+KW  - Diseases
+KW  - Feature extraction
+KW  - data integration
+KW  - Bioinformatics
+KW  - Medical services
+KW  - Cancer
+KW  - Dimensionality reduction
+KW  - Multi-omics
+ER  - 
+
+TY  - CONF
+TI  - A Domain-Structured Ensemble Framework for Perioperative Outcome Prediction Using Electronic Health Record Data
+AU  - S. Shukla
+AU  - C. Barboi
+T2  - 2026 IEEE 14th International Conference on Healthcare Informatics (ICHI)
+AB  - Perioperative risk prediction models are often limited by narrow surgical populations, incomplete intraoperative data, poor calibration, and limited interpretability. We present a domain-structured ensemble framework for perioperative outcome prediction using routinely collected electronic health record (EHR) data, designed for extensibility across diverse clinical endpoints. The framework organizes predictors into three clinically motivated domains: patient-related (baseline vulnerability), surgery-related (procedural characteristics), and anesthetics-related (intraoperative exposures and physiologic perturbations). Domain-specific gradient boosting models generate independent risk estimates, which are integrated through a logistic regression meta-learner to produce calibrated predictions. We demonstrate the framework using postoperative delirium (POD) as an exemplar application in a case–control sample of 5,386 surgical encounters (2,693 cases, 2,693 controls) from a statewide health information exchange. POD was identified through dual confirmation requiring both ICD codes and positive Confusion Assessment Method screening within seven postoperative days; patients with preexisting dementia were excluded. The stacked meta-learner achieved an area under the receiver operating characteristic curve (AUROC) of 0.899 (95% CI: 0.891–0.906), precision-recall AUC of 0.881, and Brier score of 0.126, compared with 0.849 for the best single-stage model. Domain ablation analysis confirmed that the three-domain architecture improved both discrimination and calibration relative to a surgery-only model (AUROC 0.879, Brier 0.140). Temporal validation on held-out post-2017 data yielded AUROC of 0.915. Calibration was excellent: intercept −0.006 (95% CI: −0 083 to 0.070), slope 1.035 (95% CI: 0.982 to 1.088). Decision curve analysis, corrected for case–control sampling, demonstrated positive net benefit across clinically plausible risk thresholds. The framework’s modular architecture supports substitution of outcome definitions, extension of predictor domains, and dynamic risk updating as perioperative data accrue. With external validation, this approach may serve as a scalable foundation for interpretable, calibration-aware perioperative clinical decision support across multiple postoperative outcomes.
+C3  - 2026 IEEE 14th International Conference on Healthcare Informatics (ICHI)
+DA  - 2026/06/01/3
+PY  - 2026
+DO  - 10.1109/ICHI69079.2026.00056
+SP  - 377
+EP  - 385
+SN  - 2575-2634
+KW  - electronic health records
+KW  - Modeling
+KW  - clinical decision support
+KW  - Calibration
+KW  - Logistic regression
+KW  - Aging
+KW  - ensemble learning
+KW  - Probability
+KW  - decision curve analysis
+KW  - model calibration
+KW  - Printing
+KW  - Architecture
+KW  - ASA
+KW  - Computer architecture
+KW  - domain-structured modeling
+KW  - model interpretability
+KW  - perioperative risk prediction
+KW  - Surgery
+ER  - 
+
+TY  - CONF
+TI  - Enhanced Medical Diagnosis Using Multimodal Deep Learning: A Comprehensive approach to Data Fusion and Analysis
+AU  - N. Sharma
+AU  - S. Sharma
+T2  - 2025 International Conference on Intelligent Computing and Knowledge Extraction (ICICKE)
+AB  - By using Multimodal Deep Learning, various data sets can be used to improve accuracy and reliability in medical diagnosis. In this context, we present MedFusionNet, a new deep learning architecture designed to integrate imaging data such as MRIs and CT scans with electronic health records for optimized EHR-driven clinical decision support systems. The primary objective of MedFusionNet is to address the limitations imposed by single-modality models using a primary hybrid fusion approach which employs CNNs, RNNs, and transformers to perform feature complementarity extraction and alignment from various data sources. Evaluation experiments indicated that MedFusionNet has achieved better results compared to preceding models with respect to staging Alzheimer’s disease, detecting pulmonary embolisms and other hallmark tasks. The diagnosis of these conditions was accomplished with high rates of accuracy, robust tolerance for missing data, and low tendency towards overfitting. Attention must be given to the innovative dynamic real-time diagnosis and treatment planning underpinned by MedFusionNet. Future work will focus on model validation and incorporating interpretability within clinical settings.
+C3  - 2025 International Conference on Intelligent Computing and Knowledge Extraction (ICICKE)
+DA  - 2025/06/06/7
+PY  - 2025
+DO  - 10.1109/ICICKE65317.2025.11136436
+SP  - 1
+EP  - 6
+N1  - <p>Export Date: 19 August 2026; Cited By: 1; Correspondence Address: N. Sharma; KIET Group of Instituitons, Delhi- NCR, Computer Science and Engineering Department, Ghaziabad, India; email: nidhi.2325mcse1013@kiet.edu; Conference name: 2025 International Conference on Intelligent Computing and Knowledge Extraction, ICICKE 2025; Conference date: 6 June 2025 through 7 June 2025; Conference code: 211851</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 1; Correspondence Address: N. Sharma; KIET Group of Instituitons, Delhi- NCR, Computer Science and Engineering Department, Ghaziabad, India; email: nidhi.2325mcse1013@kiet.edu; Conference name: 2025 International Conference on Intelligent Computing and Knowledge Extraction, ICICKE 2025; Conference date: 6 June 2025 through 7 June 2025; Conference code: 211851</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 1; Correspondence Address: N. Sharma; KIET Group of Instituitons, Delhi- NCR, Computer Science and Engineering Department, Ghaziabad, India; email: nidhi.2325mcse1013@kiet.edu; Conference name: 2025 International Conference on Intelligent Computing and Knowledge Extraction, ICICKE 2025; Conference date: 6 June 2025 through 7 June 2025; Conference code: 211851</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 1; Correspondence Address: N. Sharma; KIET Group of Instituitons, Delhi- NCR, Computer Science and Engineering Department, Ghaziabad, India; email: nidhi.2325mcse1013@kiet.edu; Conference name: 2025 International Conference on Intelligent Computing and Knowledge Extraction, ICICKE 2025; Conference date: 6 June 2025 through 7 June 2025; Conference code: 211851</p>
+KW  - Neurodegenerative diseases
+KW  - Deep learning
+KW  - Transformers
+KW  - Electronic health record
+KW  - Electronic medical records
+KW  - Data mining
+KW  - Medical computing
+KW  - Medical imaging
+KW  - Medical Imaging
+KW  - Multi-modal
+KW  - Electronic health
+KW  - Health records
+KW  - Computer aided diagnosis
+KW  - Data accuracy
+KW  - Data Fusion
+KW  - Data set
+KW  - eHealth
+KW  - Electronic Health Records (EHR)
+KW  - Imaging data
+KW  - Learning architectures
+KW  - MRI scan
+KW  - Neural-networks
+KW  - Recurrent neural network
+KW  - Recurrent Neural Networks (RNN)
+KW  - Feature extraction
+KW  - Data integration
+KW  - Accuracy
+KW  - Recurrent neural networks
+KW  - Medical diagnosis
+KW  - Soft sensors
+ER  - 
+
+TY  - CONF
+TI  - ALCMAEON: A Multidimensional Big Data AnaLytiCs PlatforM for Supporting Predictive Analysis and Mining over Clinical and MEdical (Big) Data ON Alzheimer's Disease Patients
+AU  - A. Cuzzocrea
+T2  - 2025 IEEE International Conference on Big Data (BigData)
+AB  - Focusing on the main research context of enabling predictive and Multidimensional Big Data Analytics over Healthcare Data, this paper introduces ALCMAEON, an innovative Multidimensional Big Data AnaLytiCs PlatforM for Supporting Predictive Analysis and Mining over Clinical and MEdical (Big) Data ON Alzheimer's Disease Patients. A comprehensive description of ALCMAEON architecture and its detailed UML-based software engineering modelling is presented and discussed, formally defining the structural components and their interactions to significantly integrate the conceptual and engineering contributions of our research.
+C3  - 2025 IEEE International Conference on Big Data (BigData)
+DA  - 2025/12/08/11
+PY  - 2025
+DO  - 10.1109/BigData66926.2025.11401556
+SP  - 4532
+EP  - 4543
+SN  - 2573-2978
+KW  - Alzheimer's disease
+KW  - Predictive analytics
+KW  - Data mining
+KW  - Big Data
+KW  - Medical services
+KW  - Big Data Analytics
+KW  - Big Healthcare Data Analytics
+KW  - Big Healthcare Data Management
+KW  - Data analysis
+KW  - Focusing
+KW  - Multidimensional Big Data Analytics
+KW  - Software engineering
+ER  - 
+
+TY  - CONF
+TI  - Dynamic Patient Stratification with Deep Neural Networks Using Multi-Modal Health Data for Precision Healthcare
+AU  - K. Karthika
+AU  - B. M
+AU  - R. L. Jyothi
+AU  - R. Meenambigai
+AU  - R.Hema
+AU  - M. Muthulekshmi
+T2  - 2025 IEEE 6th Global Conference for Advancement in Technology (GCAT)
+AB  - The rapid progression of healthcare technology has resulted in the aggregation of extensive, multi-modal health data, including clinical records, medical imaging, wearable sensor data, and genetics. Traditional patient stratification techniques often inadequately reflect the complexity and dynamic characteristics of patient health, limiting the possibilities for personalized therapy. This research introduces an innovative method for dynamic patient stratification using Deep Neural Networks (DNNs) to examine multi-modal health data for precision healthcare. Deep neural networks may learn complex patterns from high-dimensional, heterogeneous data, enabling more precise and immediate classification of patients according to their health state. This approach integrates diverse data types such as electronic health records, sensor data, and genetic information, facilitating the continual updating of patient classifications and equipping healthcare professionals with relevant insights for prompt and personalized therapies. The proposed method improves patient outcome predictions and enables the creation of personalized treatment plans according to each patient's specific requirements. As new data is gathered, the capacity to evaluate patient health dynamically in real-time is expected to enhance clinical decision-making, decrease healthcare expenditure, and eventually result in improved health outcomes. This method signifies a substantial advancement in precision healthcare.
+C3  - 2025 IEEE 6th Global Conference for Advancement in Technology (GCAT)
+DA  - 2025/10/24/26
+PY  - 2025
+DO  - 10.1109/GCAT66372.2025.11368465
+SP  - 1
+EP  - 6
+KW  - Precision medicine
+KW  - Personalized Medicine
+KW  - Wearable sensors
+KW  - Predictive models
+KW  - Transfer learning
+KW  - Biomedical imaging
+KW  - Real-time systems
+KW  - Genetics
+KW  - Soft sensors
+KW  - Transforms
+KW  - Artificial neural networks
+KW  - Health Data Integration
+KW  - Patient Outcome Prediction
+KW  - Patient Stratification
+KW  - Precision Healthcare
+ER  - 
+
+TY  - JOUR
+TI  - Harnessing the Power of Smart and Connected Health to Tackle COVID-19: IoT, AI, Robotics, and Blockchain for a Better World
+AU  - F. Firouzi
+AU  - B. Farahani
+AU  - M. Daneshmand
+AU  - K. Grise
+AU  - J. Song
+AU  - R. Saracco
+AU  - L. L. Wang
+AU  - K. Lo
+AU  - P. Angelov
+AU  - E. Soares
+AU  - P. -S. Loh
+AU  - Z. Talebpour
+AU  - R. Moradi
+AU  - M. Goodarzi
+AU  - H. Ashraf
+AU  - M. Talebpour
+AU  - A. Talebpour
+AU  - L. Romeo
+AU  - R. Das
+AU  - H. Heidari
+AU  - D. Pasquale
+AU  - J. Moody
+AU  - C. Woods
+AU  - E. S. Huang
+AU  - P. Barnaghi
+AU  - M. Sarrafzadeh
+AU  - R. Li
+AU  - K. L. Beck
+AU  - O. Isayev
+AU  - N. Sung
+AU  - A. Luo
+T2  - IEEE Internet of Things Journal
+AB  - As COVID-19 hounds the world, the common cause of finding a swift solution to manage the pandemic has brought together researchers, institutions, governments, and society at large. The Internet of Things (IoT), artificial intelligence (AI)—including machine learning (ML) and Big Data analytics—as well as Robotics and Blockchain, are the four decisive areas of technological innovation that have been ingenuity harnessed to fight this pandemic and future ones. While these highly interrelated smart and connected health technologies cannot resolve the pandemic overnight and may not be the only answer to the crisis, they can provide greater insight into the disease and support frontline efforts to prevent and control the pandemic. This article provides a blend of discussions on the contribution of these digital technologies, propose several complementary and multidisciplinary techniques to combat COVID-19, offer opportunities for more holistic studies, and accelerate knowledge acquisition and scientific discoveries in pandemic research. First, four areas, where IoT can contribute are discussed, namely: 1) tracking and tracing; 2) remote patient monitoring (RPM) by wearable IoT (WIoT); 3) personal digital twins (PDTs); and 4) real-life use case: ICT/IoT solution in South Korea. Second, the role and novel applications of AI are explained, namely: 1) diagnosis and prognosis; 2) risk prediction; 3) vaccine and drug development; 4) research data set; 5) early warnings and alerts; 6) social control and fake news detection; and 7) communication and chatbot. Third, the main uses of robotics and drone technology are analyzed, including: 1) crowd surveillance; 2) public announcements; 3) screening and diagnosis; and 4) essential supply delivery. Finally, we discuss how distributed ledger technologies (DLTs), of which blockchain is a common example, can be combined with other technologies for tackling COVID-19.
+DA  - 2021/08/15/
+PY  - 2021
+DO  - 10.1109/JIOT.2021.3073904
+VL  - 8
+IS  - 16
+SP  - 12826
+EP  - 12846
+J2  - IEEE Internet of Things Journal
+SN  - 2327-4662
+KW  - Artificial intelligence
+KW  - big data
+KW  - Artificial intelligence (AI)
+KW  - COVID-19
+KW  - Pandemics
+KW  - eHealth
+KW  - pandemic
+KW  - blockchain
+KW  - healthcare
+KW  - digital twin
+KW  - Medical services
+KW  - robotics
+KW  - Internet of Things
+KW  - Internet of Things (IoT)
+KW  - Robots
+KW  - Vaccines
+KW  - wearable
+ER  - 
+
+TY  - CONF
+TI  - Combining heterogeneous patient-level data into tranSMART to support multicentre studies
+AU  - J. R. Almeida
+AU  - L. B. Silva
+AU  - A. Pazos
+AU  - J. L. Oliveira
+T2  - 2022 IEEE 35th International Symposium on Computer-Based Medical Systems (CBMS)
+AB  - Many medical studies have been conducted aiming for better understanding of the causes of diseases and to assist in treatments and protective factors. In some cases, these studies do not produce impactful findings due to the small number of participants. Some initiatives already invested efforts in conducting multicentre studies, which raises other technical challenges due to the heterogeneity of datasets. The analysis of such data sources implies dealing with different data structures, terminologies, concepts, languages, and most importantly, the knowledge behind the data. In this paper, we present a methodology to centralise different datasets into the tranSMART application, using a harmonising strategy based on standard data schema. This methodology can help researchers to generate evidence from a wider variety of data sources. This proposal was validated using Alzheimer's Disease cohorts from several countries, combining at the end 6,669 subjects and 172 clinical concepts. The harmonised datasets can provide multi-cohort queries and analysis. The software package is available, under the MIT license, at https://github.com/bioinformatics-ua/tranSMART-migrator.
+C3  - 2022 IEEE 35th International Symposium on Computer-Based Medical Systems (CBMS)
+DA  - 2022/07/21/23
+PY  - 2022
+DO  - 10.1109/CBMS55023.2022.00018
+SP  - 62
+EP  - 65
+SN  - 2372-9198
+KW  - OMOP CDM
+KW  - Pipelines
+KW  - Soft sensors
+KW  - Terminology
+KW  - Data structures
+KW  - ETL
+KW  - Clinical Studies
+KW  - Data Harmonisation
+KW  - Licenses
+KW  - Observational Studies
+KW  - Proposals
+KW  - Software packages
+KW  - tranSMART
+ER  - 
+
+TY  - CONF
+TI  - Embedded Deep NN with Convolution NN-ID to Binominal Sentiment Prediction
+AU  - S. Gokila
+AU  - S. Rajeswari
+AU  - D. Helen
+AU  - A. Lakshna
+T2  - 2024 Ninth International Conference on Science Technology Engineering and Mathematics (ICONSTEM)
+AB  - Objective: The objective is to develop a generalized deep learning system for sentiment analysis in a feedback system. This implies an intention to create a model that can effectively analyze sentiment across different domains or datasets. Methodology: It is proven that the deep learning systems are playing a major role in NLP, but still there is a need of enhancement to make the prediction system a perfect one. The Convolution Neural Network (CNN) could emphasize its ability to capture spatial dependencies in textual data and the Deep Neural Network(DNN) fetches the feature in text with varying semantics. In this context the proposed work Embed the Deep Neural Network with Convolution Neural Network in a three-layered ID architecture(EDNN with CNN-ID.) The model is enhanced in generalizing input_shape, kernel, channel, and filter parameters of the convolution layer. It produces remarkable results in sentimental analysis. The work is experimented with a feedback system from three different domains like Movie Review, Doctor Treatment Review, Product Review. Result: The EDNN with CNN-ID produces accuracy 93%, 91% and 91% for the three datasets
+C3  - 2024 Ninth International Conference on Science Technology Engineering and Mathematics (ICONSTEM)
+DA  - 2024/04/04/5
+PY  - 2024
+DO  - 10.1109/ICONSTEM60960.2024.10568712
+SP  - 1
+EP  - 7
+KW  - Natural Language Processing
+KW  - Deep Learning
+KW  - Deep learning
+KW  - Semantics
+KW  - Convolution
+KW  - Accuracy
+KW  - Reviews
+KW  - Training data
+KW  - Sentiment analysis
+KW  - Channel
+KW  - Convolution Neural Network
+KW  - Filter
+ER  - 
+
+TY  - JOUR
+TI  - A Multi-Sensor Fusion Scheme to Increase Life Autonomy of Elderly People With Cognitive Problems
+AU  - G. HernáNdez-PeñAloza
+AU  - A. Belmonte-Hernández
+AU  - M. Quintana
+AU  - F. ÁLvarez
+T2  - IEEE Access
+AB  - Elderly people care is a major challenge for the smart-cities of future. This represents a valuable opportunity to develop scalable applications to cover the special needs in terms of health monitoring and accessibility for people with cognitive impairments. In this paper, a complete system to support daily activities of elderly people based on a multi-sensor scheme is presented. This system is intended to be deployed not only at home, but also at crowded places, such as daily care centers. A multi-layer architecture is drawn to ensure system modularity and interoperability of heterogeneous data with concurrent services. The proposed system includes a set of algorithms for data gathering and processing to detect abnormal events in the considered scenarios. The experiments performed in real scenarios have led to a good performance of the algorithms proposed as well as high accuracy in event detection for both environments.
+DA  - 2018///
+PY  - 2018
+DO  - 10.1109/ACCESS.2017.2735809
+VL  - 6
+SP  - 12775
+EP  - 12789
+J2  - IEEE Access
+SN  - 2169-3536
+KW  - healthcare
+KW  - Medical services
+KW  - Sensor systems
+KW  - Cameras
+KW  - Monitoring
+KW  - multi-modal fusion
+KW  - Synchronization
+KW  - Abnormal behavior detection
+KW  - depth sensors
+KW  - Wireless sensor networks
+KW  - WSN
+ER  - 
+
+TY  - CONF
+TI  - Translation-Based Fusion for Multimodal Sentiment Analysis: Short Comprehensive Review
+AU  - T. Nada
+AU  - K. Saad Yassir
+AU  - O. Youness
+AU  - N. El Habib
+T2  - 2024 Sixth International Conference on Intelligent Computing in Data Sciences (ICDS)
+AB  - As social media continues to grow in popularity and multimedia content becomes increasingly prevalent, traditional text-based sentiment analysis methods may not capture the complete picture. Multimodal sentiment analysis (MSA) aims to overcome this limitation by incorporating multiple modes of data, such as text, images, and audio, to analyze and understand the sentiment expressed by individuals. This paper offers an extensive review of approaches employing translation-based fusion techniques to tackle challenges in Multimodal Sentiment Analysis. Firstly, it briefly outlines the fundamentals of MSA, including the MSA process, the importance of modalities, and the most widely used datasets. It also explains the existing categories of fusion methods in MSA. Subsequently, it details the architectures and key contributions of existing translation-based MSA techniques, and discusses the performance of these translation-based models on the two benchmark datasets, CMU-MOSI and CMU-MOSEI. It concludes by discussing challenges faced by multimodal sentiment analysis.
+C3  - 2024 Sixth International Conference on Intelligent Computing in Data Sciences (ICDS)
+DA  - 2024/10/23/24
+PY  - 2024
+DO  - 10.1109/ICDS62089.2024.10756364
+SP  - 1
+EP  - 9
+KW  - Feature extraction
+KW  - Risk management
+KW  - Visualization
+KW  - Social networking (online)
+KW  - Reviews
+KW  - Robustness
+KW  - Soft sensors
+KW  - Synchronization
+KW  - Psychology
+KW  - Sentiment analysis
+KW  - MSA
+KW  - Modality alignment challenges in MSA
+KW  - Translation-based Fusion
+ER  - 
+
+TY  - CONF
+TI  - Machine Learning and Deep Learning in Neuroimaging: Review of Brain Connectivity Analysis for Diagnosis and Prognosis
+AU  - A. J. Kumar
+AU  - J. Singla
+T2  - 2026 4th International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT)
+AB  - Diagnosis of mental disorders like epilepsy, depression and Alzheimer's in an effective and “objective” manner is difficult. With the help of AI along with imaging methods like EEG and fMRI has helped researchers' study how different sections of our brain connect and work together. Recently Deep Learning models are becoming popular for brain connectivity and EEG data. They improve classification with the use of signal features and brain connectivity. Still limitation expresses through research methods differences, little transparency of deep networks and non-generalizable datasets. Future in this field can grow through explainable AI with common data standards and combination of multiple imaging types to build understandable and reliable diagnostic tools.
+C3  - 2026 4th International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT)
+DA  - 2026/02/04/6
+PY  - 2026
+DO  - 10.1109/IDCIoT67589.2026.11455832
+SP  - 944
+EP  - 949
+KW  - Machine Learning
+KW  - Alzheimer's disease
+KW  - Deep Learning
+KW  - Alzheimer's
+KW  - Deep learning
+KW  - Electroencephalography
+KW  - Brain
+KW  - Brain modeling
+KW  - Reliability
+KW  - Parkinson's
+KW  - Protocols
+KW  - Data models
+KW  - Reviews
+KW  - Standards
+KW  - Imaging
+KW  - Connectivity
+ER  - 
+
+TY  - CONF
+TI  - Exploring Deep Learning Models for Early-Stage Alzheimer’s Disease Prediction: A Comparative Study
+AU  - G. Kaur
+AU  - S. Ahuja
+AU  - A. Kumar
+T2  - 2025 5th International Conference on Soft Computing for Security Applications (ICSCSA)
+AB  - A progressive neurological disease, alzheimer's disease critically reduces memory and cognitive ability early detection is therefore very important in slowing down its development. This study utilizes MRI data from the Open Access Series of Imaging Studies (OASIS) dataset to evaluate deep learning models for the early prediction of Alzheimer's Disease. This study evaluates and compares many prominent deep learning-based architectures including ResNet-50, VGG-16, MobileNet, and InceptionResNetv2. Normalizing, resizing, and augmenting data helped to improve model resilience and solve data imbalance. Key performance metrics such as accuracy, precision, recall, F1 score, sensitivity, and specificity are helped to evaluate the efficiency of models. Although all models show good ability in spotting early AD symptoms, the findings of this work show feasibility of deep learning models in neuroimaging-based early AD prediction and offer understanding of model selection depending on clinical or computational requirements. Future research might concentrate on explainable artificial intelligence techniques to improve clinical applicability and diagnostic trustworthiness and multimodal data integration.
+C3  - 2025 5th International Conference on Soft Computing for Security Applications (ICSCSA)
+DA  - 2025/08/04/6
+PY  - 2025
+DO  - 10.1109/ICSCSA66339.2025.11170719
+SP  - 2206
+EP  - 2212
+KW  - Alzheimer's disease
+KW  - Deep Learning
+KW  - Alzheimer’s disease
+KW  - Early Diagnosis
+KW  - Deep learning
+KW  - Magnetic resonance imaging
+KW  - Explainable AI
+KW  - Convolutional neural network
+KW  - Predictive models
+KW  - Transfer learning
+KW  - Accuracy
+KW  - Medical Image Analysis
+KW  - MRI Classification
+KW  - Computer architecture
+KW  - Computational modeling
+KW  - Data models
+KW  - InceptionResNetv2
+KW  - MobileNet
+KW  - OASIS Dataset
+KW  - ResNet-50
+KW  - VGG16
+ER  - 
+
+TY  - CONF
+TI  - A Review on AI-Driven Multi-Modal Data Integration in Personalized Medicine: Advancements in Diagnosis, Prognosis, and Treatment Optimization
+AU  - M. E
+AU  - K. P. J
+AU  - B. P
+AU  - Y. P. V
+AU  - S. R
+AU  - P. R
+T2  - 2025 International Conference on Emerging Technologies in Engineering Applications (ICETEA)
+AB  - The merging of various data types constitutes an innovative medical strategy which enhances physicians' abilities to detect and predict diseases while creating better therapy protocols. Artificial intelligence (AI) along with deep learning models improve precision healthcare by analyzing various data sources which encompass genomic sequences and electronic health records (EHRs) with medical imaging information and information gathered from wearable sensors. This review discusses essential findings from multi-modal data studies about diagnostic tools developed with AI methods as well as predictive models that forecast therapy results and novel biomarker identification techniques. This paper elaborates on methodological techniques and points out dominant patterns before discussing existing knowledge deficits scientists must resolve. A discussion about data heterogeneity, interpretability issues and privacy challenges emerges during the exploration of future methods to improve AI-driven multi-modal integration in clinical practice.
+C3  - 2025 International Conference on Emerging Technologies in Engineering Applications (ICETEA)
+DA  - 2025/06/05/6
+PY  - 2025
+DO  - 10.1109/ICETEA64585.2025.11099728
+SP  - 1
+EP  - 6
+KW  - Machine Learning
+KW  - Deep Learning
+KW  - Artificial Intelligence
+KW  - Prognosis
+KW  - Deep learning
+KW  - Diagnosis
+KW  - Precision Medicine
+KW  - Precision medicine
+KW  - Personalized Medicine
+KW  - Wearable sensors
+KW  - Predictive models
+KW  - Data integration
+KW  - Medical diagnostic imaging
+KW  - Protocols
+KW  - Reviews
+KW  - Soft sensors
+KW  - Medical Data Fusion
+KW  - Prognostics and health management
+ER  - 
+
+TY  - JOUR
+TI  - Prediction of Delirium Risk in Mild Cognitive Impairment Using Time-Series Data, Machine Learning and Comorbidity Patterns – A Retrospective Study
+AU  - S. Ramamoorthy
+AU  - P. Rani
+AU  - G. Matthews
+AU  - S. L. Cloherty
+AU  - M. Babaei
+AU  - J. Mahon
+AU  - R. Kane
+AU  - C. Untario
+T2  - IEEE Journal of Biomedical and Health Informatics
+AB  - Delirium represents a significant clinical concern characterised by high morbidity and mortality rates, particularly in patients with mild cognitive impairment (MCI). This study investigates the associated risk factors for delirium by analysing the comorbidity patterns relevant to MCI and developing a longitudinal predictive model leveraging machine learning (ML) methodologies. A retrospective analysis utilising the MIMIC-IV v2.2 database was performed to evaluate comorbid conditions, survival probabilities, and predictive modelling outcomes. The examination of comorbidity patterns identified distinct risk profiles for the MCI population. Kaplan-Meier survival analysis demonstrated that individuals with MCI exhibit markedly reduced survival probabilities when developing delirium compared to their non-MCI counterparts, underscoring the heightened vulnerability within this cohort. For predictive modelling, a Long Short-Term Memory (LSTM) model was implemented utilising time-series data, demographic variables, Charlson Comorbidity Index (CCI) scores, and an array of comorbid conditions. The model demonstrated robust predictive capabilities with an Area Under the Receiver Operating Characteristic Curve (AUROC) of 0.92 and an Area Under the Precision-Recall Curve (AUPRC) of 0.91. This study underscores the critical role of comorbidities in evaluating delirium risk and highlights the efficacy of time-series predictive modeling in pinpointing patients at elevated risk for delirium development.
+DA  - 2025/12//
+PY  - 2025
+DO  - 10.1109/JBHI.2025.3609068
+VL  - 29
+IS  - 12
+SP  - 8791
+EP  - 8798
+J2  - IEEE Journal of Biomedical and Health Informatics
+SN  - 2168-2208
+N1  - <p>Export Date: 19 August 2026; Cited By: 1; Correspondence Address: P. Rani; RMIT University, Department of Biomedical Engineering, School of Engineering, Melbourne, 3000, Australia; email: priya.rani@rmit.edu.au; CODEN: ITIBF</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Correspondence Address: P. Rani; RMIT University, Department of Biomedical Engineering, School of Engineering, Melbourne, 3000, Australia; email: priya.rani@rmit.edu.au; CODEN: ITIBF</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Correspondence Address: P. Rani; RMIT University, Department of Biomedical Engineering, School of Engineering, Melbourne, 3000, Australia; email: priya.rani@rmit.edu.au; CODEN: ITIBF</p>
+N1  - <p>Export Date: 24 August 2026; Cited By: 2; Correspondence Address: P. Rani; RMIT University, Department of Biomedical Engineering, School of Engineering, Melbourne, 3000, Australia; email: priya.rani@rmit.edu.au; CODEN: ITIBF</p>
+KW  - Female
+KW  - Humans
+KW  - Machine Learning
+KW  - Male
+KW  - Retrospective Studies
+KW  - electronic health records
+KW  - Machine learning
+KW  - ICD-10
+KW  - Aged
+KW  - Aged, 80 and over
+KW  - Comorbidity
+KW  - epidemiology
+KW  - Risk Factors
+KW  - Middle Aged
+KW  - Mortality
+KW  - machine learning
+KW  - diagnosis
+KW  - survival analysis
+KW  - mild cognitive impairment
+KW  - Prediction models
+KW  - Mild cognitive impairment
+KW  - Cognitive impairment
+KW  - delirium
+KW  - Electronic health record
+KW  - Cognitive Dysfunction
+KW  - diabetes mellitus
+KW  - Clinical risk prediction
+KW  - Survival analysis
+KW  - prevalence
+KW  - aged
+KW  - Article
+KW  - cognitive defect
+KW  - controlled study
+KW  - female
+KW  - human
+KW  - male
+KW  - very elderly
+KW  - Medical computing
+KW  - comorbidity
+KW  - diagnostic test accuracy study
+KW  - major clinical study
+KW  - middle aged
+KW  - retrospective study
+KW  - Learning systems
+KW  - recurrent neural network
+KW  - Electronic health
+KW  - Health records
+KW  - Health risks
+KW  - Risk analysis
+KW  - Risk assessment
+KW  - predictive model
+KW  - complication
+KW  - area under the curve
+KW  - cohort analysis
+KW  - receiver operating characteristic
+KW  - risk factor
+KW  - Shapley additive explanation
+KW  - cross validation
+KW  - false discovery rate
+KW  - Predictive models
+KW  - Risk predictions
+KW  - Time series analysis
+KW  - Charlson Comorbidity Index
+KW  - peripheral vascular disease
+KW  - workflow
+KW  - hospital admission
+KW  - Long short-term memory
+KW  - hospital readmission
+KW  - Delirium
+KW  - Short term memory
+KW  - ICD-9
+KW  - long short term memory network
+KW  - Population statistics
+KW  - clinical decision making
+KW  - charlson comorbidity index
+KW  - Charlson comorbidity index
+KW  - clinical risk prediction
+KW  - Clinical risks
+KW  - Co-morbidity analysis
+KW  - Co-morbidity analyze
+KW  - Comorbidities
+KW  - Kaplan-Meier
+KW  - kaplan-meier survival analysis
+KW  - Kaplan-meier survival analyze
+KW  - long short-term memory
+KW  - solid tumor
+KW  - survival rate
+KW  - Time series
+KW  - time series analysis
+KW  - Biological system modeling
+KW  - MIMICs
+KW  - Receivers
+KW  - Data models
+KW  - Analytical models
+KW  - Long short term memory
+ER  - 
+
+TY  - JOUR
+TI  - A Blockchain-Based Consent Mechanism for Access to Fitness Data in the Healthcare Context
+AU  - M. Alhajri
+AU  - C. Rudolph
+AU  - A. S. Shahraki
+T2  - IEEE Access
+AB  - Wearable fitness devices are widely used to track an individual’s health and physical activities to improve the quality of health services. These devices sense a considerable amount of sensitive data processed by a centralized third party. While many researchers have thoroughly evaluated privacy issues surrounding wearable fitness trackers, no study has addressed privacy issues in trackers by giving control of the data to the user. Blockchain is an emerging technology with outstanding advantages in resolving consent management privacy concerns. As there are no fully transparent, legally compliant solutions for sharing personal fitness data, this study introduces an architecture for a human-centric, legally compliant, decentralized and dynamic consent system based on blockchain and smart contracts. Algorithms and sequence diagrams of the proposed system’s activities show consent-related data flow among various agents, which are used later to prove the system’s trustworthiness by formalizing the security requirements. The security properties of the proposed system were evaluated using the formal security modeling framework SeMF, which demonstrates the feasibility of the solution at an abstract level based on formal language theory. As a result, we have shown that blockchain technology is suitable for mitigating the privacy issues of fitness providers by recording individuals’ consent using blockchain and smart contracts.
+DA  - 2022///
+PY  - 2022
+DO  - 10.1109/ACCESS.2022.3154106
+VL  - 10
+SP  - 22960
+EP  - 22979
+J2  - IEEE Access
+SN  - 2169-3536
+KW  - Privacy
+KW  - privacy
+KW  - Heuristic algorithms
+KW  - fitness tracker
+KW  - Blockchain
+KW  - Security
+KW  - Data privacy
+KW  - Medical services
+KW  - Blockchains
+KW  - Smart contracts
+KW  - human-centric
+KW  - wearable devices
+KW  - data protection
+KW  - decentralized
+KW  - regulation
+KW  - security requirements
+KW  - trust
+ER  - 
+
+TY  - CONF
+TI  - A Systematic Review of Machine Learning Models for Predicting Parkinson's Disease Progression
+AU  - A. K. Singh
+AU  - S. Takkar
+T2  - 2025 Seventh International Conference on Computational Intelligence andCommunication Technologies (CCICT)
+AB  - Parkinson Disease is a genetic illness which found primarily in Aged population i.e. after 60years. It is basically arising due to expiration of cell due to age in human brain, that causes degeneration of dopamine in Substantia Nigra Part (SNP). Symptoms of Parkinson’s disease are slow movements, face is of without expression, fingers of hand are vibrating, significant amount of changes in the voice of affected person, these symptoms of disease help to identify this disease, slow writing problem which is also helpful in identifying the disease. This disease cannot be healed but its early detection helps doctors to significantly slow down the growth of disease and also helps to reduce the symptoms of it. After reviewing several papers, it is identified that researchers had use models of areas like machine learning, Deep learning, Artificial intelligence etc., and apply this model on Parkinson’s disease affected person’s voice data or written data to diagnose the disease. Some uses optimization algorithm to increase the performance of model. . Some papers use unbalanced data, by applying some data balancing technique they balance the data.
+C3  - 2025 Seventh International Conference on Computational Intelligence andCommunication Technologies (CCICT)
+DA  - 2025/04/11/12
+PY  - 2025
+DO  - 10.1109/CCICT65753.2025.00041
+SP  - 209
+EP  - 214
+KW  - Machine learning
+KW  - Deep learning
+KW  - Neuroimaging
+KW  - Diseases
+KW  - Machine learning algorithms
+KW  - Brain modeling
+KW  - Predictive models
+KW  - Systematic literature review
+KW  - Parkinson’s Disease
+KW  - Surveys
+KW  - Data models
+KW  - Soft sensors
+KW  - Dataset
+ER  - 
+
+TY  - CONF
+TI  - Advances in Artificial Intelligence and Machine Learning in the Early Diagnosis of Parkinson’s Disease: A Comprehensive Review
+AU  - M. Yogapriya
+AU  - E. Srividhya
+T2  - 2025 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
+AB  - Parkinson ’s disease and other neurodegenerative diseases have a huge impact on the quality of life for a patient. It is difficult to detect this disease early, as the symptoms of the above disease are much like those of other neurological conditions. Early detection of Parkinson ’s disease is highly made possible by artificial intelligence and machine tools. This review discusses various artificial intelligence strategies such as convolutional neural network, support vector machine, and hybrid models. It describes challenges such as bias, feature extraction, and many other issues arising when using artificial intelligence. A number of datasets are utilized for the early diagnosis of the disease and development of its treatments. This review describes better way for future research and the generally available accuracy of early diagnosis of the disease.
+C3  - 2025 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
+DA  - 2025/09/17/19
+PY  - 2025
+DO  - 10.1109/ICoICI65217.2025.11252892
+SP  - 1746
+EP  - 1752
+KW  - Support Vector Machine
+KW  - Parkinson’s disease
+KW  - Neuroimaging
+KW  - Diseases
+KW  - Wearable devices
+KW  - Convolutional neural networks
+KW  - Support vector machines
+KW  - Biological system modeling
+KW  - Convolutional Neural Network
+KW  - Real-time systems
+KW  - Data models
+KW  - Reviews
+KW  - Biomedical monitoring
+KW  - Artificial Intelligence and Machine Learning
+ER  - 
+
+TY  - CONF
+TI  - A Survey on AI-Driven Health Screening and Lifestyle Recommendation: From Neurological Disorders to Drug–Diet Interaction
+AU  - S. Shetty
+AU  - S. Sneha
+AU  - D. Naveen
+T2  - 2026 IEEE International Conference on Emerging Synergy Science and Technology (ICESST)
+AB  - Neurological and developmental disorders such as Parkinson's disease and Autism Spectrum Disorder (ASD), along with medication-related adverse effects, continue to impact millions worldwide and significantly affect quality of life. Traditional diagnostic approaches for Parkinson's disease and ASD rely heavily on expert clinical evaluations and specialized tools, limiting early detection and accessibility. Similarly, dietary management of drug-related side effects is often generic and lacks personalization. Recent advances in Artificial Intelligence (AI) and Machine Learning (ML) have demonstrated strong potential in enabling early diagnosis, automated screening, and personalized healthcare support. This survey reviews AI-driven approaches for Parkinson's disease detection using voice analysis, ASD screening through facial image classification, and diet recommendation systems based on drug-food interactions. It highlights widely used datasets, including the UCI Parkinson's voice dataset, ASD facial image datasets, and drug interaction resources such as SIDER and DDID, emphasizing their importance in model development and evaluation. The paper also examines advanced techniques such as deep learning, transfer learning, and speech-based processing, providing a comparative analysis of their effectiveness and limitations. Furthermore, key challenges such as data scarcity, population diversity, ethical concerns, and issues related to reliability and accountability are discussed. The study aims to provide structured insights and identify future research directions for the development of integrated, scalable, and reliable AI-driven healthcare solutions.
+C3  - 2026 IEEE International Conference on Emerging Synergy Science and Technology (ICESST)
+DA  - 2026/04/29/30
+PY  - 2026
+DO  - 10.1109/ICESST69086.2026.11582892
+SP  - 1
+EP  - 6
+KW  - Machine learning
+KW  - Modeling
+KW  - artificial intelligence
+KW  - deep learning
+KW  - machine learning
+KW  - Artificial intelligence
+KW  - Parkinson's disease
+KW  - Deep learning
+KW  - Diseases
+KW  - Medical services
+KW  - voice analysis
+KW  - Printing
+KW  - Drugs
+KW  - Signal detection
+KW  - autism spectrum disorder (ASD)
+KW  - drug-diet interactions
+KW  - healthcare recommender systems
+KW  - Parkinson's disease detection
+ER  - 
+
+TY  - CONF
+TI  - OmniBioTwin: A System-of-Twinned-Systems Framework for Health Digital Twins
+AU  - Z. Wang
+AU  - Y. Huang
+AU  - J. Bian
+T2  - 2026 IEEE 14th International Conference on Healthcare Informatics (ICHI)
+AB  - Health digital twins (HDTs) promise patient-specific modeling and decision support but current approaches remain structurally fragmented: monolithic models that address a single organ or task lack cross-scale fidelity, while system-level twins lack generalizable architectural frameworks. We propose OmniBioTwin, a System-of-Twinned-Systems (SoTS) framework that organizes HDTs as modular computational entities coupled through explicit interaction operators within a multi-layer network architecture. The framework comprises seven coordinated layers—spanning data integration, autonomous twin modeling, cross-scale coupling, temporal synchronization, and human-in-the-loop decision support. We demonstrate OmniBioTwin by instantiating a multiscale twin for glucagon-like peptide-1 (GLP-1) signaling pathways in Alzheimer’s disease, illustrating how molecular, cellular, and organ-level twins can be composed and coupled within a unified system.
+C3  - 2026 IEEE 14th International Conference on Healthcare Informatics (ICHI)
+DA  - 2026/06/01/3
+PY  - 2026
+DO  - 10.1109/ICHI69079.2026.00266
+SP  - 1646
+EP  - 1651
+SN  - 2575-2634
+KW  - Modeling
+KW  - Alzheimer's disease
+KW  - Brain
+KW  - Precision Medicine
+KW  - Diseases
+KW  - Alzheimer’s Disease
+KW  - Printing
+KW  - Digital twins
+KW  - Synchronization
+KW  - Couplings
+KW  - Biological systems
+KW  - Health Digital Twins
+KW  - Joining processes
+KW  - Multi-Layer Network
+KW  - Multiscale Modeling
+KW  - System-of-Twinned-Systems
+ER  - 
+
+TY  - CONF
+TI  - A Review of Advanced Technologies for Intelligent Sensing, Diagnostics, and Personalized Healthcare Solutions
+AU  - G. S. Pradeep Ghantasala
+AU  - R. S. R
+AU  - A. Sungheetha
+AU  - A. P
+AU  - S. B
+AU  - P. K
+T2  - 2024 4th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS)
+AB  - Intelligent Health is a revolutionary approach to modern healthcare that uses the Internet of Things (IoT), artificial intelligence (AI), and sensor technologies to transform patient-centric solutions. This study examines how these technologies are combining to change patient monitoring, illness management, personalized treatment, and healthcare delivery. Wearable sensors, medical equipment, and IoT-enabled infrastructure allow for real-time, continuous monitoring of patient health data, enabling the early identification of anomalies and the implementation of personalized interventions. IoT platforms enable remote connectivity and data-driven insights by easily integrating sensor data into healthcare systems. AI algorithms analyses large amounts of sensor data to maximize clinical decision-making, forecast health outcomes, and extract insightful information. Intelligent health solutions offer many advantages, such as better patient outcomes and a better patient experience. However, to fully utilize these technologies, issues like data privacy, interoperability, and regulatory compliance need to be resolved. Future directions in intelligent health include the establishment of standards and regulatory frameworks, patient-centric design, integration with electronic health records, and advances in AI and machine learning. With individualized, data-driven solutions, intelligent health holds great promise for revolutionizing the delivery of healthcare and enabling people to take charge of their own health and well-being
+C3  - 2024 4th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS)
+DA  - 2024/12/12/13
+PY  - 2024
+DO  - 10.1109/ICUIS64676.2024.10866104
+SP  - 1043
+EP  - 1049
+KW  - Wearable sensors
+KW  - Patient monitoring
+KW  - Artificial Intelligence (AI)
+KW  - Data privacy
+KW  - Interoperability
+KW  - Medical services
+KW  - Ubiquitous computing
+KW  - Internet of Things
+KW  - Reviews
+KW  - Transforms
+KW  - Internet of Things (IoT)
+KW  - Data Privacy and Interoperability
+KW  - Data security
+KW  - Intelligent Health
+KW  - Patient-Centric Solutions
+KW  - Real-Time Monitoring
+ER  - 
+
+TY  - CONF
+TI  - Amalgamation of Federated Learning and Blockchain for Healthcare
+AU  - N. K. Chintalacheruvu
+AU  - D. Kumar
+AU  - A. Prakash
+T2  - 2026 International Conference on AI-Driven Smart Systems and Ubiquitous Computing (ICAUC)
+AB  - The use of healthcare data for research and enhanced patient outcomes is mostly hindered by data privacy, security, and interoperability challenges. Additionally, the healthcare sector struggles to protect sensitive patient data during multi-institutional collaborations. These issues are addressed by the amalgamation of Federated Learning (FL) and Blockchain technology in recent times, and have emerged as a promising technology to overcome the existing issues and provide decentralized healthcare data management. FL facilitates the training of machine learning models across institutions without the necessity of centralized patient data, hence safeguarding privacy. Blockchain facilitates a transparent and auditable digital ledger for managing data access and executing smart contracts. This survey offers an analysis of the existing literature on the frameworks that integrate FL and Blockchain in the healthcare domain. The works across different healthcare applications were summarized and discussed along with a few future directions.
+C3  - 2026 International Conference on AI-Driven Smart Systems and Ubiquitous Computing (ICAUC)
+DA  - 2026/01/19/21
+PY  - 2026
+DO  - 10.1109/ICAUC68182.2026.11441286
+SP  - 68
+EP  - 72
+KW  - EHR
+KW  - Federated Learning
+KW  - Federated learning
+KW  - Blockchain
+KW  - Data privacy
+KW  - Medical services
+KW  - Ubiquitous computing
+KW  - Training
+KW  - Blockchains
+KW  - Collaboration
+KW  - Healthcare Data
+KW  - Patient Privacy
+KW  - Secure Collaboration
+KW  - Smart contracts
+KW  - Smart Contracts
+KW  - Smart systems
+KW  - Surveys
+ER  - 
+
+TY  - CONF
+TI  - Development of a Virtual Diagnostic Assistant for Early Detection of Chronic Diseases
+AU  - A. Suman
+AU  - K. Dubey
+AU  - P. Saurabh
+AU  - R. K. Boghey
+AU  - R. K. Yadav
+T2  - 2025 2nd International Conference on Artificial Intelligence for Innovations in Healthcare Industries (ICAIIHI)
+AB  - Artificial intelligence (AI) has become a revolutionary agent in healthcare, specifically for the early detection, surveillance, and treatment of chronic diseases. Across a range of applications, AI facilitates multimodal diagnostic systems, conversational virtual assistants, wearable integration, and blockchain-enabled data security, to improve both precision medicine and individualized care. Research emphasizes its use in rural and disadvantaged communities through enhanced access, decreased diagnostic delays, and management of diseases like diabetes, cardiovascular conditions, respiratory conditions, and neurodegenerative diseases. Virtual health companions and artificial intelligence-based telemedicine interfaces enable triage, symptom monitoring, and patient interaction, with smart wearable technology offering ongoing physiological monitoring, leading to enhanced predictive analytics for disease progression. Systematic reviews verify that AI not only enhances accuracy and efficiency in clinical decision-making but also aids in long-term care through centralized monitoring systems and smart health coaching. Challenges still exist in interoperability, data privacy, and ethics despite breakthroughs. Future directions highlight hybrid models that combine AI with blockchain, the Metaverse, and next-generation telemedicine to enhance chronic disease management worldwide. Together, these advancements represent a shift paradigm toward accessible, data-informed, and patient-focused healthcare solutions, with promising avenues for early intervention and sustainable care delivery.
+C3  - 2025 2nd International Conference on Artificial Intelligence for Innovations in Healthcare Industries (ICAIIHI)
+DA  - 2025/12/04/5
+PY  - 2025
+DO  - 10.1109/ICAIIHI67124.2025.11403493
+SP  - 1
+EP  - 6
+KW  - Artificial intelligence
+KW  - Early diagnosis
+KW  - Chronic disease
+KW  - Precision medicine
+KW  - Diseases
+KW  - Wearable devices
+KW  - Telemedicine
+KW  - Data privacy
+KW  - Diabetes
+KW  - Safety
+KW  - Biomedical monitoring
+KW  - Ethics
+KW  - Virtual assistants
+ER  - 
+
+TY  - CONF
+TI  - Integrated Medical Record, Assurance and Medical Savings Mechanisms
+AU  - R. Ramya
+AU  - R. B
+AU  - P. N
+T2  - 2026 5th International Conference on Sentiment Analysis and Deep Learning (ICSADL)
+AB  - Parkinson disease management normally involves constant monitoring and regular changes in the medications to fight the deterioration in the motor functions. Traditional health care models focus on a physical contact with their patients when visiting hospitals or medical centers, and thus monitoring and prescriptions change is inconvenient, burdensome and scaled, not to mention scalability. Also, the traditional systems are characterized by the inability to share data securely, high implementation costs, and the lack of efficiency in managing sensitive medical data shared within the circle of many stakeholders. This paper is addressing the mentioned challenges by tendering a secure and decentralized healthcare management system, which combines blockchain technology with AES, SHA-256 and ASCON cryptographic algorithms to provide data security, integrity and transparency. The system includes the following modules; Patient, Doctor, Hospital Management, Ambulance and Admin modules to assist remote consultation, secure prescription, efficient administration of patients, and real-time dispatch of emergency ambulances. Before storing patient records, they are encrypted and hashed, and this gives the authorized doctors access to the correct medical information in a secure manner. The proposed system can increase trust, transparency, scalability, and resilience in the management of healthcare data by using a decentralized blockchain storage and multi-layered encryption.
+C3  - 2026 5th International Conference on Sentiment Analysis and Deep Learning (ICSADL)
+DA  - 2026/02/18/20
+PY  - 2026
+DO  - 10.1109/ICSADL67539.2026.11451924
+SP  - 1204
+EP  - 1210
+KW  - Hospitals
+KW  - Diseases
+KW  - Medical services
+KW  - Scalability
+KW  - Monitoring
+KW  - Blockchains
+KW  - Data Security
+KW  - Decentralization
+KW  - Digital Records
+KW  - Emergency Response
+KW  - Encryption
+KW  - Healthcare System
+KW  - Patient Management
+KW  - Real-time systems
+KW  - Stakeholders
+KW  - Transparency
+KW  - Usability
+ER  - 
+
+TY  - CONF
+TI  - Blockchain Integration for Trust and Consent Management in MCP-Enabled FHIR Systems
+AU  - J. C. Ferreira
+AU  - R. Correia
+AU  - L. Rosário
+AU  - A. Vila
+T2  - 2025 IEEE International Conference on Distributed Ledger Technologies (ICDLT)
+AB  - The Model Context Protocol (MCP) enables LLMmediated querying and synthesis across distributed FHIR servers but lacks builtin guarantees for provenance, tamperproof auditing, and granular patient consent. We present a trust layer that integrates permissioned blockchain smart contracts, verifiable credentials (VCs), and decentralized identifiers (DIDs) with MCPenabled FHIR workflows. Our architecture immutably logs MCP queries and hashes of returned FHIR bundles, enforces patientcentric consent via onchain policies, and returnsss verifiable audit trails alongside narrative summaries. We detail contract interfaces, threat model, and deployment options (L2/sidechains; ZK attestations). Using Synthea derived cohorts, we benchmark endtoend latency, throughput, consentrevocation latency, and audit verifiability against three baselines (OAuth2/UMA, PKI audit logs, and TEE attestations). Results show comparable latency (p95<250 ms added), deterministic audit recovery (100 %), and materially faster consent revocation propagation (p501.8 s) with modest cost ($< 1$ per 1k queries on L2). We discuss risks from LLM indeterminism and introduce grounding, constrained decoding, and abstention policies. The approach advances interoperable, patientcontrolled AI summarization with verifiable trust and practical deployment pathways.
+C3  - 2025 IEEE International Conference on Distributed Ledger Technologies (ICDLT)
+DA  - 2025/11/05/7
+PY  - 2025
+DO  - 10.1109/ICDLT66400.2025.11466653
+SP  - 1
+EP  - 10
+KW  - Blockchain
+KW  - Internet
+KW  - Interoperability
+KW  - Communication systems
+KW  - Internet of Things
+KW  - Payloads
+KW  - Protocols
+KW  - Frequency modulation
+KW  - Radio broadcasting
+KW  - Smart contracts
+KW  - Smart Contracts
+KW  - FHIR
+KW  - Consent Management
+KW  - Data Provenance
+KW  - Decentralized Identifiers (DIDs)
+KW  - Healthcare Interoperability
+KW  - Immutable Audit Logs
+KW  - Model Context Protocol (MCP)
+KW  - Patient-centric Data Access
+KW  - Verifiable Credentials (VCs)
+KW  - Zero knowledge proof
+KW  - Zero-Knowledge Proofs (ZKPs)
+ER  - 
+

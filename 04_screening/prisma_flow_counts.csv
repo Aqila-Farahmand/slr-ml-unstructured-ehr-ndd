@@ -1,10 +1,10 @@
 stage,box,count,source,notes
 identification,Records identified from databases (per database),TODO,02_search/search_log.csv,Add one row per database or the total
-identification,Records from other sources,TODO,02_search/search_log.csv,
-identification,Duplicate records removed,TODO,03_deduplication/deduplication_log.csv,
-screening,Records screened (title / abstract),TODO,04_screening/title_abstract/,Covidence trial was limited to 500 records: document how the remainder were screened
-screening,Records excluded at title / abstract,TODO,04_screening/title_abstract/,
-retrieval,Reports sought for retrieval,TODO,,
+identification,Records from other sources,0 ,02_search/search_log.csv,
+identification,Duplicate records removed,1666,03_deduplication/deduplication_log.csv,
+screening,Records screened (title / abstract),2208,04_screening/title_abstract/,Covidence trial was limited to 500 records: document how the remainder were screened
+screening,Records excluded at title / abstract,1967,04_screening/title_abstract/,
+retrieval,Reports sought for retrieval,241,,
 retrieval,Reports not retrieved,3,04_screening/full_text/fulltext_exclusions_rayyan.csv,Counted among the 105 Rayyan full-text exclusions
 eligibility,Full-text reports assessed,241,04_screening/full_text/,105 excluded in Rayyan full-text stage + 136 moved to extraction
 eligibility,Excluded at full text (final),102,04_screening/full_text/fulltext_exclusions_rayyan.csv,105 minus 3 later restored (S054; S094; S095)

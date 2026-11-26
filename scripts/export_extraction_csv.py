@@ -1,5 +1,4 @@
-"""Mirror every sheet of the extraction workbook as UTF-8 CSV so changes are visible in git diffs.
-
+"""
 Run after editing the workbook:  python scripts/export_extraction_csv.py
 The .xlsx stays the master copy; CSVs are regenerated, never edited by hand.
 """

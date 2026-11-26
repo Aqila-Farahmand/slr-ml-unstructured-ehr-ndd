@@ -1,8 +1,6 @@
 # 08 Synthesis
 
-Synthesis without meta-analysis (SWiM). Tasks, units of analysis (note, section, patient), metrics and prevalence
-differ too much to pool, so the code codes every included study into comparable variables, maps the evidence,
-plots headline and within-study comparisons, and vote-counts the direction of within-study effects (exact sign test).
+Synthesis without meta-analysis (SWiM)
 
 ## Run
 
@@ -48,10 +46,3 @@ Reads `06_data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx` and 
 | `fig16_ndd_coverage_gaps` | NDD types and subtypes against the protocol scope, with gaps | — |
 | `fig17_ndd_by_task_and_method` | NDD × task and NDD × method family heatmaps | RQ1 |
 
-## Verification status (25 Nov 2026)
-
-All 121 plotted numeric values were located in the included-study PDFs and read in context (model, metric, test set);
-values only in charts or page images were read from rendered pages. Result: 115 verified, 3 corrected, 1 added,
-2 not verifiable (secondary reports S053 and S055 not in the PDF set). Categorical claims (OMOP, FHIR, GDPR, APPI,
-calibration, federated learning, NDD mentions, publication years) were checked by full-text search with reference
-lists excluded. Details: `verification/` and `docs/CHANGELOG.md`.
