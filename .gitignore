@@ -1,9 +1,9 @@
 # Full-text PDFs are copyrighted: keep them out of the public repository
-05_full_texts/pdfs/*
-!05_full_texts/pdfs/.gitkeep
+full_texts/pdfs/*
+!full_texts/pdfs/.gitkeep
 *.zip
 # Raw database exports can be large or licence-restricted; remove these lines if you may share them
-# 02_search/exports/*
+# search/exports/*
 # Python / OS / editor files
 __pycache__/
 *.pyc

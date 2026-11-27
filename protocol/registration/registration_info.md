@@ -10,7 +10,7 @@
 | DOI | **Pending** — OSF mints and activates the DOI when the embargo ends. |
 | Registration template | Generalized Systematic Review Registration                      |
 | Review stage declared at registration | At the end of full-text screening                               |
-| Protocol version registered | `01_protocol/Screening_Manual.pdf` and  `01_protocol/Data_Extraction_Manual.pdf`          |
+| Protocol version registered | `../Screening_Manual.pdf` and  `../Data_Extraction_Manual.pdf`          |
 
 ## TO DO, when embargo ends
 

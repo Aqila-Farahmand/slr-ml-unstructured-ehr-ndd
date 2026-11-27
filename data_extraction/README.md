@@ -25,7 +25,7 @@ cells with line breaks and all cells with commas are quoted. Empty field = empty
 
 ```python
 import pandas as pd
-m = pd.read_csv("06_data_extraction/master_extraction.csv", dtype=str,
+m = pd.read_csv("data_extraction/master_extraction.csv", dtype=str,
                 keep_default_na=False, na_values=[""], encoding="utf-8-sig")
 included = m[m["Verdict"] == "Include"]        # 40 studies
 ```
@@ -43,4 +43,4 @@ Sheets *Summary*, *Data-source hierarchy*, *EHR taxonomy*, *Real-world structure
 formulas; their CSV mirrors hold the calculated values.
 
 Known transcription fix still to apply in the workbook: S090 ChatGPT-3.5 exact match is 68.9%, not 69.9%
-(see `08_synthesis/verification/numeric_values.csv`).
+(see `../synthesis/verification/numeric_values.csv`).

@@ -5,10 +5,10 @@
 `S###` is the record ID assigned at extraction and used in every file. Secondary reports keep their own ID and are
 linked to the primary study (S053 → S054, S055 → S081; Zhang MEDINFO 2025 → S083 has no separate ID).
 
-## `08_synthesis/outputs/synthesis_dataset.csv`
+## `../synthesis/outputs/synthesis_dataset.csv`
 
 One row per included study (n = 40). Columns copied from the workbook are marked *W*; reviewer-coded columns are
-marked *C* and are defined in `08_synthesis/code/slr_synthesis.py`.
+marked *C* and are defined in `../synthesis/code/slr_synthesis.py`.
 
 | Column | Type | Values / definition |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ marked *C* and are defined in `08_synthesis/code/slr_synthesis.py`.
 | D4 | Public / benchmark research datasets (ADNI, PPMI, UK Biobank, MIMIC, OASIS, Kaggle) | Exclude |
 | D5 | Synthetic or LLM-generated data, research-recorded speech, score sheets, or no patient data | Exclude |
 
-## Synthesis tables (`08_synthesis/outputs/synthesis_tables/`)
+## Synthesis tables (`../synthesis/outputs/synthesis_tables/`)
 
 | File | Content |
 | --- | --- |
@@ -57,7 +57,7 @@ marked *C* and are defined in `08_synthesis/code/slr_synthesis.py`.
 | `studies_by_country.csv`, `studies_by_us_state.csv` | Geography counts with study IDs |
 | `ndd_coverage.csv` | NDD types and subtypes: named-target and pooled-only counts, study IDs, status when zero |
 
-## Verification files (`08_synthesis/verification/`)
+## Verification files (`../synthesis/verification/`)
 
 | File | Content |
 | --- | --- |

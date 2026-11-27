@@ -6,10 +6,10 @@ Synthesis without meta-analysis (SWiM)
 
 ```bash
 pip install -r requirements.txt
-python 08_synthesis/code/slr_synthesis.py      # or: make synthesis
+python synthesis/code/slr_synthesis.py      # or: make synthesis
 ```
 
-Reads `06_data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx` and rewrites everything in `outputs/`.
+Reads `../data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx` and rewrites everything in `outputs/`.
 
 ## Contents
 

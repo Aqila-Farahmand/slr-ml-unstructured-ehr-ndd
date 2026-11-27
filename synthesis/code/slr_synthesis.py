@@ -2,10 +2,10 @@
 Data synthesis for the systematic review
 "Machine Learning on Unstructured EHR Text for Neurodegenerative Disease".
 
-Input : 06_data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
-Output: 08_synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
+Input : data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
+Output: synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
 
-Run from anywhere:  python 08_synthesis/code/slr_synthesis.py
+Run from anywhere:  python synthesis/code/slr_synthesis.py
 Override the workbook with the environment variable SLR_MASTER if needed.
 
 Synthesis approach: Synthesis Without Meta-analysis (SWiM). Tasks, units of analysis
@@ -30,8 +30,8 @@ from scipy.stats import binomtest
 import os
 ROOT = Path(__file__).resolve().parents[2]          # repository root
 MASTER = Path(os.environ.get("SLR_MASTER",
-                             ROOT / "06_data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"))
-OUT = ROOT / "08_synthesis" / "outputs"
+                             ROOT / "data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"))
+OUT = ROOT / "synthesis" / "outputs"
 FIG = OUT / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 
@@ -885,7 +885,7 @@ def fig_rq_heat():
 # --------------------------------------------------------------------------------------
 import json as _json
 import urllib.request as _url
-GEO = ROOT / "08_synthesis" / "data" / "geo"
+GEO = ROOT / "synthesis" / "data" / "geo"
 GEO_FILES = {
     "ne_110m_admin_0_countries.geojson":
         "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",

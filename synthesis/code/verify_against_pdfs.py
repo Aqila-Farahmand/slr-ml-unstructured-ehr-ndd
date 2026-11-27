@@ -1,19 +1,19 @@
 """
 Re-run the automated checks of the synthesis against the full-text PDFs.
 
-Needs the included-study PDFs in 05_full_texts/pdfs/ (not committed, copyright) and
+Needs the included-study PDFs in full_texts/pdfs/ (not committed, copyright) and
 poppler's `pdftotext` / `pdfinfo` on PATH (Linux: apt install poppler-utils; macOS: brew install poppler;
 Windows: conda install -c conda-forge poppler).
 
-Run:  python 08_synthesis/code/verify_against_pdfs.py
+Run:  python synthesis/code/verify_against_pdfs.py
 
-Writes to 08_synthesis/verification/auto/:
+Writes to synthesis/verification/auto/:
   pdf_title_match.csv   one-to-one PDF -> study match by paper title (Hungarian assignment)
   value_locations.csv   page and context of every plotted value (verification_claims.py)
   term_search.csv       counts of NDD / harmonisation / privacy terms per study (reference lists excluded)
 
 The automated output is a finding aid. Final judgements (right model, metric and test set; values read
-from charts or page images) are recorded by hand in 08_synthesis/verification/numeric_values.csv.
+from charts or page images) are recorded by hand in synthesis/verification/numeric_values.csv.
 """
 from pathlib import Path
 import re
@@ -25,9 +25,9 @@ import pandas as pd
 from scipy.optimize import linear_sum_assignment
 
 ROOT = Path(__file__).resolve().parents[2]
-PDFS = ROOT / "05_full_texts" / "pdfs"
-MASTER = ROOT / "06_data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
-AUTO = ROOT / "08_synthesis" / "verification" / "auto"
+PDFS = ROOT / "full_texts" / "pdfs"
+MASTER = ROOT / "data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
+AUTO = ROOT / "synthesis" / "verification" / "auto"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verification_claims import CLAIMS  # noqa: E402
 
