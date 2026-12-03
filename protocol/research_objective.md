@@ -1,9 +1,9 @@
 # Research Objective
 
-To systematically review and synthesise the scientific literature on artificial intelligence methods for dementia and related neurodegenerative diseases using electronic health records, with a specific focus on:
+To systematically review and synthesize the scientific literature on artificial intelligence methods for neurodegenerative diseases using electronic health records, with a specific focus on:
 
 1. machine learning methods applied to unstructured EHR text;
-2. data harmonisation techniques mapping EHR data to standardised, interoperable models (e.g., OMOP CDM, FHIR);
+2. data harmonization techniques mapping EHR data to standardized, interoperable models (e.g., OMOP CDM, FHIR);
 3. federated, hybrid, and multimodal learning for EHR-based methods; and
 4. the implementation of privacy, trustworthy, and explainable AI principles in the development and deployment of these systems.
 
