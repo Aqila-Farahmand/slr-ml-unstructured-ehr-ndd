@@ -11,6 +11,4 @@
 | **Study design** | — | — |
 | **Other** | Studies using unstructured EHRs | Structured datasets only; public datasets such as ADNI |
 
-**Scope decision, 17 Nov 2026** (from the workbook Legend, supersedes 13 Nov): only studies using clinician-written
-free text from routine care are included — data-source level D1 (text only) or D2 (text + structured routine data).
-D3 structured-only, D4 public/benchmark and D5 non-routine or synthetic data are excluded.
+

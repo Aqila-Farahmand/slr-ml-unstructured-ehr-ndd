@@ -1,30 +1,21 @@
 # Research Objective
 
-To systematically review and synthesize the scientific literature on artificial intelligence methods for neurodegenerative diseases using electronic health records, with a specific focus on:
-
-1. machine learning methods applied to unstructured EHR text;
-2. data harmonization techniques mapping EHR data to standardized, interoperable models (e.g., OMOP CDM, FHIR);
-3. federated, hybrid, and multimodal learning for EHR-based methods; and
-4. the implementation of privacy, trustworthy, and explainable AI principles in the development and deployment of these systems.
+This review therefore systematically synthesises studies that apply ML, NLP techniques, 
+and LLMs to clinician-written free text from routine care across the full spectrum of NDDs.
 
 ## Research Questions
 
-### RQ1 (Algorithmic Spectrum & Comparative Evaluation)
+* RQ1: How have ML architectures, from classical classifiers and GNNs to LLMs,
+been applied to unstructured EHR text for NDDs, and how do their performance
+and computational trade-offs compare?
 
-How have machine learning architectures—ranging from classical classifiers and GNNs to LLMs—been applied to unstructured EHR texts for NDDs, and how do their predictive performances and computational trade-offs compare?
+* RQ2: Which pipelines and CDMs (OMOP, FHIR) are used to convert unstructured
+text into standardized representations, and how is semantic fidelity evaluated after
+harmonization?
 
-### RQ2 (Data Harmonisation & Semantic Integrity)
+* RQ3: How are text-based models fused with imaging, EEG or genomic data and
+trained across sites by federated or distributed learning, and what gains and trade-offs do these designs show over single-modality, centralized models?
 
-What pipeline frameworks and common data models (OMOP, FHIR) are utilized to convert unstructured EHR text into standardized representations for NDDs, and how is semantic fidelity evaluated after harmonisation?
-
-### RQ3 (Multimodal Fusion & Distributed Learning)
-
-How are multimodal integration strategies (fusing unstructured text with imaging, EEG signals, or genomics) and federated/distributed learning frameworks designed and evaluated for NDDs, and what quantifiable performance gains and scalability trade-offs do they demonstrate over single-modality, centralised text models?
-
-### RQ4 (Validation, Explainability, Fairness, Privacy & Clinical Readiness)
-
-How rigorously are NDD text models validated against external cohorts and demographic subgroups (sex, age, ethnicity), and what frameworks are used to evaluate model explainability, bias, and clinical decision-support utility?
-
----
-
-While prior reviews (e.g., Shankar et al., 2025) mapped initial NLP performance in cognitive impairment, this review provides a comprehensive evaluation of advanced machine learning and LLM architectures across the broader spectrum of neurodegenerative diseases, focusing on differential diagnosis, temporal progression, and clinical translation barriers.
+* RQ4: How rigorously are these models validated across external cohorts and demographic subgroups? How are bias and explainability assessed? What privacy, ethical,
+and governance safeguards are in place, and to what extent are the models ready
+for clinical decision support?
