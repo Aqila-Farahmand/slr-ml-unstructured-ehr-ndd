@@ -42,5 +42,3 @@ outcomes), *RQ mapping*, *Study-specific tables*, *Legend* (codes: D1–D5 data-
 Sheets *Summary*, *Data-source hierarchy*, *EHR taxonomy*, *Real-world structured EHR* and *NDD coverage* contain
 formulas; their CSV mirrors hold the calculated values.
 
-Known transcription fix still to apply in the workbook: S090 ChatGPT-3.5 exact match is 68.9%, not 69.9%
-(see `../synthesis/verification/numeric_values.csv`).

@@ -131,7 +131,7 @@ F7,S087,Maclagan et al. 2023,LASSO F1,77.2,77.2,1.0,Text,Verified,
 F7,S089,"Idnay, Zhang et al. 2025",4-class F1,0.534,0.534,7.0,Text,Verified,
 "F5,F6",S090,Crema et al. 2024,ChatGPT F1,52.5,52.5,1.0,Text,Verified,
 "F5,F6,F7",S090,Crema et al. 2024,BioBIT F1,84.7,84.7,1.0,Text,Verified,
-Text,S090,Crema et al. 2024,ChatGPT-3.5 exact match,69.9%,68.9%,1.0,Abstract,CORRECTED,Workbook value 69.9% is a transcription error; not plotted
+Text,S090,Crema et al. 2024,ChatGPT-3.5 exact match,68.9%,68.9%,1.0,Abstract,CORRECTED,Workbook value 69.9% is a transcription error; not plotted
 F5,S094,Shen et al. 2022,best classic ML F1,0.89,"0.89 (LR, SVM)",6.0,"Physical-activity table, weighted",Verified,Diet task: best classic ML is RF 0.86 (added to Fig. 5)
 F5,S094,Shen et al. 2022,rule PA F1,0.62,0.62,6.0,Table,Verified,
 F5,S094,Shen et al. 2022,rule diet F1,0.87,0.87,7.0,"Diet table, weighted average",Verified,Physical-inactivity class F1 is also 0.87; diet table value confirmed
