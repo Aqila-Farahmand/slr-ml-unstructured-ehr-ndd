@@ -377,6 +377,11 @@ Limits: English; 2018–2026
 Same pattern as IEEE:
 (C1) AND (C2) AND (RQ-specific block)
 
+combined query: 
+[[All: neurodegenerative] OR [All: neurodegeneration] OR [All: dementia] OR [All: alzheimer*] OR [All: parkinson*] OR [All: "mild cognitive impairment"] OR [All: "frontotemporal dementia"] OR [All: ftd] OR [All: "lewy body dementia"] OR [All: "dementia with lewy bodies"] OR [All: dlb]OR [All: "vascular dementia"] OR [All: "multiple system atrophy"] OR [All: msa] OR [All: "progressive supranuclear palsy"] OR [All: psp] OR [All: "corticobasal degeneration"] OR [All: "corticobasal syndrome"] OR [All: cbd] OR [All: "amyotrophic lateral sclerosis"] OR [All: als] OR [All: "motor neuron disease*"] OR [All: mnd] OR [All: huntington*] OR [All: "huntington"] OR [All: "spinocerebellar ataxia*"] OR [All: sca]OR [All: "friedreich ataxia"] OR [All: "prion disease*"] OR [All: "creutzfeldt-jakob"] OR [All: cjd]] AND [[All: "electronic health record"] OR [All: "electronic health records"] OR [All: ehr] OR [All: emr] OR [All: "electronic medical record"] OR [All: "clinical notes"] OR [All: "clinical text"] OR [All: "unstructured text"]] AND [[All: "natural language processing"] OR [All: nlp] OR [All: "language model"] OR [All: "large language model"] OR [All: llm]OR [All: "machine learning"] OR [All: "deep learning"] OR [All: "artificial intelligence"] OR [All: "federated learning"] OR [All: "clinical decision support"] OR [All: "decision support system"]OR [All: cdss] OR [All: "risk prediction"] OR [All: phenotyping] OR [All: "retrieval augmented generation"] OR [All: rag] OR [All: chatbot]]
+
+
+
 In this research paper, search strategies combined three core concept blocks:
 (1) Neurodegenerative diseases;
 (2) Electronic health records with a focus on unstructured clinical text; and

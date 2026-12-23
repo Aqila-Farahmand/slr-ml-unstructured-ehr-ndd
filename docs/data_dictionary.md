@@ -54,16 +54,5 @@ marked *C* and are defined in `../synthesis/code/slr_synthesis.py`.
 | `text_vs_structured.csv` | Structured-only vs note-based scores |
 | `vote_counting.csv` | Direction-of-effect counts with exact two-sided sign test |
 | `task_by_family.csv` | Cross-tab of task type × primary method family |
-| `studies_by_country.csv`, `studies_by_us_state.csv` | Geography counts with study IDs |
 | `ndd_coverage.csv` | NDD types and subtypes: named-target and pooled-only counts, study IDs, status when zero |
 
-## Verification files (`../synthesis/verification/`)
-
-| File | Content |
-| --- | --- |
-| `numeric_values.csv` | Every plotted value: figure, study, quantity, value used, value in paper, PDF page, location, status, note |
-| `categorical_claims.csv` | Checks of categorical statements (e.g. "no study uses OMOP") and how they were done |
-| `ndd_term_mentions.csv` | Study × disease-term counts from the full texts (reference lists excluded) |
-| `auto/` | Output of `make verify` (regenerated; finding aid only) |
-
-Status values: Verified; Verified (read from chart / figure / page image); CORRECTED; ADDED; PARTLY VERIFIED; NOT VERIFIED.
