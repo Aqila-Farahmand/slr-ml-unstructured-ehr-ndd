@@ -1,6 +1,6 @@
 # Research Objective
 
-This review therefore systematically synthesises studies that apply ML, NLP techniques, 
+This review therefore systematically synthesizes studies that apply ML, NLP techniques, 
 and LLMs to clinician-written free text from routine care across the full spectrum of NDDs.
 
 ## Research Questions
