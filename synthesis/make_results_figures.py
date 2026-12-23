@@ -7,7 +7,9 @@ synthesis_tables/*.csv); the per-study values written below are cross-checked ag
 Palette: reference categorical slots 1-5 (validated: adjacent CVD dE >= 11.8, normal-vision >= 20.5;
 contrast relief = printed counts); ordinal blue 600/250 for 'fully / partially' (validated --ordinal);
 blue 100 as the unfilled track for 'not reported'.
-Usage: python make_results_figures.py <synthesis_dir> <out_dir>
+Usage: python 09_manuscript/figures/make_results_figures.py [synthesis_dir] [out_dir]   (or: make figures)
+Defaults: 08_synthesis/outputs (run `make synthesis` first) and this folder. Font: Liberation Sans (metric-compatible
+with Arial); install it (e.g. fonts-liberation) or matplotlib falls back to its default font.
 """
 import sys
 from pathlib import Path
@@ -18,7 +20,9 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
-SYN, OUT = Path(sys.argv[1]), Path(sys.argv[2])
+ROOT = Path(__file__).resolve().parents[2]          # repository root
+SYN = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "08_synthesis" / "outputs"
+OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).resolve().parent
 OUT.mkdir(parents=True, exist_ok=True)
 ds = pd.read_csv(SYN / "synthesis_dataset.csv").set_index("Study ID")
 T = SYN / "synthesis_tables"
@@ -26,6 +30,7 @@ au = pd.read_csv(T / "headline_auroc.csv").set_index("Study ID")
 f1 = pd.read_csv(T / "headline_f1.csv").set_index("Study ID")
 vs = pd.read_csv(T / "text_vs_structured.csv")
 ad = pd.read_csv(T / "llm_adaptation.csv").set_index("Study ID")
+hz = pd.read_csv(T / "notes_vs_structured_by_horizon.csv")
 
 # ------------------------------------------------------------------ style
 W = 31 / 6                                     # 31 pc in inches (sn-jnl text width)
@@ -53,7 +58,9 @@ mpl.rcParams.update({
 
 def short(sid):
     s = ds.loc[sid, "Study"].replace(" et al.", "").replace("Idnay, Zhang", "Idnay").replace(" & Perlis", "")
-    return s.replace("Wang KY", "Wang")
+    s = s.replace("Wang KY", "Wang")
+    # two different first authors named Zhang published in 2026: add initials
+    return {"S014": "Zhang T 2026", "S083": "Zhang H 2026"}.get(sid, s)
 
 def flagged(sid):
     return ds.loc[sid, "Optimism flag"] == "Yes"
@@ -138,7 +145,7 @@ PERF = [  # (task, sid, metric, value or None, low, high, note) -- value None = 
     ("Information extraction", "S035", "F1", 0.90, None, None, "fine-tuned"),
     ("Information extraction", "S051", "F1", 0.89, None, None, "radiology reports"),
     ("Information extraction", "S068", "F1", 0.89, None, None, "Spanish, ALS"),
-    ("Information extraction", "S072", "F1", None, 0.873, 0.942, "DLB"),
+    ("Information extraction", "S072", "F1", None, 0.873, 0.942, "DLB; F1 from P and R"),
     ("Information extraction", "S090", "F1", 0.847, None, None, "Italian"),
     ("Information extraction", "S060", "F1", None, 0.65, 1.0, "10 phenotypes"),
     ("Information extraction", "S095", "F1", None, 0.46, 1.0, "7 SDoH domains"),
@@ -156,14 +163,14 @@ PERF = [  # (task, sid, metric, value or None, low, high, note) -- value None = 
     ("Case detection / phenotyping", "S030", "AUROC", 0.67, 0.638, 0.702, "unscreened MCI"),
     ("Risk prediction / prognosis", "S027", "AUROC", 0.94, 0.58, 0.94, "0–8 y horizon"),
     ("Risk prediction / prognosis", "S036", "AUROC", 0.849, 0.644, 0.883, "MCI to AD, 2 sites"),
+    ("Risk prediction / prognosis", "S042", "Other", 0.83, 0.53, 0.83, "accuracy, 0–10 y horizon"),
     ("Risk prediction / prognosis", "S012", "AUROC", 0.79, 0.78, 0.80, "zero-shot, 2 sites"),
     ("Risk prediction / prognosis", "S052", "AUROC", 0.784, None, None, "balanced test set"),
     ("Risk prediction / prognosis", "S081", "Other", 0.774, None, None, "accuracy"),
-    ("Risk prediction / prognosis", "S070", "AUROC", 0.76, None, None, ""),
+    ("Risk prediction / prognosis", "S070", "AUROC", 0.75, None, None, "1-year window"),
     ("Risk prediction / prognosis", "S049", "AUROC", 0.75, None, None, ""),
-    ("Risk prediction / prognosis", "S042", "Other", 0.53, None, None, "accuracy, 10 y ahead"),
     ("Severity staging", "S037", "Other", 0.95, None, None, "weighted κ, 3 stages"),
-    ("Severity staging", "S014", "AUROC", 0.58, 0.45, 0.58, "CDR stage pairs"),
+    ("Severity staging", "S014", "AUROC", 0.58, 0.55, 0.58, "best of 4 CDR stage pairs"),
     ("Severity staging", "S089", "F1", 0.534, None, None, "4 MMSE bands"),
 ]
 
@@ -179,7 +186,8 @@ def check_perf():
         assert ds.loc[sid, "Task type"].startswith(task.split(" /")[0].split()[0]) or task == "Severity staging", sid
     assert abs(hh[(hh["Study ID"] == "S037") & hh["Model"].str.startswith("GPT-4o pipeline")]["Value"].iloc[0] - 0.95) < 1e-9
     assert abs(vs[vs["Comparison"].str.startswith("S081")]["With notes"].iloc[0] - 0.774) < 1e-9
-    assert abs(vs[vs["Comparison"].str.startswith("S042")]["With notes"].iloc[0] - 0.53) < 1e-9
+    li = hz[hz["Study ID"] == "S042"]
+    assert abs(li["With notes"].max() - 0.83) < 1e-9 and abs(li["With notes"].min() - 0.53) < 1e-9
 
 def fig_performance():
     check_perf()
@@ -234,66 +242,88 @@ def fig_performance():
 
 # ================================================================== Figure C: within-study comparisons
 def fig_comparisons():
-    def g(prefix, col):
-        return float(vs[vs["Comparison"].str.startswith(prefix)][col].iloc[0])
-    A = [("S040", "AUROC", g("S040", "Structured only"), g("S040", "With notes")),
-         ("S011", "AUROC", g("S011", "Structured only"), g("S011", "With notes")),
-         ("S027", "AUROC", g("S027 Hane 2020: onset, year 0", "Structured only"), g("S027 Hane 2020: onset, year 0", "With notes")),
-         ("S042", "accuracy", g("S042", "Structured only"), g("S042", "With notes")),
-         ("S030", "AUROC", g("S030", "Structured only"), g("S030", "With notes")),
-         ("S081", "accuracy", g("S081", "Structured only"), g("S081", "With notes")),
-         ("S070", "AUROC", g("S070", "Structured only"), g("S070", "With notes"))]
-    B = [(sid, "F1", ad.loc[sid, "Off-the-shelf score"], ad.loc[sid, "Adapted score"]) for sid in ad.index]
+    def g(label, col):
+        r = vs[vs["Comparison"] == label]
+        assert len(r) == 1, label
+        return None if pd.isna(r[col].iloc[0]) else float(r[col].iloc[0])
+    # (a) one comparison per study at its shortest prediction horizon (as in the vote count)
+    LAB = {"S040": "S040 Wei 2025: MCI/ADRD phenotype", "S011": "S011 Knox 2025: ADRD phenotype",
+           "S042": "S042 Li 2025: AD 1 d before dx", "S027": "S027 Hane 2020: onset, year 0",
+           "S030": "S030 Penfold 2022: MCI", "S081": "S081 Ben Miled 2020: dementia in 1 y",
+           "S070": "S070 Zolnoori 2023: ADRD in 1 y"}
+    MET = {"S042": "accuracy", "S081": "accuracy"}
+    A = [(sid, MET.get(sid, "AUROC"), g(lab, "Structured only"), g(lab, "With notes"), g(lab, "Notes alone"))
+         for sid, lab in LAB.items()]
+    B = [(sid, "F1", ad.loc[sid, "Off-the-shelf score"], ad.loc[sid, "Adapted score"], None) for sid in ad.index]
     A.sort(key=lambda r: r[3] - r[2], reverse=True); B.sort(key=lambda r: r[3] - r[2], reverse=True)
-    fig = plt.figure(figsize=(FW[0], 5.0))
-    gs = fig.add_gridspec(3, 1, height_ratios=[len(A) + 1.4, len(B) + 1.4, 6.2], hspace=0.55)
+    fig = plt.figure(figsize=(FW[0], 5.9))
+    gs = fig.add_gridspec(3, 2, height_ratios=[len(A) + 2.0, len(B) + 2.0, 6.4], hspace=0.62, wspace=0.28,
+                          bottom=0.085)
 
-    def dumbbell(ax, rows, base_lab, new_lab, letter, title, extra_note):
-        for i, (sid, met, b, n) in enumerate(rows):
+    def fmt(d):
+        return f"{d:+.2f}".replace("-", "−")
+
+    def dumbbell(ax, rows, base_lab, new_lab, letter, title, extra_note, xlabel, alone=False):
+        for i, (sid, met, b, n, t) in enumerate(rows):
             fl = flagged(sid)
             ax.plot([b, n], [i, i], color=AXIS, lw=1.0, zorder=1)
             ax.plot(b, i, "o", ms=4.4, mfc="white" if fl else GREY, mec=GREY, mew=0.9, zorder=3)
             ax.plot(n, i, "o", ms=4.4, mfc="white" if fl else BLUE, mec=BLUE, mew=0.9, zorder=3)
-            ax.text(1.03, i, f"+{n - b:.2f}", transform=ax.get_yaxis_transform(), fontsize=6.2, color=INK, va="center")
-        ax.text(1.03, -1.0, "Gain", transform=ax.get_yaxis_transform(), fontsize=6, color=INK2, va="center")
+            if t is not None:
+                ax.plot(t, i, "D", ms=3.6, mfc="white" if fl else BLUE_LIGHT, mec=BLUE, mew=0.8, zorder=4)
+            ax.text(1.03, i, fmt(n - b), transform=ax.get_yaxis_transform(), fontsize=6.2, color=INK, va="center")
+        ax.text(1.03, -1.25, "Gain", transform=ax.get_yaxis_transform(), fontsize=6, color=INK2, va="center")
         ax.set_yticks(range(len(rows)))
         ax.set_yticklabels([f"{short(r[0])}  ·  {r[1]}" for r in rows], fontsize=6.3, color=INK)
-        ax.set_ylim(len(rows) - 0.4, -1.4); ax.set_xlim(0.35, 1.0)
+        ax.set_ylim(len(rows) - 0.4, -1.9); ax.set_xlim(0.35, 1.0)
+        ax.set_xlabel(xlabel, labelpad=2)
         ax.xaxis.grid(True, color=GRID, lw=0.5, zorder=0); ax.spines["left"].set_visible(False)
         h = [Line2D([], [], marker="o", ls="none", mfc=GREY, mec=GREY, ms=4.4, label=base_lab),
              Line2D([], [], marker="o", ls="none", mfc=BLUE, mec=BLUE, ms=4.4, label=new_lab)]
-        ax.legend(handles=h, loc="lower left", bbox_to_anchor=(0.0, 0.0), ncol=1, fontsize=6, handletextpad=0.2,
-                  borderaxespad=0.2)
+        if alone:
+            h.append(Line2D([], [], marker="D", ls="none", mfc=BLUE_LIGHT, mec=BLUE, ms=3.6, mew=0.8,
+                            label="Notes alone"))
+        ax.legend(handles=h, loc="upper left", bbox_to_anchor=(0.0, 1.0), ncol=len(h), fontsize=6,
+                  handletextpad=0.2, columnspacing=1.0, borderaxespad=0.15)
         panel_letter(ax, letter, title, y=1.03)
-        ax.text(0.0, 1.03 - 0.0, "", transform=ax.transAxes)
         ax.text(1.0, 1.03, extra_note, transform=ax.transAxes, fontsize=6.2, color=INK2, ha="right", va="bottom")
 
-    ax = fig.add_subplot(gs[0])
-    dumbbell(ax, A, "Structured data only", "With clinical notes", "a", "Clinical notes vs structured data",
-             "notes better in 7/7 studies, sign test p = 0.016")
-    ax = fig.add_subplot(gs[1])
+    ax = fig.add_subplot(gs[0, :])
+    dumbbell(ax, A, "Structured data only", "With clinical notes", "a", "Clinical notes vs structured data alone",
+             "7/7 studies and datasets, p = 0.016", "Reported metric (AUROC or accuracy)", alone=True)
+    ax = fig.add_subplot(gs[1, :])
     dumbbell(ax, B, "Prompted LLM, off the shelf", "Task-adapted model", "b", "Task-adapted models vs prompted LLMs",
-             "adapted better in 6/6 studies, p = 0.031")
-    # (c) horizon decay, Hane 2020
-    ax = fig.add_subplot(gs[2])
-    yrs = [0, 3, 8]
-    notes = [g(f"S027 Hane 2020: onset, year {y}", "With notes") for y in yrs]
-    struct = [g(f"S027 Hane 2020: onset, year {y}", "Structured only") for y in yrs]
-    ax.plot(yrs, struct, color=GREY, lw=1.5, marker="o", ms=4.2, zorder=3)
-    ax.plot(yrs, notes, color=BLUE, lw=1.5, marker="o", ms=4.2, zorder=4)
-    for x, a, b in zip(yrs, notes, struct):
-        d = a - b
-        ax.text(x + 0.25, max(a, b) + 0.03, f"{d:+.2f}".replace("-", "−"), ha="left", fontsize=6.2, color=INK)
-    ax.legend(handles=[Line2D([], [], color=BLUE, lw=1.5, marker="o", ms=4, label=f"With clinical notes ({notes[0]:.2f}, {notes[1]:.2f}, {notes[2]:.2f})"),
-                       Line2D([], [], color=GREY, lw=1.5, marker="o", ms=4, label=f"Structured data only ({struct[0]:.2f}, {struct[1]:.2f}, {struct[2]:.2f})")],
+             "6/6 studies; 4/4 datasets, p = 0.125", "F1")
+
+    # (c, d) every reported prediction horizon, from the study tables
+    def horizon(ax, sid, letter, xlab, ylab, ticklabels, ylim):
+        d = hz[hz["Study ID"] == sid].sort_values("Years before index")
+        x, s_, n_ = d["Years before index"].values, d["Structured only"].values, d["With notes"].values
+        fl = flagged(sid)
+        ax.plot(x, s_, color=GREY, lw=1.3, marker="o", ms=3.6, mfc="white" if fl else GREY, mec=GREY, mew=0.8, zorder=3)
+        ax.plot(x, n_, color=BLUE, lw=1.3, marker="o", ms=3.6, mfc="white" if fl else BLUE, mec=BLUE, mew=0.8, zorder=4)
+        span = x.max() - x.min()
+        for k, ha, dx in ((0, "right", -0.05), (len(x) - 1, "left", 0.05)):   # gain at shortest and longest horizon
+            ax.text(x[k] + dx * span, (n_[k] + s_[k]) / 2, fmt(n_[k] - s_[k]), ha=ha, va="center",
+                    fontsize=6, color=INK)
+        ax.set_xticks(x); ax.set_xticklabels(ticklabels)
+        ax.set_xlim(x.min() - 0.22 * span, x.max() + 0.22 * span); ax.set_ylim(*ylim)
+        ax.set_xlabel(xlab, labelpad=2); ax.set_ylabel(ylab)
+        ax.yaxis.grid(True, color=GRID, lw=0.5, zorder=0)
+        ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
+        panel_letter(ax, letter, f"{short(sid)}: gain by prediction horizon", y=1.06)
+
+    ax = fig.add_subplot(gs[2, 0])
+    horizon(ax, "S027", "c", "Years before onset", "AUROC", [str(v) for v in (0, 3, 4, 5, 6, 7, 8)], (0.5, 1.0))
+    ax.legend(handles=[Line2D([], [], color=BLUE, lw=1.3, marker="o", ms=3.6, label="With clinical notes"),
+                       Line2D([], [], color=GREY, lw=1.3, marker="o", ms=3.6, label="Structured data only")],
               loc="upper right", fontsize=6, handlelength=1.6, borderaxespad=0.2)
-    ax.set_xlim(-0.6, 11.8); ax.set_xticks(yrs); ax.set_xticklabels(["At diagnosis", "3 years before", "8 years before"])
-    ax.set_ylim(0.5, 1.0); ax.set_ylabel("AUROC"); ax.yaxis.grid(True, color=GRID, lw=0.5, zorder=0)
-    ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
-    panel_letter(ax, "c", f"Gain from notes shrinks with prediction horizon ({short('S027')})", y=1.04)
-    fig.text(0.01, 0.0, "Hollow markers: study design likely to inflate performance. Without these studies, both comparisons\n"
-             "keep their direction (a: 4/4, p = 0.125; b: 2/2, p = 0.50). Sign tests are two-sided and exact.",
-             fontsize=5.8, color=INK2, ha="left", va="top")
+    ax = fig.add_subplot(gs[2, 1])
+    horizon(ax, "S042", "d", "Years before diagnosis (0 = 1 day)", "Accuracy",
+            ["0", "1", "2", "3", "5", "7", "10"], (0.3, 0.9))
+    fig.text(0.01, 0.0, "Hollow markers: study design likely to inflate performance. Without these studies, both "
+             "comparisons keep their direction\n(a: 4/4, p = 0.125; b: 2 studies, 1 dataset). Two-sided exact sign tests; "
+             "studies sharing a dataset counted once.", fontsize=5.8, color=INK2, ha="left", va="top")
     return fig
 
 # ================================================================== Figure D: reporting gaps + readiness

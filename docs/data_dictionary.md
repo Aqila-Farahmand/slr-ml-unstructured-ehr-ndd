@@ -5,10 +5,10 @@
 `S###` is the record ID assigned at extraction and used in every file. Secondary reports keep their own ID and are
 linked to the primary study (S053 → S054, S055 → S081; Zhang MEDINFO 2025 → S083 has no separate ID).
 
-## `../synthesis/outputs/synthesis_dataset.csv`
+## `../synthesis/synthesis_dataset.csv`
 
 One row per included study (n = 40). Columns copied from the workbook are marked *W*; reviewer-coded columns are
-marked *C* and are defined in `../synthesis/code/slr_synthesis.py`.
+marked *C* and are defined in `../synthesis/slr_synthesis.py`.
 
 | Column | Type | Values / definition |
 | --- | --- | --- |

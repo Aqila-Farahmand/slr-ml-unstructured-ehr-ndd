@@ -2,11 +2,11 @@
 Data synthesis for the systematic review
 "Machine Learning on Unstructured EHR Text for Neurodegenerative Disease".
 
-Input : data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
-Output: synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
+Input : 06_data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
+Output: 08_synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
 
-Run from anywhere:  python synthesis/code/slr_synthesis.py
-Override the workbook with the environment variable SLR_MASTER if needed.
+Run from anywhere:  python 08_synthesis/code/slr_synthesis.py
+Input can be the .xlsx or 06_data_extraction/master_extraction.csv (set SLR_MASTER, or remove the .xlsx).
 
 Synthesis approach: Synthesis Without Meta-analysis (SWiM). Tasks, units of analysis
 (note / section / patient), metrics and prevalence differ too much for pooling, so the
@@ -29,9 +29,18 @@ from scipy.stats import binomtest
 
 import os
 ROOT = Path(__file__).resolve().parents[2]          # repository root
-MASTER = Path(os.environ.get("SLR_MASTER",
-                             ROOT / "data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"))
-OUT = ROOT / "synthesis" / "outputs"
+# Input: the extraction workbook, or its CSV export (06_data_extraction/master_extraction.csv, written by
+# scripts/export_extraction_csv.py). Set SLR_MASTER to choose a file; if the workbook is absent the CSV is used.
+_XLSX = ROOT / "06_data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
+_CSV = ROOT / "06_data_extraction" / "master_extraction.csv"
+MASTER = Path(os.environ.get("SLR_MASTER", _XLSX if _XLSX.exists() else _CSV))
+
+
+def load_master(path=MASTER):
+    if Path(path).suffix.lower() == ".csv":
+        return pd.read_csv(path, dtype=str, keep_default_na=False, na_values=[""], encoding="utf-8-sig")
+    return pd.read_excel(path, sheet_name="Master extraction", dtype=str)
+OUT = ROOT / "08_synthesis" / "outputs"
 FIG = OUT / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 
@@ -85,7 +94,8 @@ def save(fig, name):
 # --------------------------------------------------------------------------------------
 # 1. Load included studies
 # --------------------------------------------------------------------------------------
-master = pd.read_excel(MASTER, sheet_name="Master extraction")
+master = load_master()
+print(f"Input: {MASTER.relative_to(ROOT) if MASTER.is_relative_to(ROOT) else MASTER}")
 inc = master[master["Verdict"] == "Include"].copy().reset_index(drop=True)
 secondary = master[master["Verdict"] == "Secondary report"]
 assert len(inc) == 40, len(inc)
@@ -258,7 +268,7 @@ AUROC = [  # (study, value, lo, hi, kind, note)
     ("S006", 0.999, None, None, None, "section level"),
     ("S011", 0.953, 0.915, 0.984, "ci", ""),
     ("S012", 0.79, 0.78, 0.80, "ci", "zero-shot, 2 sites"),
-    ("S014", 0.58, 0.45, 0.58, "range", "4 CDR pairs"),
+    ("S014", 0.58, 0.55, 0.58, "range", "best model per CDR pair"),  # Table II p. 7: 0.56, 0.58, 0.55, 0.57
     ("S027", 0.94, 0.58, 0.94, "range", "0-8 y horizon"),
     ("S030", 0.670, 0.638, 0.702, "ci", ""),
     ("S033", 0.997, 0.994, 0.999, "ci", "section level"),
@@ -268,7 +278,7 @@ AUROC = [  # (study, value, lo, hi, kind, note)
     ("S049", 0.75, None, None, None, ""),
     ("S052", 0.784, None, None, None, "balanced test"),
     ("S069", 0.83, 0.77, 0.89, "ci", "6-way dx"),
-    ("S070", 0.76, None, None, None, "4-y horizon"),
+    ("S070", 0.75, None, None, None, "1-y window"),  # shortest horizon; Table 4 p. 6 (4-y window 0.76)
     ("S074", 0.832, None, None, None, ""),
 ]
 F1 = [
@@ -674,15 +684,31 @@ def fig_forest():
 
 # ---- Figure 8: added value of free text over structured data -------------------------
 TEXT_GAIN = [  # label, structured-only, text alone (or None), structured + text / text model, metric
+    # One row per study at its shortest horizon (used for the vote count), then longer-horizon rows.
+    # S040 Table 2 p. 5; S011 abstract p. 1; S042 Tables 4 and 7 (accuracy, -1 day) pp. 3, 5
     ("S040 Wei 2025: MCI/ADRD phenotype", 0.56, 0.94, 0.97, "AUROC (best single coded source)"),
     ("S011 Knox 2025: ADRD phenotype", 0.848, None, 0.953, "AUROC (ICD codes vs note LLM)"),
-    ("S042 Li 2025: AD 10 y before dx", 0.40, None, 0.53, "accuracy (RF codes vs note LLM)"),
+    ("S042 Li 2025: AD 1 d before dx", 0.75, None, 0.83, "accuracy (RF codes vs note LLM)"),
     ("S027 Hane 2020: onset, year 0", 0.84, None, 0.94, "AUROC"),
     ("S081 Ben Miled 2020: dementia in 1 y", 0.704, 0.741, 0.774, "accuracy (best single coded source)"),
     ("S030 Penfold 2022: MCI", 0.598, None, 0.670, "AUROC (demographics only)"),
     ("S027 Hane 2020: onset, year 3", 0.67, None, 0.70, "AUROC"),
     ("S070 Zolnoori 2023: ADRD in 1 y", 0.73, None, 0.75, "AUROC"),
     ("S027 Hane 2020: onset, year 8", 0.59, None, 0.58, "AUROC"),
+    ("S042 Li 2025: AD 10 y before dx", 0.40, None, 0.53, "accuracy (RF codes vs note LLM)"),
+]
+
+# Notes vs structured data at every reported prediction horizon (years before the index date)
+# S027 Hane 2020, Table 3 p. 7: AUROC, baseline (structured) vs clinical notes; index = ADRD onset
+# S042 Li 2025, Tables 4 and 7 pp. 3, 5: accuracy, CARE-AD (notes) vs random forest on ICD codes,
+#   medications and abnormal labs; index = first ICD-coded AD diagnosis; 0 = 1 day before
+HORIZON = [  # study ID, metric, years before index, structured only, with notes, source
+    *[("S027", "AUROC", y, s_, n_, "Table 3, p. 7") for y, s_, n_ in
+      [(0, 0.84, 0.94), (3, 0.67, 0.70), (4, 0.66, 0.69), (5, 0.61, 0.68), (6, 0.62, 0.63), (7, 0.62, 0.68),
+       (8, 0.59, 0.58)]],
+    *[("S042", "accuracy", y, s_, n_, "Tables 4 and 7, pp. 3, 5") for y, s_, n_ in
+      [(0, 0.75, 0.83), (1, 0.70, 0.76), (2, 0.65, 0.71), (3, 0.53, 0.67), (5, 0.51, 0.61), (7, 0.45, 0.58),
+       (10, 0.40, 0.53)]],
 ]
 
 
@@ -712,7 +738,7 @@ def fig_text_gain():
                        Line2D([], [], marker="o", ls="", color="#0072B2", ms=7, label="With clinical notes")],
               loc="upper center", bbox_to_anchor=(0.4, -0.12), ncol=3, fontsize=7.8)
     ax.set_title("Figure 8. Note-based models beat structured-data models in 7 of 7 studies; "
-                 "the gain fades at long horizons")
+                 "the gain varied with prediction horizon")
     save(fig, "fig08_text_vs_structured")
 
 
@@ -849,7 +875,7 @@ def fig_xai_sources():
 # ---- Figure 13: RQ contribution heatmap ---------------------------------------------
 def fig_rq_heat():
     rq = ["RQ1 Algorithmic spectrum — level", "RQ2 Harmonisation — level",
-          "RQ3 Multimodal and federated — level", "RQ4 Validation, fairness, translation — level"]
+          "RQ3 Multimodal and federated — level", "RQ4 Validation, fairness, explainability, privacy — level"]
     score = {"High": 3, "Medium–High": 2.5, "Medium": 2, "Low–Medium": 1.5, "Low": 1}
     d = inc[["Label"] + rq].copy()
     for c in rq:
@@ -885,7 +911,7 @@ def fig_rq_heat():
 # --------------------------------------------------------------------------------------
 import json as _json
 import urllib.request as _url
-GEO = ROOT / "synthesis" / "data" / "geo"
+GEO = ROOT / "08_synthesis" / "data" / "geo"
 GEO_FILES = {
     "ne_110m_admin_0_countries.geojson":
         "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
@@ -1247,26 +1273,47 @@ def fig_ndd_heat():
 # --------------------------------------------------------------------------------------
 # 5. Vote counting (SWiM): direction of within-study effects, exact sign test
 # --------------------------------------------------------------------------------------
+# Studies that analysed the same dataset are counted once in the sign tests (they are not independent):
+# S008 (Du 2024) used the same note sections as S006 (Guan 2025); S083 (Zhang 2026) used the dataset of S035
+# (Vithanage 2025). A dataset favours an approach only if every study on it does.
+SHARED_DATASET = {"S008": "S006", "S083": "S035"}
+
+
+def _votes(label, pairs):
+    """pairs: {study ID: (comparator value, approach value)} on each study's own metric and test set."""
+    def count(ids):
+        fav = {s for s in ids if pairs[s][1] > pairs[s][0]}
+        ds = {}
+        for s in ids:
+            ds.setdefault(SHARED_DATASET.get(s, s), []).append(s in fav)
+        k_ds = sum(all(v) for v in ds.values())
+        p = binomtest(k_ds, len(ds), 0.5).pvalue if ds else float("nan")
+        return len(fav), len(ids), k_ds, len(ds), p
+    flagged = set(inc.loc[inc["Optimism flag"] == "Yes", "Study ID"])
+    k, n, kd, nd, p = count(list(pairs))
+    k2, n2, kd2, nd2, p2 = count([s for s in pairs if s not in flagged])
+    return (label, k, n, kd, nd, p, k2, n2, kd2, nd2, p2)
+
+
 def vote_counts():
     res = []
     # text adds value: one comparison per study at its shortest horizon
-    per_study = {"S040": (0.56, 0.97), "S011": (0.848, 0.953), "S042": (0.40, 0.53), "S027": (0.84, 0.94),
-                 "S081": (0.704, 0.774), "S030": (0.598, 0.670), "S070": (0.73, 0.75)}
-    k = sum(b > a for a, b in per_study.values())
-    res.append(("Clinical notes improve on structured / coded data", k, len(per_study),
-                binomtest(k, len(per_study), 0.5).pvalue))
-    k = sum(r[4] > r[2] for r in ADAPT)
-    res.append(("Adapted model beats off-the-shelf prompted LLM", k, len(ADAPT), binomtest(k, len(ADAPT), 0.5).pvalue))
+    notes = {"S040": (0.56, 0.97), "S011": (0.848, 0.953), "S042": (0.75, 0.83), "S027": (0.84, 0.94),
+             "S081": (0.704, 0.774), "S030": (0.598, 0.670), "S070": (0.73, 0.75)}
+    res.append(_votes("Clinical notes improve on structured / coded data", notes))
+    res.append(_votes("Adapted model beats off-the-shelf prompted LLM", {r[0]: (r[2], r[4]) for r in ADAPT}))
     # transformer (encoder or adapted LLM) beats rule / keyword baseline on contextual tasks
+    # S078: two-class task (in the three-class task F1 was 0.381 vs 0.387 for keywords)
     tr = {"S078": (0.475, 0.814), "S069": (0.59, 0.83), "S094": (0.62, 0.92)}
-    k = sum(b > a for a, b in tr.values())
-    res.append(("Transformer beats rule / keyword baseline (contextual classification)", k, len(tr),
-                binomtest(k, len(tr), 0.5).pvalue))
-    rb = {"S054": (0.894, 0.966), "S095": (0.16, 0.80)}
-    k = sum(b > a for a, b in rb.values())
-    res.append(("Rule-based beats best learned model (narrow concept extraction)", k, len(rb),
-                binomtest(k, len(rb), 0.5).pvalue))
-    return pd.DataFrame(res, columns=["Comparison", "Studies favouring", "Studies compared", "Sign test p (two-sided)"])
+    res.append(_votes("Transformer beats rule / keyword baseline (contextual classification)", tr))
+    # rule-based beats the best learned model; S095: best learned model's highest domain F1 (0.16) vs the
+    # rule-based model's lowest domain F1 (0.46), validation set, Tables 1-3
+    rb = {"S054": (0.894, 0.966), "S095": (0.16, 0.46)}
+    res.append(_votes("Rule-based beats best learned model (narrow concept extraction)", rb))
+    return pd.DataFrame(res, columns=[
+        "Comparison", "Studies favouring", "Studies compared", "Datasets favouring", "Datasets compared",
+        "Sign test p (two-sided, datasets)", "Without flagged: studies favouring", "Without flagged: studies compared",
+        "Without flagged: datasets favouring", "Without flagged: datasets compared", "Without flagged: sign test p"])
 
 
 if __name__ == "__main__":
@@ -1297,6 +1344,10 @@ if __name__ == "__main__":
                                  "Adapted score", "Metric"]).to_csv(TAB / "llm_adaptation.csv", **csv)
     pd.DataFrame(TEXT_GAIN, columns=["Comparison", "Structured only", "Notes alone", "With notes",
                                      "Metric"]).to_csv(TAB / "text_vs_structured.csv", **csv)
+    hz = pd.DataFrame(HORIZON, columns=["Study ID", "Metric", "Years before index", "Structured only",
+                                        "With notes", "Source"])
+    hz.insert(5, "Gain", (hz["With notes"] - hz["Structured only"]).round(2))
+    hz.to_csv(TAB / "notes_vs_structured_by_horizon.csv", **csv)
     votes.to_csv(TAB / "vote_counting.csv", **csv)
     by_country, by_state = geography_tables()
     by_country.to_csv(TAB / "studies_by_country.csv", **csv)

@@ -17,11 +17,11 @@ How have machine learning architectures—ranging from classical classifiers and
 
 What pipeline frameworks and common data models (OMOP, FHIR) are utilized to convert unstructured EHR text into standardized representations for NDDs, and how is semantic fidelity evaluated after harmonisation?
 
-### RQ3 (Advanced System Architectures — Multimodal Fusion & Distributed Learning)
+### RQ3 (Multimodal Fusion & Distributed Learning)
 
 How are multimodal integration strategies (fusing unstructured text with imaging, EEG signals, or genomics) and federated/distributed learning frameworks designed and evaluated for NDDs, and what quantifiable performance gains and scalability trade-offs do they demonstrate over single-modality, centralised text models?
 
-### RQ4 (Validation Rigor, Fairness & Translational Readiness)
+### RQ4 (Validation, Explainability, Fairness, Privacy & Clinical Readiness)
 
 How rigorously are NDD text models validated against external cohorts and demographic subgroups (sex, age, ethnicity), and what frameworks are used to evaluate model explainability, bias, and clinical decision-support utility?
 
