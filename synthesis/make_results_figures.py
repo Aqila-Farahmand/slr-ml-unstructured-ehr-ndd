@@ -1,4 +1,4 @@
-"""Results figures for the SLR (ML on unstructured EHR text for NDDs).
+"""Results figures.
 
 Static, print-ready figures (vector PDF and EPS + 300-dpi PNG; no transparency, fonts embedded) at the sn-jnl text width (31 pc = 131 mm).
 Every plotted number comes from the verified synthesis tables (synthesis_dataset.csv and
@@ -7,8 +7,8 @@ synthesis_tables/*.csv); the per-study values written below are cross-checked ag
 Palette: reference categorical slots 1-5 (validated: adjacent CVD dE >= 11.8, normal-vision >= 20.5;
 contrast relief = printed counts); ordinal blue 600/250 for 'fully / partially' (validated --ordinal);
 blue 100 as the unfilled track for 'not reported'.
-Usage: python 09_manuscript/figures/make_results_figures.py [synthesis_dir] [out_dir]   (or: make figures)
-Defaults: 08_synthesis/outputs (run `make synthesis` first) and this folder. Font: Liberation Sans (metric-compatible
+Usage: python make_results_figures.py [synthesis_dir] [out_dir]
+Defaults: synthesis/outputs (run `make synthesis` first) and this folder. Font: Liberation Sans (metric-compatible
 with Arial); install it (e.g. fonts-liberation) or matplotlib falls back to its default font.
 """
 import sys

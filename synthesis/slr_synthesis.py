@@ -2,11 +2,11 @@
 Data synthesis for the systematic review
 "Machine Learning on Unstructured EHR Text for Neurodegenerative Disease".
 
-Input : 06_data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
-Output: 08_synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
+Input : data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
+Output: synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
 
-Run from anywhere:  python 08_synthesis/code/slr_synthesis.py
-Input can be the .xlsx or 06_data_extraction/master_extraction.csv (set SLR_MASTER, or remove the .xlsx).
+Run from anywhere:  python synthesis/slr_synthesis.py
+Input can be the .xlsx or data_extraction/master_extraction.csv (set SLR_MASTER, or remove the .xlsx).
 
 Synthesis approach: Synthesis Without Meta-analysis (SWiM). Tasks, units of analysis
 (note / section / patient), metrics and prevalence differ too much for pooling, so the
@@ -14,7 +14,7 @@ script (1) codes every included study into comparable synthesis variables,
 (2) tabulates and maps the evidence, (3) plots headline and within-study comparisons,
 (4) vote-counts the direction of within-study effects (sign test).
 
-Reviewer-coded variables below are derived from the extraction fields of each study
+coded variables below are derived from the extraction fields of each study
 (method, validation, performance, flags). Each dictionary states its source field.
 """
 from pathlib import Path

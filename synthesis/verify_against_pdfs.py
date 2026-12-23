@@ -5,7 +5,7 @@ Needs the included-study PDFs in full_texts/pdfs/ (not committed, copyright) and
 poppler's `pdftotext` / `pdfinfo` on PATH (Linux: apt install poppler-utils; macOS: brew install poppler;
 Windows: conda install -c conda-forge poppler).
 
-Run:  python synthesis/code/verify_against_pdfs.py
+Run:  python synthesis/verify_against_pdfs.py
 
 Writes to synthesis/verification/auto/:
   pdf_title_match.csv   one-to-one PDF -> study match by paper title (Hungarian assignment)
