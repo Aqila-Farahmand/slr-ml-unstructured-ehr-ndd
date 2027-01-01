@@ -1,10 +1,10 @@
 # Data extraction
 
-| Path | Content |
-| --- | --- |
-| `Master_data_extraction_NDD_unstructured_EHR.xlsx` | **Master copy**, edited by the reviewer. 94 extracted records (40 Include, 2 Secondary report, 52 Exclude) across 13 sheets |
-| `master_extraction.csv` | **Reproducibility copy** of the *Master extraction* sheet: header row + one row per record, 94 × 93. The synthesis runs from this file alone |
-| `sheets_csv/` | Every other sheet mirrored cell for cell (raw layout), so edits to any sheet show in git diffs. The two Rayyan decision sheets are exported to `../screening/full_text/` |
+| Path                       | Content |
+|----------------------------| --- |
+| `Master_data_extraction_NDD_unstructured_EHR.xlsx` | **Master copy**, edited by the reviewer. 95 extracted records (40 Include, 3 Secondary report, 52 Exclude) across 13 sheets |
+| `master_extraction.csv`    | **Reproducibility copy** of the *Master extraction* sheet: header row + one row per record, 95 × 93. The synthesis runs from this file alone |
+| `sheets_csv/`              | Every other sheet mirrored cell for cell (raw layout), so edits to any sheet show in git diffs. The two Rayyan decision sheets are exported to `../screening/full_text/` |
 | `export_extraction_csv.py` | Writes all the CSVs from the workbook |
 
 ## Workflow
@@ -17,7 +17,7 @@
 
 ## Reading `master_extraction.csv`
 
-UTF-8 with byte-order mark (Excel opens it with the right characters), comma-separated, standard quoting: the 86
+UTF-8 with byte-order mark (Excel opens it with the right characters), comma-separated, standard quoting: the 87
 cells with line breaks and all cells with commas are quoted. Empty field = empty cell. All values are text.
 
 ```python

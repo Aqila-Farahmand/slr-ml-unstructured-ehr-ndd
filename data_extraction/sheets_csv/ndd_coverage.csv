@@ -3,7 +3,7 @@ Live counts over 'Master extraction' column CG. 'Studied as a target' = the dise
 ,,,,,,,,
 NDD type,Definition,Studied as a target — all studies,Target — text-based included (D1+D2),Target — structured included (D3),Target — D4/D5 excluded sources,Pooled only (inside ADRD),Any mention,Share of core studies (target)
 Alzheimer's disease,AD as a named target (incl. MCI→AD progression),39,15,17,7,4,43,0
-All-cause dementia / ADRD (aggregate),Dementia or ADRD without subtype-specific modelling,39,21,16,2,0,39,0
+All-cause dementia / ADRD (aggregate),Dementia or ADRD without subtype-specific modelling,40,22,16,2,0,40,0
 MCI / pre-MCI cognitive decline,"MCI, subjective or early cognitive decline",27,15,6,6,0,27,0
 Parkinson's disease,"PD diagnosis, prodromal PD or PD subtypes",11,2,8,1,0,11,0
 Parkinson's disease dementia,PDD as a distinct target,1,0,0,1,0,1,0
@@ -18,10 +18,10 @@ Amyotrophic lateral sclerosis / MND,"ALS, motor neurone disease",2,1,1,0,0,2,0
 Spinocerebellar ataxia,Hereditary ataxias,0,0,0,0,0,0,0
 Prion disease / CJD,Creutzfeldt-Jakob and other prion diseases,0,0,0,0,0,0,0
 ,,,,,,,,
-Studies coded,,94,,,,,,
-Core studies (D1 + D2),,43,,,,,,
-"Core studies on AD, ADRD or MCI only (no other NDD as a target)",,39,,,,,,
-Share of core studies limited to AD/ADRD/MCI,,0.906976744186047,,,,,,
+Studies coded,,95,,,,,,
+Core studies (D1 + D2),,44,,,,,,
+"Core studies on AD, ADRD or MCI only (no other NDD as a target)",,40,,,,,,
+Share of core studies limited to AD/ADRD/MCI,,0.909090909090909,,,,,,
 ,,,,,,,,
 Evidence gaps (for the Discussion),,,,,,,,
 Gap,Core studies (target),Observation,,,,,,
@@ -30,7 +30,7 @@ Parkinson's disease,2,"Two core studies: S050 (unsupervised subtyping with codes
 Frontotemporal and vascular dementia,2,"One core text study: S069 (Cheng 2025) treats FTD (n = 195), PPA (n = 89) and vascular cognitive impairment (n = 115) as separate diagnosis classes. Otherwise FTD and vascular dementia appear only pooled inside ADRD case definitions (S039, S040, S047, S057).",,,,,,
 "Atypical parkinsonism (PSP, MSA, CBD)",0,"Two structured studies (excluded as structured-only comparators), both PSP: S046 (German GP data) and S071 (Fu 2025, UC Health ICD-10 trajectory clustering). No text-based study of PSP, MSA or CBD.",,,,,,
 "Huntington's disease, ALS/MND, spinocerebellar ataxia, prion disease/CJD",1,"One core text study, on ALS only: S068 (Segura 2023, NLP symptom timeline from Spanish SESCAM notes; descriptive, no prediction model). ALS also appears in S059 (structured Cleveland Clinic EMR). Huntington's, ataxias and prion disease are absent at every level, although all are named in the Covidence population criteria.",,,,,,
-Concentration on AD/ADRD/MCI,0.906976744186047,"Most core studies address AD, all-cause dementia/ADRD or MCI only; subtype-level phenotyping from text is the main open area.",,,,,,
+Concentration on AD/ADRD/MCI,0.909090909090909,"Most core studies address AD, all-cause dementia/ADRD or MCI only; subtype-level phenotyping from text is the main open area.",,,,,,
 ,,,,,,,,
 Studies addressing NDDs other than AD / ADRD / MCI,,,,,,,,
 Study ID,Study,Verdict,Data-source level,NDD types (coded),Clinical phenotype,,,
