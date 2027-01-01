@@ -1,6 +1,8 @@
-# Every numeric value used in Figures 5-8 and the synthesis text.
-# (fig, study, what, value, keywords that should sit near it in the PDF)
-CLAIMS = [
+# Numeric values extracted from the included studies and used in the synthesis (Figures 5-8 and the text),
+# each with the keywords expected near it in the study's PDF. verify_against_pdfs.py uses them to locate
+# every value in the full text (source-data verification).
+# Fields: figure(s), study ID, quantity, value, keywords
+EXTRACTED_VALUES = [
 # ---- S006 Guan (CD-Tron)
 ("F5,F6,F7","S006","CD-Tron F1",0.929,["CD-Tron","F1"]),
 ("F7","S006","CD-Tron AUROC",0.999,["AUC","ROC"]),

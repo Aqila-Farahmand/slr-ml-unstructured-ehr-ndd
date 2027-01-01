@@ -9,7 +9,7 @@ Run:  python synthesis/verify_against_pdfs.py
 
 Writes to synthesis/verification/auto/:
   pdf_title_match.csv   one-to-one PDF -> study match by paper title (Hungarian assignment)
-  value_locations.csv   page and context of every plotted value (verification_claims.py)
+  value_locations.csv   page and context of every extracted value (extracted_values.py)
   term_search.csv       counts of NDD / harmonisation / privacy terms per study (reference lists excluded)
 
 The automated output is a finding aid. Final judgements (right model, metric and test set; values read
@@ -29,7 +29,7 @@ PDFS = ROOT / "full_texts" / "pdfs"
 MASTER = ROOT / "data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
 AUTO = ROOT / "synthesis" / "verification" / "auto"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from verification_claims import CLAIMS  # noqa: E402
+from extracted_values import EXTRACTED_VALUES  # noqa: E402
 
 STOP = set("a an the of and in for to with from using on by via at as or its".split())
 TERMS = {
@@ -125,7 +125,7 @@ def main():
 
     pages = {r["Study ID"]: pdf_pages(PDFS / r["PDF file"]) for _, r in match.iterrows()}
     rows = []
-    for fig, sid, what, value, kw in CLAIMS:
+    for fig, sid, what, value, kw in EXTRACTED_VALUES:
         status, page, ctx = locate(pages[sid], value, kw)
         rows.append({"Figure": fig, "Study ID": sid, "Quantity": what, "Value": value, "Status": status,
                      "PDF page": page, "Context": ctx})
