@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import linear_sum_assignment
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]          # repository root (this file is synthesis/verify_against_pdfs.py)
 PDFS = ROOT / "full_texts" / "pdfs"
 MASTER = ROOT / "data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
 AUTO = ROOT / "synthesis" / "verification" / "auto"

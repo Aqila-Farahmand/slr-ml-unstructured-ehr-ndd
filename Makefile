@@ -1,13 +1,17 @@
-# make synthesis   -> regenerate all figures and tables in 08_synthesis/outputs
-# make csv         -> re-mirror the extraction workbook sheets as CSV (run after editing the .xlsx)
-# make verify      -> re-run the automated PDF checks (needs PDFs in 05_full_texts/pdfs and poppler)
-# make all         -> csv + synthesis
+# make synthesis -> synthesis/synthesis_dataset.csv, synthesis/outputs/synthesis_tables and exploratory figures
+# make figures   -> the four paper figures in synthesis/figures (runs make synthesis first)
+# make verify    -> automated checks against the PDFs (needs the PDFs in full_texts/pdfs and poppler)
+# make csv       -> re-export the workbook as CSV (overwrites data_extraction/*.csv, sheets_csv/ and the Rayyan CSVs)
+# make all       -> synthesis + figures
+# Use the project's virtual environment with:  make all PY=.venv/bin/python
 PY ?= python3
-.PHONY: all csv synthesis verify
-all: csv synthesis
+.PHONY: all csv synthesis figures verify
+all: figures
 csv:
-	$(PY) scripts/export_extraction_csv.py
+	$(PY) data_extraction/export_extraction_csv.py
 synthesis:
-	$(PY) 08_synthesis/code/slr_synthesis.py
+	$(PY) synthesis/slr_synthesis.py
+figures: synthesis
+	$(PY) synthesis/make_results_figures.py
 verify:
-	$(PY) 08_synthesis/code/verify_against_pdfs.py
+	$(PY) synthesis/verify_against_pdfs.py

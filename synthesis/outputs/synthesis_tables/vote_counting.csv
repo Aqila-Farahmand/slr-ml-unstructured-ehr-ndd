@@ -1,5 +1,5 @@
-﻿Comparison,Studies favouring,Studies compared,Sign test p (two-sided)
-Clinical notes improve on structured / coded data,7,7,0.015625
-Adapted model beats off-the-shelf prompted LLM,6,6,0.03125
-Transformer beats rule / keyword baseline (contextual classification),3,3,0.25
-Rule-based beats best learned model (narrow concept extraction),2,2,0.5
+﻿Comparison,Studies favouring,Studies compared,Datasets favouring,Datasets compared,"Sign test p (two-sided, datasets)",Without flagged: studies favouring,Without flagged: studies compared,Without flagged: datasets favouring,Without flagged: datasets compared,Without flagged: sign test p
+Clinical notes improve on structured / coded data,7,7,7,7,0.015625,4,4,4,4,0.125
+Adapted model beats off-the-shelf prompted LLM,6,6,4,4,0.125,2,2,1,1,1.0
+Transformer beats rule / keyword baseline (contextual classification),3,3,3,3,0.25,1,1,1,1,1.0
+Rule-based beats best learned model (narrow concept extraction),2,2,2,2,0.5,1,1,1,1,1.0

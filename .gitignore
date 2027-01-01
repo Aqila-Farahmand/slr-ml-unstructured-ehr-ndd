@@ -4,6 +4,8 @@ full_texts/pdfs/*
 *.zip
 # Raw database exports can be large or licence-restricted; remove these lines if you may share them
 # search/exports/*
+# Map boundaries downloaded by slr_synthesis.py on first run
+synthesis/data/geo/
 # Python / OS / editor files
 __pycache__/
 *.pyc

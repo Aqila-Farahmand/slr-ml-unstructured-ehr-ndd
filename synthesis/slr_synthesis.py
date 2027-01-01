@@ -3,7 +3,7 @@ Data synthesis for the systematic review
 "Machine Learning on Unstructured EHR Text for Neurodegenerative Disease".
 
 Input : data_extraction/Master_data_extraction_NDD_unstructured_EHR.xlsx  (sheet 'Master extraction')
-Output: synthesis/outputs/{figures/*.png, synthesis_dataset.csv, synthesis_tables/*.csv}
+Output: synthesis/synthesis_dataset.csv and synthesis/outputs/{figures/*.pdf, synthesis_tables/*.csv}
 
 Run from anywhere:  python synthesis/slr_synthesis.py
 Input can be the .xlsx or data_extraction/master_extraction.csv (set SLR_MASTER, or remove the .xlsx).
@@ -28,11 +28,11 @@ from matplotlib.lines import Line2D
 from scipy.stats import binomtest
 
 import os
-ROOT = Path(__file__).resolve().parents[2]          # repository root
-# Input: the extraction workbook, or its CSV export (06_data_extraction/master_extraction.csv, written by
-# scripts/export_extraction_csv.py). Set SLR_MASTER to choose a file; if the workbook is absent the CSV is used.
-_XLSX = ROOT / "06_data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
-_CSV = ROOT / "06_data_extraction" / "master_extraction.csv"
+ROOT = Path(__file__).resolve().parents[1]          # repository root (this file is synthesis/slr_synthesis.py)
+# Input: the extraction workbook, or its CSV export (data_extraction/master_extraction.csv, written by
+# data_extraction/export_extraction_csv.py). Set SLR_MASTER to choose a file; if the workbook is absent the CSV is used.
+_XLSX = ROOT / "data_extraction" / "Master_data_extraction_NDD_unstructured_EHR.xlsx"
+_CSV = ROOT / "data_extraction" / "master_extraction.csv"
 MASTER = Path(os.environ.get("SLR_MASTER", _XLSX if _XLSX.exists() else _CSV))
 
 
@@ -40,7 +40,7 @@ def load_master(path=MASTER):
     if Path(path).suffix.lower() == ".csv":
         return pd.read_csv(path, dtype=str, keep_default_na=False, na_values=[""], encoding="utf-8-sig")
     return pd.read_excel(path, sheet_name="Master extraction", dtype=str)
-OUT = ROOT / "08_synthesis" / "outputs"
+OUT = ROOT / "synthesis" / "outputs"
 FIG = OUT / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 
@@ -86,7 +86,7 @@ TASK_ORDER = ["Information extraction", "Case detection / phenotyping",
 
 
 def save(fig, name):
-    fig.savefig(FIG / f"{name}.png")
+    fig.savefig(FIG / f"{name}.pdf")
     plt.close(fig)
     print("saved", name)
 
@@ -874,8 +874,14 @@ def fig_xai_sources():
 
 # ---- Figure 13: RQ contribution heatmap ---------------------------------------------
 def fig_rq_heat():
-    rq = ["RQ1 Algorithmic spectrum — level", "RQ2 Harmonisation — level",
-          "RQ3 Multimodal and federated — level", "RQ4 Validation, fairness, explainability, privacy — level"]
+    # one '— level' column per RQ; matched by prefix because the RQ4 column was renamed in the workbook
+    # ('RQ4 Validation, fairness, translation — level' -> 'RQ4 Validation, fairness, explainability, privacy — level')
+    rq = []
+    for i in range(1, 5):
+        cols = [c for c in inc.columns if c.startswith(f"RQ{i} ") and c.endswith("— level")]
+        if len(cols) != 1:
+            raise KeyError(f"expected one 'RQ{i} ... — level' column in the workbook, found {cols}")
+        rq += cols
     score = {"High": 3, "Medium–High": 2.5, "Medium": 2, "Low–Medium": 1.5, "Low": 1}
     d = inc[["Label"] + rq].copy()
     for c in rq:
@@ -911,7 +917,7 @@ def fig_rq_heat():
 # --------------------------------------------------------------------------------------
 import json as _json
 import urllib.request as _url
-GEO = ROOT / "08_synthesis" / "data" / "geo"
+GEO = ROOT / "synthesis" / "data" / "geo"   # downloaded on first run
 GEO_FILES = {
     "ne_110m_admin_0_countries.geojson":
         "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
@@ -923,8 +929,14 @@ GEO_FILES = {
 def _geojson(name):
     f = GEO / name
     if not f.exists():
-        GEO.mkdir(exist_ok=True)
-        _url.urlretrieve(GEO_FILES[name], f)
+        GEO.mkdir(parents=True, exist_ok=True)
+        try:
+            _url.urlretrieve(GEO_FILES[name], f)
+        except Exception as e:
+            if f.exists():
+                f.unlink()
+            raise RuntimeError(f"Could not download {name} ({e}). Download it by hand from\n  {GEO_FILES[name]}\n"
+                               f"and save it as {f}") from e
     return _json.load(open(f))
 
 
@@ -1328,7 +1340,7 @@ if __name__ == "__main__":
             "Harmonisation target", "Semantic fidelity (coded)", "Fusion design", "XAI approach",
             "External validation", "95% CI reported", "Calibration", "Demographic fairness analysis",
             "Optimism flag", "Readiness level", "Data source cluster", "Paper title"]
-    inc[keep].to_csv(OUT / "synthesis_dataset.csv", index=False, encoding="utf-8-sig")
+    inc[keep].to_csv(ROOT / "synthesis" / "synthesis_dataset.csv", index=False, encoding="utf-8-sig")
     # Synthesis tables as CSV (UTF-8 with BOM so Excel shows symbols such as en dashes correctly)
     TAB = OUT / "synthesis_tables"
     TAB.mkdir(exist_ok=True)

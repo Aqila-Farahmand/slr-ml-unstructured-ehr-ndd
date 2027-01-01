@@ -16,7 +16,7 @@ marked *C* and are defined in `../synthesis/slr_synthesis.py`.
 | Year | W | Publication year (checked against each PDF) |
 | Country (coded) | C | Country of the **data source**, not author affiliation; S014 = "Taiwan (probable)" (not stated in paper) |
 | Data-source level | W | D1 text only; D2 text + structured routine data (D3–D5 are exclusion levels, see below) |
-| Care setting type | W | Hospital / academic, specialist clinic, integrated / veterans, home health, multi-institution / HIE, mental health, primary care, residential aged care, claims-linked warehouse |
+| Care setting type | W | Hospital / academic, specialist clinic, integrated / veterans, home health, multi-institution / HIE, mental health, primary care, residential aged care, claims-linked warehouse (health records linked to insurance claims), not reported (institution not named in the paper) |
 | Text language | W | Language of the clinical notes |
 | NDD types (coded) | W | `[AD]`, `[ADRD]`, `[MCI]`, `[PD]`, `[DLB]`, `[FTD]`, `[VaD]`, `[ALS]`; suffix `-pooled` = only inside an aggregate ADRD group |
 | Task type | C | Information extraction; Case detection / phenotyping; Severity staging / score estimation; Risk prediction / prognosis; Representation learning / subtyping |

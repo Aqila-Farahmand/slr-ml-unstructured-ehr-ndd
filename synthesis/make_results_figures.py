@@ -1,14 +1,15 @@
 """Results figures.
 
-Static, print-ready figures (vector PDF and EPS + 300-dpi PNG; no transparency, fonts embedded) at the sn-jnl text width (31 pc = 131 mm).
+Static, print-ready figures (vector PDF only; no transparency, fonts embedded) at the sn-jnl text width (31 pc = 131 mm).
 Every plotted number comes from the verified synthesis tables (synthesis_dataset.csv and
 synthesis_tables/*.csv); the per-study values written below are cross-checked against those files.
 
 Palette: reference categorical slots 1-5 (validated: adjacent CVD dE >= 11.8, normal-vision >= 20.5;
 contrast relief = printed counts); ordinal blue 600/250 for 'fully / partially' (validated --ordinal);
 blue 100 as the unfilled track for 'not reported'.
-Usage: python make_results_figures.py [synthesis_dir] [out_dir]
-Defaults: synthesis/outputs (run `make synthesis` first) and this folder. Font: Liberation Sans (metric-compatible
+Usage: python synthesis/make_results_figures.py [tables_dir] [out_dir]   (or: make figures)
+Reads synthesis/synthesis_dataset.csv and [tables_dir]/synthesis_tables/ (default synthesis/outputs; run
+`make synthesis` first); writes to [out_dir] (default synthesis/figures). Font: Liberation Sans (metric-compatible
 with Arial); install it (e.g. fonts-liberation) or matplotlib falls back to its default font.
 """
 import sys
@@ -20,11 +21,11 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
-ROOT = Path(__file__).resolve().parents[2]          # repository root
-SYN = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "08_synthesis" / "outputs"
-OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]          # repository root (this file is synthesis/make_results_figures.py)
+SYN = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "synthesis" / "outputs"
+OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "synthesis" / "figures"
 OUT.mkdir(parents=True, exist_ok=True)
-ds = pd.read_csv(SYN / "synthesis_dataset.csv").set_index("Study ID")
+ds = pd.read_csv(ROOT / "synthesis" / "synthesis_dataset.csv").set_index("Study ID")   # written by slr_synthesis.py
 T = SYN / "synthesis_tables"
 au = pd.read_csv(T / "headline_auroc.csv").set_index("Study ID")
 f1 = pd.read_csv(T / "headline_f1.csv").set_index("Study ID")
@@ -70,8 +71,7 @@ def panel_letter(ax, letter, title, x=-0.02, y=1.02):
     ax.text(x + 0.01, y, title, transform=ax.transAxes, fontsize=7.5, va="bottom", ha="left", color=INK)
 
 def save(fig, name):
-    for ext in ("pdf", "eps", "png"):
-        fig.savefig(OUT / f"{name}.{ext}", bbox_inches="tight", pad_inches=PAD)
+    fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight", pad_inches=PAD)
     plt.close(fig)
     print("saved", name)
 
